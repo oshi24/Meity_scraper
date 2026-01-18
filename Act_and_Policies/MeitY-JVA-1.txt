@@ -1,0 +1,748 @@
+﻿eF. no. 2( I)/2022-CL
+Government of India
+
+Ministry of Electronics and Information Technology (MeitY)
+(Cyber-Laws and Data Governance group)
+
+Electronic Niketan, 6, CGO Complex
+Lodhi Road, New Delhi - I 10 003
+
+Dated 03 November 2023
+
+Office Memorandum
+
+Subject: Gazette Notifications regarding date of appointment on which the provisions of the
+Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023), insofar as it
+relates to serial numbers 32 and 42 and the entries relating thereto in the Schedule
+to the said Act relating to the Information Technology Act, 2000 (21 of 2000) and
+the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and
+Services) Act, 2016 (18 of2016), shall come into force
+
+The undersigned is directed to convey that vide serial numbers 32 and 42 and the entries
+relating thereto in the Schedule to "The Jan Vishwas (Amendment of Provisions) Act, 2023
+(18 of 2023)" ["Jan Vishwas Act"] enacted on 11thAugust, 2023, eleven (11) sections of the
+Information Technology Act, 2000 ("'IT Act") and one (0 I) section of the Aadhaar (Targeted
+Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 ("Aadhaar Act")
+were amended through the said Schedule to the Jan Vishwas Act. The same has been published
+in the Gazette Notification on I IthAugust, 2023, and is available at the following link:
+
+https://egazette.gov.in/WriteReadData/2023/248047.pdf
+2. In this connection, the undersigned is also directed to invite the attention of the
+addressee Ministries/Departments, State Governments/ UT Administrations, UIDAI,
+Controller of Certifying Authorities and CERT-[n, for information and action as appropriate,
+to this Ministry's following notifications published through the Official Gazette on 31st
+October, 2023, namely,-
+
+(i) Notification (Extraordinary) regarding date of appointment on which the provisions of
+the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of2023), insofar as it relates
+to serial number 32 and the entries relating thereto in the Schedule to the said Act
+relating to the Information Technology Act, 2000 (21 of2000), shall come into force.
+
+- Date of appointment is 30th November, 2023.
+
+The said Notification vide S.O. 474S(E) dated 3 1.10.2023 is available at the following
+link:
+https:/ /egazette.gov .in/W riteReadDa ta/2023/249809. pd f
+
+(ii) Notification (Extraordinary) regarding date of appointment on which the provisions of
+the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of2023), insofar as it relates
+
+Page 1 of 20
+
+
+
+to serial number 42 and the entries relating thereto in the Schedule to the said Act
+relating to the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits
+and Services) Act, 2016 (18 of2016), shall come into force.
+
+- Date of appointment is 30th November, 2023.
+
+The said Notification vide S.O. 4746(E) dated 31.10.2023 is available at the following
+link:
+https:llegazette.gov.in/WriteReadData/2023/249810.pdf
+
+(iii) Notification (Extraordinary) regarding amendments to the Information Technology
+(Qualification and Experience of Adjudicating Officers and Manner of Holding
+Enquiry) Rules, 2003 namely- the Information Technology (Qualification and
+Experience of Adjudicating Officers and Manner of Holding Enquiry) Amendment
+Rules, 2023.
+The said Notification vide G.S.R. 808(E) dated 31.10.2023 is available at the following
+link:
+https:llegazette.gov.in/WriteReadData/2023/249813.pdf
+
+Copy of the above notifications vide paragraph 2 (i) to (iii) are also enclosed herewith vide
+Annexures-I to III.
+
+3. The amendment provisions relating to the IT Act and Aadhaar Act under the Jan
+Vishwas (Amendment of Provisions) Act, 2023 are enclosed herewith vide Annexure-IV.
+Further, the amended provisions in respect of II sections under the IT Act and in respect of 01
+section under the Aadhaar Act as they stand after enactment of the Jan Vishwas (Amendment
+of Provisions) Act, 2023, are placed at Annexure-V.
+
+4. This issues with the approval of the Secretary, MeitY.
+
+...NAA ~~Jf/Jrob~..\\,\~Q'-)
+(Notan Roy)
+Scientist E
+
+Tel.: 011-24301706
+Email: notan.roy@meity.gov.in
+
+To:
+(1) All Secretaries to the Government of India (As per list)
+(2) ChiefSecretariesl Administrators, All State Governments I UT Administrations
+
+(As per list)
+(3) CEO, UIDAI, MeitY
+(4) Controller of Certifying Authorities, MeitY
+(5) DG, CERT-In
+
+Page 2 of 20
+
+
+
+Important Links for accessing the Gazette Notifications 
+
+(i) Notification (Extraordinary) regarding date of appointment on which the provisions of 
+the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023), insofar as it relates 
+to serial number 32 and the entries relating thereto in the Schedule to the said Act 
+relating to the Information Technology Act, 2000 (21 of 2000), shall come into force.  
+
+- Date of appointment is 30th November, 2023. 
+
+The said Notification vide S.O. 4745(E) dated 31.10.2023 is available at the following 
+link: 
+https://egazette.gov.in/WriteReadData/2023/249809.pdf 
+
+(ii) Notification (Extraordinary) regarding date of appointment on which the provisions of 
+the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023), insofar as it relates 
+to serial number 42 and the entries relating thereto in the Schedule to the said Act 
+relating to the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits 
+and Services) Act, 2016 (18 of 2016), shall come into force.  
+
+- Date of appointment is 30th November, 2023. 
+
+The said Notification vide S.O. 4746(E) dated 31.10.2023 is available at the following 
+link: 
+https://egazette.gov.in/WriteReadData/2023/249810.pdf 
+
+(iii) Notification (Extraordinary) regarding amendments to the Information Technology 
+(Qualification and Experience of Adjudicating Officers and Manner of Holding 
+Enquiry) Rules, 2003 namely- the Information Technology (Qualification and 
+Experience of Adjudicating Officers and Manner of Holding Enquiry) Amendment 
+Rules, 2023. 
+The said Notification vide G.S.R. 808(E) dated 31.10.2023 is available at the following 
+link: 
+https://egazette.gov.in/WriteReadData/2023/249813.pdf 
+
+  
+
+Page 3 of 20 
+ 
+
+
+
+Annexure-I
+
+Page 4 of 20 
+ 
+
+
+
+  
+
+Page 5 of 20 
+ 
+
+
+
+Annexure-II 
+
+Page 6 of 20 
+ 
+
+
+
+  
+
+Page 7 of 20 
+ 
+
+
+
+Annexure-III 
+
+Page 8 of 20 
+ 
+
+
+
+  
+
+Page 9 of 20 
+ 
+
+
+
+Annexure-IV 
+
+Amendment provisions relating to the Information Technology Act, 2000 and the 
+Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) 
+Act, 2016 under the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023) 
+
+THE SCHEDULE 
+
+Sl. 
+Year No. Short title Amendments 
+
+No. 
+
+(1) (2) (3) (4) (5) 
+
+32. 2000 21 The 
+ (***) 
+
+Information 
+Technology (A) In section 33, in sub-section (2), for the words 
+Act, 2000 “punished with imprisonment which may extend up 
+
+to six months or a fine which may extend up to ten 
+thousand rupees or with both”, the words “liable to 
+penalty which may extend to five lakh rupees” shall 
+be substituted. 
+
+(B) In section 44,— 
+
+(i) in clause (a), for the words “one lakh and 
+fifty thousand” the words “fifteen lakh” shall be 
+substituted; 
+
+(ii) in clause (b), for the words “five thousand”, 
+the words “fifty thousand” shall be substituted; 
+
+(iii) in clause (c), for the words “ten thousand”, 
+the words “one lakh” shall be substituted. 
+
+(C) In section 45,— 
+
+(i) for the words “rules or regulations”, the 
+words “rules, regulations, directions or orders” 
+shall be substituted; 
+
+(ii) for the words “compensation not exceeding 
+twenty-five thousand rupees to the person 
+affected by such contravention or a penalty not 
+exceeding twenty-five thousand rupees”, the 
+following shall be substituted, namely:- 
+
+Page 10 of 20 
+ 
+
+
+
+“penalty not exceeding one lakh rupees, 
+in addition to compensation to the person 
+affected by such contravention not exceeding— 
+
+(a) ten lakh rupees, by an intermediary, 
+company or body corporate; or 
+
+(b) one lakh rupees, by any other 
+person.”. 
+
+ 
+
+(D) In section 46,— 
+
+(i) in sub-section (1), for the words “under this 
+Chapter”, the words “under this Act” shall be 
+substituted; 
+
+(ii) in sub-section (1A), the words “injury or” 
+at both the places where they occur shall be 
+omitted. 
+
+(E) Section 66A shall be omitted. 
+
+(F) In section 67C, in sub-section (2), for the words 
+“punished with an imprisonment for a term which 
+may extend to three years and also be liable to 
+fine”, the words “liable to penalty which may 
+extend to twenty-five lakh rupees” shall be 
+substituted. 
+
+(G) In section 68, in sub-section (2), for the words 
+“on conviction to imprisonment for a term not 
+exceeding two years or a fine not exceeding one 
+lakh rupees or with both”, the words “to penalty 
+which may extend to twenty-five lakh rupees” shall 
+be substituted. 
+
+(H) In section 69B, in sub-section (4), for the words 
+“three years and shall also be liable to fine”, the 
+words “one year or shall be liable to fine which may 
+extend to one crore rupees, or with both” shall be 
+substituted. 
+
+(I) In section 70B, in sub-section (7), for the words 
+“one lakh”, the words “one crore” shall be 
+substituted. 
+
+Page 11 of 20 
+ 
+
+
+
+(J) In section 72, for the words “punished with 
+imprisonment for a term which may extend to two 
+years, or with fine which may extend to one lakh 
+rupees, or with both”, the words “liable to penalty 
+which may extend to five lakh rupees” shall be 
+substituted. 
+
+(K) In section 72A,— 
+
+(i) in the marginal heading, for the word 
+“Punishment”, the word “Penalty” shall be 
+substituted; 
+
+(ii) for the words “punished with imprisonment 
+for a term which may extend to three years, or 
+with fine which may extend to five lakh rupees, 
+or with both”, the words “liable to penalty 
+which may extend to twenty-five lakh rupees” 
+shall be substituted. 
+
+42. 2016 18 The Aadhaar In section 41, for the words “punishable with 
+(Targeted imprisonment which may extend to one year or 
+Delivery of with a fine which may extend to ten thousand 
+Financial and rupees or, in the case of a company, with a fine 
+Other which may extend to one lakh rupees or with both”, 
+Subsidies, the words “liable to penalty which may extend to 
+Benefits and one lakh rupees, or in the case of a company, with 
+Services) Act, penalty which may extend to ten lakh rupees” shall 
+2016 be substituted. 
+
+ 
+
+  
+
+Page 12 of 20 
+ 
+
+
+
+Annexure-V 
+
+The amended provisions in respect of 11 sections under the IT Act and in respect 01 
+section under the Aadhaar Act as they stand after enactment of the Jan Vishwas 
+
+(Amendment of Provisions) Act, 2023 
+
+Act Sections Earlier provisions Amended provisions 
+
+(1) (2) (3) (4) 
+
+The 
+33 33. Surrender of licence.—(1) 33. Surrender of licence.—(1) 
+
+Information 
+Every Certifying Authority Every Certifying Authority 
+
+Technology 
+whose licence is suspended or whose licence is suspended or 
+
+Act, 2000 
+revoked shall immediately after revoked shall immediately after 
+such suspension or revocation, such suspension or revocation, 
+surrender the licence to the surrender the licence to the 
+Controller. Controller. 
+
+(2) Where any Certifying (2) Where any Certifying 
+Authority fails to surrender a Authority fails to surrender a 
+licence under sub-section (1), licence under sub-section (1), the 
+the person in whose favour a person in whose favour a licence 
+licence is issued, shall be guilty is issued, shall be liable to 
+of an offence and shall be penalty which may extend to 
+punished with imprisonment five lakh rupees. 
+which may extend up to six 
+
+ 
+months or a fine which may 
+extend up to ten thousand 
+rupees or with both. 
+
+ 
+
+ 44. Penalty for failure to 44. Penalty for failure to 
+44 
+
+furnish information, return, furnish information, return, 
+etc.—If any person who is etc.—If any person who is 
+required under this Act or any required under this Act or any 
+rules or regulations made rules or regulations made 
+thereunder to— thereunder to— 
+
+(a) furnish any document, (a) furnish any document, return 
+return or report to the or report to the Controller or 
+Controller or the Certifying the Certifying Authority fails 
+Authority fails to furnish to furnish the same, he shall 
+the same, he shall be liable be liable to a penalty not 
+to a penalty not exceeding exceeding fifteen lakh 
+one lakh and fifty thousand rupees for each such failure; 
+
+Page 13 of 20 
+ 
+
+
+
+rupees for each such (b) file any return or furnish any 
+failure; information, books or other 
+
+(b) file any return or furnish documents within the time 
+any information, books or specified therefor in the 
+other documents within the regulations fails to file return 
+time specified therefor in or furnish the same within 
+the regulations fails to file the time specified therefor in 
+return or furnish the same the regulations, he shall be 
+within the time specified liable to a penalty not 
+therefor in the regulations, exceeding fifty thousand 
+he shall be liable to a rupees for every day during 
+penalty not exceeding five which such failure 
+thousand rupees for every continues; 
+day during which such (c) maintain books of account or 
+failure continues; records, fails to maintain the 
+
+(c) maintain books of account same, he shall be liable to a 
+or records, fails to maintain penalty not exceeding one 
+the same, he shall be liable lakh rupees for every day 
+to a penalty not exceeding during which the failure 
+ten thousand rupees for continues. 
+every day during which the 
+
+ 
+failure continues. 
+
+ 
+
+ 
+45 45. Residual penalty.— 45. Residual penalty.—Whoever 
+
+Whoever contravenes any rules contravenes any rules, 
+or regulations made under this regulations, directions or 
+Act, for the contravention of orders made under this Act, for 
+which no penalty has been the contravention of which no 
+separately provided, shall be penalty has been separately 
+liable to pay a compensation not provided, shall be liable to pay a 
+exceeding twenty-five thousand penalty not exceeding one lakh 
+rupees to the person affected by rupees, in addition to 
+such contravention or a penalty compensation to the person 
+not exceeding twenty-five affected by such contravention 
+thousand rupees. not exceeding— 
+
+ (a) ten lakh rupees, by an 
+intermediary, company 
+or body corporate, or 
+
+(b) one lakh rupees, by any 
+other person. 
+
+Page 14 of 20 
+ 
+
+
+
+ 
+
+ 46. Power to adjudicate—(1) 46. Power to adjudicate—(1) 
+46 
+
+For the purpose of adjudging For the purpose of adjudging 
+under this Chapter whether any under this Act whether any 
+person has committed a person has committed a 
+contravention of any of the contravention of any of the 
+provisions of this Act or of any provisions of this Act or of any 
+rule, regulation, direction or rule, regulation, direction or order 
+order made thereunder which made thereunder which renders 
+renders him liable to pay him liable to pay penalty or 
+penalty or compensation, the compensation, the Central 
+Central Government shall, Government shall, subject to the 
+subject to the provisions of sub- provisions of sub-section (3), 
+section (3), appoint any officer appoint any officer not below the 
+not below the rank of a Director rank of a Director to the 
+to the Government of India or Government of India or an 
+an equivalent officer of a State equivalent officer of a State 
+Government to be an Government to be an adjudicating 
+adjudicating officer for holding officer for holding an inquiry in 
+an inquiry in the manner the manner prescribed by the 
+prescribed by the Central Central Government. 
+Government.  
+ (1A) The adjudicating officer 
+(1A) The adjudicating officer appointed under sub-section (1) 
+appointed under sub-section (1) shall exercise jurisdiction to 
+shall exercise jurisdiction to adjudicate matters in which the 
+adjudicate matters in which the claim for damage does not exceed 
+claim for injury or damage does rupees five crore: 
+not exceed rupees five crore: Provided that the jurisdiction 
+
+Provided that the in respect of the claim for 
+jurisdiction in respect of the damage exceeding rupees five 
+claim for injury or damage crores shall vest with the 
+exceeding rupees five crores competent court. …….. 
+shall vest with the competent 
+
+ 
+court. …….. 
+
+ 
+
+ 66A. Punishment for sending 
+66A Section 66A shall be omitted 
+
+offensive messages through 
+communication service, etc.—
+Any person who sends, by 
+
+Page 15 of 20 
+ 
+
+
+
+means of a computer resource or 
+a communication device,—  
+
+(a) any information that is 
+grossly offensive or 
+has menacing 
+character; or  
+
+…. 
+
+ 67C. Preservation and 67C. Preservation and retention 
+67C 
+
+retention of information by of information by 
+intermediaries.—(1) intermediaries.—(1) 
+Intermediary shall preserve and Intermediary shall preserve and 
+retain such information as may retain such information as may be 
+be specified for such duration specified for such duration and in 
+and in such manner and format such manner and format as the 
+as the Central Government may Central Government may 
+prescribe. prescribe. 
+
+(2) Any intermediary who (2) Any intermediary who 
+intentionally or knowingly intentionally or knowingly 
+contravenes the provisions of contravenes the provisions of 
+sub-section (1) shall be sub-section (1) shall be liable to 
+punished with an imprisonment penalty which may extend to 
+for a term which may extend to twenty-five lakh rupees. 
+three years and also be liable to 
+
+ 
+fine. 
+
+ 68. Power of Controller to give 68. Power of Controller to give 
+68 
+
+directions.—(1) The Controller directions.—(1) The Controller 
+may, by order, direct a may, by order, direct a Certifying 
+Certifying Authority or any Authority or any employee of 
+employee of such Authority to such Authority to take such 
+take such measures or cease measures or cease carrying on 
+carrying on such activities as such activities as specified in the 
+specified in the order if those order if those are necessary to 
+are necessary to ensure ensure compliance with the 
+compliance with the provisions provisions of this Act, rules or 
+of this Act, rules or any any regulations made thereunder. 
+regulations made thereunder. 
+
+(2) Any person who 
+(2) Any person who intentionally or knowingly fails 
+intentionally or knowingly to comply with any order under 
+fails to comply with any order sub-section (1) shall be guilty of 
+under sub-section (1) shall be an offence and shall be liable to 
+
+Page 16 of 20 
+ 
+
+
+
+guilty of an offence and shall penalty which may extend to 
+be liable on conviction to twenty-five lakh rupees. 
+imprisonment for a term not 
+exceeding two years or a fine 
+not exceeding one lakh rupees 
+or with both. 
+
+ 
+
+ 69B. Power to authorise to 69B. Power to authorise to 
+69B 
+
+monitor and collect traffic monitor and collect traffic data 
+data or information through or information through any 
+any computer resource for computer resource for cyber 
+cyber security.—(1) The security.—(1) The Central 
+Central Government may, to Government may, to enhance 
+enhance cyber security and for cyber security and for 
+identification, analysis and identification, analysis and 
+prevention of intrusion or prevention of intrusion or spread 
+spread of computer contaminant of computer contaminant in the 
+in the country, by notification in country, by notification in the 
+the Official Gazette, authorise Official Gazette, authorise any 
+any agency of the Government agency of the Government to 
+to monitor and collect traffic monitor and collect traffic data or 
+data or information generated, information generated, 
+transmitted, received or stored transmitted, received or stored in 
+in any computer resource. any computer resource. 
+(2) …. (2) …. 
+(3) …. (3) …. 
+(4) Any intermediary who (4) Any intermediary who 
+intentionally or knowingly intentionally or knowingly 
+contravenes the provisions of contravenes the provisions of 
+sub-section (2) shall be sub-section (2) shall be punished 
+punished with an imprisonment with an imprisonment for a term 
+for a term which may extend to which may extend to one year or 
+three years and shall also be shall be liable to fine which 
+liable to fine. …… may extend to one crore rupees, 
+
+or with both. …… 
+ 
+
+ 
+
+ 70B. Indian Computer 70B. Indian Computer 
+70B 
+
+Emergency Response Team to Emergency Response Team to 
+serve as national agency for serve as national agency for 
+incident response.—(1) The incident response.—(1) The 
+Central Government shall, by Central Government shall, by 
+
+Page 17 of 20 
+ 
+
+
+
+notification in the Official notification in the Official 
+Gazette, appoint an agency of Gazette, appoint an agency of the 
+the Government to be called the Government to be called the 
+Indian Computer Emergency Indian Computer Emergency 
+Response Team. Response Team. 
+
+(2) to (5) … (2) to (5) … 
+
+  
+
+(6) For carrying out the (6) For carrying out the 
+provisions of sub-section (4), provisions of sub-section (4), the 
+the agency referred to in sub- agency referred to in sub-section 
+section (1) may call for (1) may call for information and 
+information and give direction give direction to the service 
+to the service providers, providers, intermediaries, data 
+intermediaries, data centres, centres, body corporate and any 
+body corporate and any other other person. 
+person. 
+
+(7) Any service provider, 
+(7) Any service provider, intermediaries, data centres, body 
+intermediaries, data centres, corporate or person who fails to 
+body corporate or person who provide the information called for 
+fails to provide the information or comply with the direction 
+called for or comply with the under sub-section (6), shall be 
+direction under sub-section (6), punishable with imprisonment for 
+shall be punishable with a term which may extend to one 
+imprisonment for a term which year or with fine which may 
+may extend to one year or with extend to one crore rupees or 
+fine which may extend to one with both. 
+lakh rupees or with both. 
+
+(8) …. 
+(8) …. 
+
+ 
+72 72. Penalty for breach of 72. Penalty for breach of 
+
+confidentiality and privacy.— confidentiality and privacy.—
+Save as otherwise provided in Save as otherwise provided in 
+this Act or any other law for the this Act or any other law for the 
+time being in force, if any time being in force, if any person 
+person who, in pursuance of any who, in pursuance of any of the 
+of the powers conferred under powers conferred under this Act, 
+this Act, rules or regulations rules or regulations made 
+made thereunder, has secured thereunder, has secured access to 
+access to any electronic record, any electronic record, book, 
+book, register, correspondence, register, correspondence, 
+
+Page 18 of 20 
+ 
+
+
+
+information, document or other information, document or other 
+material without the consent of material without the consent of 
+the person concerned discloses the person concerned discloses 
+such electronic record, book, such electronic record, book, 
+register, correspondence, register, correspondence, 
+information, document or other information, document or other 
+material to any other person material to any other person shall 
+shall be punished with be liable to penalty which may 
+imprisonment for a term which extend to five lakh rupees. 
+may extend to two years, or 
+with fine which may extend to 
+one lakh rupees, or with both. 
+
+ 
+72A 72A. Punishment for 72A. Penalty for disclosure of 
+
+disclosure of information in information in breach of lawful 
+breach of lawful contract.— contract.—Save as otherwise 
+Save as otherwise provided in provided in this Act or any other 
+this Act or any other law for the law for the time being in force, 
+time being in force, any person any person including an 
+including an intermediary who, intermediary who, while 
+while providing services under providing services under the 
+the terms of lawful contract, has terms of lawful contract, has 
+secured access to any material secured access to any material 
+containing personal information containing personal information 
+about another person, with the about another person, with the 
+intent to cause or knowing that intent to cause or knowing that he 
+he is likely to cause wrongful is likely to cause wrongful loss or 
+loss or wrongful gain discloses, wrongful gain discloses, without 
+without the consent of the the consent of the person 
+person concerned, or in breach concerned, or in breach of a 
+of a lawful contract, such lawful contract, such material to 
+material to any other person, any other person, shall be liable 
+shall be punished with to penalty which may extend to 
+imprisonment for a term which twenty-five lakh rupees. 
+may extend to three years, or 
+with fine which may extend to 
+five lakh rupees, or with both. 
+
+The 41 41. Penalty for non- 41. Penalty for non-compliance 
+Aadhaar compliance with intimation with intimation 
+(Targeted requirements.—Whoever, requirements.—Whoever, being 
+Delivery of being an enrolling agency or a an enrolling agency or a 
+Financial requesting entity, fails to requesting entity, fails to comply 
+
+Page 19 of 20 
+ 
+
+
+
+and Other comply with the requirements of with the requirements of sub-
+Subsidies, sub-section (2) of section 3 or section (2) of section 3 or sub-
+Benefits sub-section (3) of section 8, section (3) of section 8, shall be 
+and shall be punishable with liable to a penalty which may 
+Services) imprisonment which may extend to one lakh rupees, or in 
+Act, 2016 extend to one year or with a fine the case of a company, with 
+
+which may extend to ten penalty which may extend to 
+thousand rupees or, in the case ten lakh rupees. 
+of a company, with a fine which 
+may extend to one lakh rupees 
+or with both. 
+
+ 
+
+Page 20 of 20

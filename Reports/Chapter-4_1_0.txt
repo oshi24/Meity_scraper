@@ -1,0 +1,9227 @@
+﻿CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+1 Electronic National e- - 975.00 - State Data Centres    
+Governance Governance Plan (SDC) 
+
+(Incl.  Operationalisatio   19 SDCs have been 
+(NeGP) was 
+
+ 108.00 State Data Centre n of SDCs declared Operational 
+approved by the 
+
+Cr for (SDC) is one of the  Utilization of   The implementation 
+Government on 
+
+NER) three components of more than 50% of of SDC is in progress 
+18th May 2006 
+
+the core infrastructure the SDC in 4 States 
+with a common 
+
+of the National e- Infrastructure (Lakshadweep, 
+vision, 
+
+Governance Plan Chhattisgarh, Jammu 
+ 
+
+implementation & Kashmir, and 
+(NeGP). Under the 
+
+methodology and  Make SDCs Mizoram) 
+SDC Scheme, it is 
+
+management cloud enabled 
+proposed to establish  DCOs (Data Centre 
+
+structure. It  Operators) have been 
+Data Centres in all the 
+
+comprises 31 selected in 2 States 
+States/UTs to  
+
+Mission Mode (Jharkhand and 
+consolidate services, Bihar). 2 States 
+
+Projects (MMPs) 
+applications and (Himachal Pradesh 
+
+having a singular 
+infrastructure in order and Assam) are 
+
+mission to make 
+to provide efficient undergoing Bid 
+
+all Government 
+electronic delivery of process management 
+
+services accessible for selection of a 
+G2G, G2C and G2B 
+
+to the common DCO and 3 States 
+services. These 
+
+citizen in his/her (Uttarakhand, Punjab, 
+services can be and Goa) are in the 
+
+locality, through 
+rendered by the States process of finalizing 
+
+efficient, 
+through common their SDC RFPs to 
+
+transparent and 
+service delivery initiate a competitive 
+
+133 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+reliable platforms seamlessly bid  process.The UTs 
+mechanisms. To supported by core of Dadra & Nagar 
+
+realize the vision connectivity Haveli and Daman & 
+Diu are in the process 
+
+of NeGP, the infrastructure such as 
+of finalizing their 
+
+Department of State Wide Area DPRs for DeitY‟s 
+Electronics and Network (SWAN) and approval. 
+Information Common Service 
+
+ 9 States are utilizing 
+Technology Centre (CSC) 
+
+more than 50% of the 
+(DeitY) has been connectivity extended SDC Infrastructure 
+entrusted with up to village level. Further, in order to 
+laying an SDC would provide make SDCs Cloud 
+elaborate common much functionality enabled, DeitY has 
+
+ICT infrastructure and some of the key sent a Template RFP 
+to select States for 
+
+platform for the functionalities are 
+initiating a bid process 
+
+use of all MMPs. central repository of for Cloud enablement 
+The common the state, secure data in the SDCs. 
+program support storage, online 
+components are delivery of services, 
+aimed at creating citizen 
+the right information/services 
+governance and portal, state Intranet 
+institutional Portal, disaster 
+mechanisms, core recovery, remote 
+infrastructure, management and 
+
+134 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+policies & service integration etc. 
+standards and the SDCs would also 
+necessary legal provide better 
+framework for operation & 
+adoption of e- management control 
+Governance in the and minimize overall 
+country. The plan cost of data 
+is being management, IT 
+implemented at resource management, 
+the central, state deployment and other 
+and local costs. 
+Government 
+
+ 
+levels.Under the 
+programme, a    State Wide Area    
+
+robust e- Networks (SWANs)  
+ To provide  
+
+infrastructure is 
+Under SWAN project, support to the 
+
+being created to Y has been 
+it is envisaged to States/UTs Deit
+
+facilitate Governments in issuing policy 
+connect all the State 
+
+deployment of terms of guidelines, advisories 
+Headquarters up to the 
+
+ICT solutions by implementing the to States/ UTs, for 
+Block level via 
+
+various Scheme.  
+steering the process 
+
+District/ sub- 
+Departments and 
+
+Divisional  To issue policy of deployment of 
+state  
+
+Headquarters, in a guidelines, SWAN in the
+Governments.  advisories to States/UTs. More 
+
+135 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Significant vertical hierarchical States/ UTs, for specifically, BSNL 
+progress has been structure with a steering the process being the crucial 
+made in the minimum bandwidth of deployment of stakeholder for the 
+
+SWAN. 
+implementation of capacity of 2Mbps per bandwidth 
+the core link. To this effect,  To resolve issues provisioning in the 
+infrastructure Government of Indi a with BSNL related project, various 
+components and has issued various to implementation discussions were held 
+also in most of the Guidelines/Advisories as BSNL is the with DOT/ BSNL 
+
+crucial stakeholder 
+Mission Mode to States/UTs from under the Working 
+
+for the bandwidth 
+Projects. time-to time to Group constituted for 
+
+provisioning in the 
+provide technical and project this purpose. The 
+financial Working Group has 
+support/assistance.  To monitor the dealt with various 
+These networks would SLAs in the implementation issues 
+
+States/UTs 
+be connected to the and has taken 
+NICNET through  To enhance the appropriate decisions, 
+appropriate interfaces utilisation of leading to issue of 
+at the level of bandwidth to more various circulars to 
+State/UT than 60% of the the circle offices of 
+
+existing link 
+headquarters. BSNL in the State/UT 
+
+capacity of 
+Presently, SWANs in States/UTs by for smooth 
+21 States are also connecting no of deployment of the 
+being integrated with horizontal offices connectivity for the 
+National Knowledge through the SWANs. One of the 
+
+136 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Network. SWAN. important 
+components of 
+
+ 
+SWAN is the Service 
+
+ To monitor the Level Agreement 
+
+performance of (SLA). To monitor 
+SWANs. the SLAs in the 
+
+States, DeitY has 
+empanelled Six Third 
+Party Auditor (TPA) 
+Agencies. The 
+States/UTs are 
+selecting the TPA 
+Agency from the six 
+empanelled agencies 
+for SLA monitoring. 
+
+ 
+
+SWAN proposals 
+from 34 States/UTs 
+have been approved, 
+with a sanctioned 
+total outlay of Rs. 
+1993.99 crore from 
+the Department. The 
+
+137 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+proposal for 
+implementation of 
+SWAN in the UT of 
+Andaman & Nicobar 
+Islands has been 
+approved by the 
+Empowered 
+committee and the 
+State of Goa has 
+implemented GOA 
+Wide Area Network 
+outside the SWAN 
+Scheme.  
+
+ 
+
+The SWANs in 31  
+States i.e. Andhra 
+Pradesh, Chandigarh, 
+Chhattisgarh, Delhi, 
+Gujarat, Haryana, 
+Himachal Pradesh, 
+Jharkhand, Goa, 
+Kerala, Karnataka, 
+Lakshadweep, 
+
+138 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Maharashtra, Orissa, 
+Punjab, Puducherry, 
+Sikkim, Tamil Nadu, 
+Tripura, Uttar 
+Pradesh, West 
+Bengal, Assam, 
+Bihar, Madhya 
+Pradesh, Uttarakhand, 
+Manipur, Arunachal 
+Pradesh, Mizoram 
+and Nagaland 
+Meghalaya and 
+Rajasthan have been 
+made operational . an. 
+J&K, Dadra & Nagar 
+Haveli, Daman & Diu 
+and Andaman and 
+Nicobar have initiated 
+the bid process to 
+identify the Network 
+Operator for 
+implementation.   
+
+ 
+
+139 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Under the SWAN 
+scheme it was 
+targeted to enhance 
+the utilisation of 
+bandwidth to more 
+than 60% of the 
+existing link capacity 
+of 15 States/UTs by 
+connecting no of 
+horizontal offices 
+through the SWAN .   
+So far 10 States /UTs, 
+namely Andhra 
+Pradesh, Tamil Nadu, 
+Tripura, Chandigarh, 
+Karnataka, Manipur, 
+Punjab, Uttar 
+Pradesh, Himachal 
+and West Bengal 
+have increased their 
+bandwidth to more 
+than 60% of the 
+existing link capacity. 
+Remaining five more 
+
+140 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+States as targeted will 
+be completed by 31-
+03-2013. 
+
+ 
+
+To monitor the 
+performance of 
+SWANs, the 
+Department has 
+mandated positioning 
+Third Party Auditor 
+(TPA) agencies by 
+the States/UTs. 24 
+States, i.e., Haryana, 
+Himachal Pradesh, 
+Punjab, Gujarat, 
+Karnataka, Kerala, 
+Tripura, Orissa, 
+Maharashtra, 
+Arunachal Pradesh, 
+Bihar, Madhya 
+Pradesh, 
+Chhattisgarh, Assam, 
+Tamil Nadu, 
+
+141 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Jharkhand, West 
+Bengal, UP, 
+Lakshadweep, 
+Andhra Pradesh, 
+Meghalaya, 
+Nagaland, Puducherry 
+and Mizoram have 
+empanelled the TPA 
+agencies for 
+monitoring the 
+performance of the 
+SWAN in their 
+respective State. 
+Remaining 
+States/UTs are in the 
+process of 
+empanelment of TPA. 
+Special arrangement 
+has been made with 
+BSNL for providing 
+bandwidth on 
+concessional tariff. 
+
+ 
+
+142 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+   Common Services   As on 31.03.2013, 
+Centres (CSCs)  125,034  CSCs have 
+
+ 
+been rolled out 
+
+The Government has 
+ covering thirty three 
+
+approved CSC 
+States/ UTs. As per 
+
+Scheme for  the decisions of the 
+establishing 100,000+ 
+
+10th Empowered 
+CSCs, in the rural 
+
+Committee Meeting, 
+areas of the country. 
+
+guidelines have been 
+These CSCs would be 
+
+issued by the 
+ICT enabled with 
+
+Department of 
+broadband 
+
+Electronics and 
+connectivity and 
+
+Information 
+would provide various 
+
+Technology to further 
+Government, private 
+
+streamline and 
+and social services at 
+
+expedite the process 
+the doorstep of the 
+
+of integrating CSC 
+citizens. The Scheme 
+
+like kiosks with the 
+is being implemented 
+
+CSC Scheme. A total 
+in Public Private 
+
+of 40,329 CSC like 
+Partnership mode. The 
+
+kiosks are likely to be 
+Scheme has been 
+
+integrated with the 
+approved at a total 
+
+CSC Scheme.  
+cost of Rs 5,742 crore 
+
+143 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+with the Government A Special Purpose 
+of India contribution Vehicle (SPV) has 
+being Rs 856 crore been incorporated and 
+and State established in July 
+Governments 2009. The CSC SPV 
+contribution being Rs namely „CSC e-
+793 crore. The Governance Services 
+balance funds of Rs. India Limited‟ is now 
+4093 crore would be fully functional and is 
+brought in by the assisting the State 
+private sector. Governments in the 
+
+overall project 
+management of the 
+scheme. Twenty-
+seven States have 
+registered CSCs on 
+the Online Monitoring 
+Tool developed at the 
+national level. User 
+Ids have been created 
+for 1,15,451 CSCs 
+and 74,818  CSCs 
+have been registered 
+
+144 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+under the tool.  
+
+Since the rollout of 
+CSC‟s across the 
+country is now almost 
+complete, it is 
+imperative that the 
+CSC network is 
+utilized for service 
+delivery in rural India. 
+States are being 
+encouraged to 
+leverage CSCs for 
+delivery of services, 
+especially G2C 
+services; increasing 
+the number of e-
+Government 
+transactions in rural 
+India.  
+
+As of December 2012, 
+CSC scheme 
+performance can be 
+gauged by the fact 
+
+145 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+that there are 16 
+States which have 
+over 70% transacting 
+CSCs. These States 
+are Andaman & 
+Nicobar, Andhra 
+Pradesh, Arunachal 
+Pradesh, Assam, 
+Chandigarh, Gujarat, 
+Jammu & Kashmir, 
+Karnataka, Kerala, 
+Lakshadweep, 
+Manipur, Meghalaya, 
+Pondicherry, 
+Rajasthan, Tamil 
+Nadu, and Uttar 
+Pradesh. In addition, 
+there are a total of 
+29,508 CSCs with 
+over 200 transactions 
+per month.  
+
+A special thrust is 
+being given to 
+
+146 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+promote the use of 
+CSCs for financial 
+inclusion in rural 
+areas so as to enhance 
+the reach of financial 
+inclusion which 
+would facilitate socio 
+economic 
+development of rural 
+areas. 
+
+   e-District    
+
+  Implementation e-District Pilot project 
+of e-District Pilot has been implemented 
+
+The Project aims to in remaining in the pilot 37 district 
+deliver high volume districts. States (UP, Assam, 
+services that are 
+
+ Approval of Maharashtra, Madhya 
+delivered from the 
+
+DPRs of Pradesh, Tamil Nadu, 
+District or Sub-district states/UTs. Kerala, Haryana, 
+level and are currently 
+
+Punjab, Uttarakhand, 
+not covered by any  Operatioalize 
+
+Mizoram, Orissa, 
+MMP under the PMUs at centre and 
+
+state level. West Bengal, Bihar, 
+NeGP. Under the e-
+
+Jharkhand, 
+District MMP,  Formation of 
+
+147 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+backend DeGS and hiring of Rajasthan). 
+computerization District Project 
+
+would be undertaken Managers.  
+
+and services would be Various guidelines for 
+delivered through the helping the States in 
+Common Service the implementation of 
+Centers established nation-wide rollout of 
+across the country. project have been 
+The e-District MMP released. The Detailed 
+will utilize the Project Reports (DPR) 
+infrastructure for State-wide rollout 
+currently being of e-District project 
+created under the from 31 States/ UTs 
+NeGP such as have been approved. 
+SWANs and SDCs. e- Program Management 
+District seeks to Units (PMUs) at the 
+radically improve the centre and also in the 
+way district States/ UTs have been 
+administration works operationalized. 
+and will provide Formation of District 
+essential services to e-Governance 
+the citizens. The e- Societies and 
+District MMP will be appointment of e-
+implemented in 2 District Manager in all 
+
+148 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+phases. Under Phase I, the Districts are   in 
+a Pilot project is being advanced stages of 
+implemented in 41 implementation. 
+districts in 16 States, Selection of 
+and under national Implementing 
+roll-out, the e-District Agencies in 10 States 
+Project will be rolled has been completed. 
+out in all the By 31st March 2013, 
+remaining districts of the e-District shall be 
+the country. made live in at least 
+
+100 districts across 
+the country. These 
+states include Kerala, 
+Tamil Nadu, Madhya 
+Pradesh, Andhra 
+Pradesh and 
+Chhattisgarh. At 
+present, e-District has 
+been made live in 49 
+districts. 
+
+   Capacity Building     
+
+   
+
+149 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+As part of the • Providing • SeMTs have been 
+National e- institutional support setup in 35 States with 
+Governance mandate, and ensuring 250 professionals 
+Department of Knowledge sharing from the open market 
+Electronics and among State e- including 11 officers 
+Information Mission Teams. on deputation from 
+Technology (DeitY), the Government. 6 
+
+ 
+Government of India orientation 
+has taken up the • Leadership programmes have 
+responsibility of orientation been conducted for 
+enabling e- programmes to their knowledge and 
+Governance across sensitize the skill development. 
+departments and political leadership 
+
+• A wide range of 
+across the country, in and policy makers 
+
+training programmes 
+a phased manner. on e-Governance 
+
+like Leadership 
+Given the diversity of 
+the country with  Meets, Specialized 
+
+Training for e-
+respect to its e-
+
+• Specialized Governance  
+readiness and 
+
+Training Programme (STeP), 
+experience in 
+
+Programmes for CIO‟s Programme, 
+implementing projects 
+
+senior and middle Orientation 
+of such nature in the 
+
+management level workshops and other 
+country, there are 
+
+officers in training modules  
+significant differences 
+
+150 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+in capacities of the States/UTs on key have been rolled out 
+States/UTs and areas of e- to build capacities of 
+Central Line Governance. Government officials 
+Ministries to at all levels.  
+
+ 
+undertake such 
+
+• More than 115 
+initiatives. It is in this • Preparation report 
+
+Specialized Training 
+background that on the HR Policy 
+
+programmes in e-
+DeitY felt the need to for e-Governance 
+
+Governance, covering 
+adopt appropriate by the Expert 
+
+more than 2500 
+strategies that involve Committee. 
+
+officers, have been 
+Capacity Building, to 
+achieve the goals of  conducted across the 
+
+country 
+NeGP. 
+
+• To conduct 
+Various • Pilot CIO training 
+
+worksshops and programmes for 
+
+programs like training 50 officers of 
+
+Leadership Meets, Central / State & UT 
+
+CIO‟s Programme, officials involved in 
+
+Orientation implementation of e-
+
+workshops and Governance projects 
+
+other training have been completed 
+
+modules. and proposal for 
+National rollout has 
+
+151 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ been approved. 
+
+• Devising a Formulation of HR 
+Framework for Policy for e-
+assessment of e- Governance: 
+Governance 
+Capacity Index  Devising a 
+
+Framework for 
+assessment of e-
+Governance Capacity 
+Index 
+ 
+
+ An agency has been 
+engaged for preparing 
+the Index. 
+
+   World Bank assisted    
+“India: e-Delivery of 
+
+  
+Public Services” 
+Project  DeitY has established 
+
+a dedicated Project 
+  
+
+Management Unit 
+Following approval of (PMU) at the national 
+a Development Policy level to help in an 
+Loan amounting to effective and efficient 
+US$ 150 million implementation of this 
+
+152 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+(about Rs 700 crore) project. Detailed 
+from the World Bank Guidelines on Project 
+for programme Development and 
+management and Project 
+financial support for Implementation have 
+National e- been issued to central 
+Governance Plan and state government 
+(NeGP), the departments for 
+Department of identification, 
+Electronics & development and 
+Information implementation of 
+Technology (DeitY) suitable project 
+has been utilising this initiatives. Till date, 9 
+support as a focal projects worth Rs 100 
+point to convene all crore have been 
+the associated sanctioned and 82 
+departments of the more project 
+central and state proposals are at 
+governments around a various stages of 
+concrete reform consideration. 
+agenda for e-
+governance in the 
+country. DeitY is 
+supporting critical 
+
+153 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+policy and 
+institutional actions of 
+Central/State/UT 
+Governments that 
+entail e-delivery of 
+services leading to 
+more robust 
+implementation of 
+NeGP, with 
+significant social 
+benefits for the 
+population and 
+positive impacts on 
+the poor. 
+
+   Awareness &    
+Communication 
+
+   
+ 
+
+   
+The success of NeGP 
+hinges not only on  Awareness  • Outreach activity 
+
+amongst citizens commenced in nearly 
+accessibility and 
+
+ 3000 CSCs in 25 
+availability of the 
+
+States 
+information and 
+
+154 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+various services but  • Citizen Engagement 
+also awareness and Social Media 
+
+ 
+regarding the Frameworks notified 
+programme, effective  
+
+• Work on 
+branding of NeGP and 
+finally, a  Implementation 
+
+Strategy for Citizen 
+communication 
+
+ Engagement & Social 
+strategy that addresses 
+
+Media Frameworks 
+the above two. The  
+
+initiated 
+objectives of the 
+Awareness &  
+
+• Static version of 
+Communication 
+
+ NeGP Portal, dynamic 
+strategy for NeGP version under testing 
+umbrella campaign is:  
+
+• 7 episods of NeGP 
+  TV Series completed 
+
+•To build NeGP as an  • Awareness 
+umbrella/corporate workshops held at 
+brand  Building  NeGP 
+
+as a distinct Brand District and Sub 
+
+ District levels in 
+• To create awareness 
+
+Manipur, Assam, 
+about e-Governance 
+
+ Rajasthan & 
+services & service 
+
+Himachal Pradesh. 
+
+155 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+delivery points   
+
+• To expedite   
+ownership/stake of 
+
+ • NeGP Theme Song 
+implementers in 
+
+launched at National 
+NeGP  
+
+Conference on e-
+
+ Governance held at 
+Bhubaneswar, Odisha 
+
+ 
+• Process initiated to 
+
+ declare National e-
+Governance Day 
+
+ Motivating other 
+stakeholders • 6 New 
+
+Advertisements and 4 
+new films on NeGP 
+and CSC commenced 
+
+ 
+
+• Funding @ Rs. 2 
+Lac released to 41 
+Central and State 
+Universities to 
+organize e-
+
+156 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Governance related 
+seminars of which 29 
+workshops organized  
+
+• Supported 20 
+workshops and 
+seminars with external 
+organizations  
+
+• 21 State 
+Consultation 
+Workshops were 
+organized across 20 
+states 
+
+• 5th IFIP World IT 
+Summit 2012 was 
+organized. 
+
+   State Portal, State   • DPR and funding of 
+Service Delivery 31 states approved 
+Gateway (SSDG) & and Rs. 122.94 Crores 
+Electronic Form released to the 
+application states/UTs. 
+
+The issue of enabling • Out of the approved 
+
+157 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Service Delivery is 31 State /UT 
+being addressed by proposals, 28 
+earmarking funds to states/UTs have 
+the tune of Rs. 400 Cr floated the RFP for 
+saved out of the funds the selection of the 
+of the sanctioned plan Implementing 
+for CSC Scheme, for Agency for the 
+establishing State project. 
+Portals, State Services 
+
+• Out of these 28 
+Delivery Gateway and 
+
+RFPs: 
+Gaps in infrastructure. 
+
+     • 4 states/ UTs are 
+This project creates 
+
+in the process of 
+State Portals that will 
+
+issuing the 
+host electronic forms 
+
+LoI/Contract to the 
+to offer convenient 
+
+selected agency.  
+and easy services to 
+citizens. This project   • 12 states/ UTs are 
+leverages the existing in the implementation 
+e-Governance phase. 
+infrastructure like 
+CSCs, SDCs and   • 4 states/ UTs are in 
+
+SWANs. the final stage of 
+implementation and 
+
+This project intends to 
+
+158 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+provide easy, are likely to Go-Live 
+anywhere and anytime by March 2013. 
+access to Government 
+
+  • 9 states have gone 
+services (both 
+
+live 
+informational & 
+transactional). The 
+project aims to reduce 
+number of visits of 
+citizens to a 
+Government office / 
+department for 
+availing the services. 
+It also aims to reduce 
+administrative burden 
+and service fulfilment 
+time & costs for the 
+Government, citizens 
+and businesses and 
+creating a more 
+efficient 
+communication 
+system through a 
+portal. The major 
+components of this 
+
+159 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+project include the 
+state portal, electronic 
+forms, the services 
+delivery gateway, gap 
+infrastructure and 
+training. 
+
+Guidelines have been 
+formulated to provide 
+Technical and 
+Financial assistance to 
+the States for setting 
+up State Portals, State 
+Service Delivery 
+Gateways (SSDGs) 
+and Electronic Forms. 
+As per these 
+guidelines, financial 
+assistance shall be 
+provided to the 
+States/UTs for 
+creation of state 
+portal, SSDGs and 
+electronic Forms and 
+
+160 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+meeting the 
+operational expenses 
+for a period of three 
+years. 
+
+In order to facilitate 
+the quick 
+implementation and 
+roll out of the project, 
+DeitY has empanelled 
+5 consultants who will 
+assist the states in 
+preparation of the 
+proposals and in the 
+bidding and selection 
+process of 
+Implementing 
+Agencies. DeitY has 
+also empanelled 6 
+Implementing 
+Agencies which can 
+bid for the state 
+projects. 
+
+161 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+   Mobile Seva (Mobile    
+Governance) 
+
+ 
+Initiative 
+
+DeitY had initiated 
+As an extension of the 
+
+proof-of-concept 
+NeGP vision, and in 
+
+(POC) for the Mobile 
+cognizance of the vast 
+
+Services Delivery 
+mobile phone 
+
+Gateway (MSDG) 
+subscriber base in the 
+
+project in March 2011 
+country, it has been 
+
+to study the outcomes 
+decided to also 
+
+and the way forward 
+provision for access of 
+
+in taking the mobile 
+public services 
+
+initiative in the 
+through mobile 
+
+country. MSDG was 
+devices, thereby 
+
+operationalized in 
+establishing mobile 
+
+July 2011 and has 
+Governance (m-
+
+now become the core 
+Governance) as a 
+
+infrastructure for 
+compelling new 
+
+enabling the 
+paradigm within the 
+
+availability of public 
+ethos of e-
+
+services through 
+Governance. As part 
+
+mobile devices. It is 
+of its commitment to 
+
+intended to be used as 
+m-enable the delivery 
+
+a shared infrastructure 
+
+162 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+of public services, by the Central and 
+DeitY has developed State Government 
+and notified the Departments and 
+Framework for Agencies for 
+Mobile Governance in delivering public 
+The Gazette of India services through 
+in February 2012. The mobile devices.  
+major policy 
+
+ 
+recommendations of 
+the Framework for MSDG is being 
+Mobile Governance developed around 
+are as follows: open standards and 
+
+cloud-based solutions 
+• Web sites of all 
+
+by DeitY through C-
+Government 
+
+DAC. MSDG is 
+Departments and 
+
+currently being scaled 
+Agencies shall be 
+
+up for implementation 
+made mobile-
+
+at the national level 
+compliant 
+
+for meeting the ever-
+• Open standards increasing demands 
+shall be adopted for from government 
+mobile applications departments 
+for ensuring the interested in reaching 
+interoperability of out to the citizens 
+
+163 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+applications across through mobile 
+various operating phones. Under the 
+systems and devices.  key components of 
+
+MSDG: 
+• Uniform/ single 
+pre-designated The SMS channel of 
+numbers (long and the MSDG was 
+short codes) shall be launched to on short 
+used for mobile-based code “51969” allotted 
+services to ensure by DoT to DeitY. For 
+convenience  “PUSH SMS”, 158 
+
+Central and State 
+• All Government 
+
+Departments have 
+Departments and 
+
+been integrated, and 
+Agencies shall 
+
+approximately 2.6 
+develop and deploy 
+
+Crore SMSes have 
+mobile applications 
+
+been pushed. For 
+for providing their 
+
+“PULL SMS”, 176 
+public services 
+
+unique services have 
+through mobile 
+
+been operationalized. 
+devices. 
+
+The m-Appstore 
+under the MSDG was 
+opened in January 
+2012. So far, 26 live 
+
+164 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+and 50 generic mobile 
+applications (m-apps 
+or apps) have been 
+developed and hosted. 
+Currently the apps are 
+available on the 
+Android platform. 
+
+End-to-end mobile 
+applications are being 
+developed for 
+Election Commission 
+of India that have 
+been deployed in the 
+State elections in 
+Himachal Pradesh 
+and Gujarat. 
+
+DeitY has also been 
+allotted a “Category-
+I” 3-digit short 
+code”166” by DoT. It 
+is planned to use 
+“166”offering for 
+Government services 
+
+165 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+by various central and 
+state government 
+departments. 
+
+   National Service    
+Delivery Gateway 
+(NSDG)  ISMS pre-
+
+assessment audit has 
+
+NSDG is a been completed. 
+
+middleware 
+ End to end 
+
+infrastructure acting operationalization of 
+as a standard based DR solution for 
+routing and a message NSDG has been 
+
+switch de-linking the achieved. 
+
+back end departments 
+ Integration has been 
+
+from the front-end successfully 
+service access completed in staging 
+providers. This environment for PAN 
+facilitates standards verification service of 
+
+based interoperability CBDT and e-Migrate 
+application. Go live 
+
+and integration to 
+has been planned in 
+
+existing and new e- 2013. 
+governance 
+applications. A pilot  Source code 
+
+implementation has analysis by CERT-In 
+
+166 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+been successfully and incorporation of 
+developed and tested. recommendations into 
+
+The National Gateway NSDG source code 
+for security 
+
+has been implemented 
+enhancement has 
+
+by CDAC and is live been completed. 
+since Aug'08. 
+
+   e-Pramaan–  e-    
+authentication for 
+Public Services  “e-Pramaan: 
+
+Framework for e-
+
+As a part of NeGP Authentication” has 
+been notified  in The 
+
+(National e-
+Gazette of India. 
+
+Governance Plan), 
+several government  e-Pramaan portal 
+departments/ agencies (www.epramaan.gov.i
+
+have enabled n) has been 
+
+electronic delivery of developed. Users can 
+register on the portal 
+
+their public services. 
+and would be able to 
+
+These services are sccess access public 
+provided to citizens services with the 
+over internet as well facility of Single 
+as through mobile Sign-On (SSO) 
+
+devices. The online 
+ e-Pramaan gateway  
+
+and mobile based 
+
+167 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+service delivery has been made 
+mechanisms of operational to provide 
+
+Government of India Level 1 and Level 2 
+authentication 
+
+have generated the 
+services. 
+
+need for electronically 
+authenticating the  e-Pramaan gateway 
+identity of the users so has been developed to 
+
+that each service or provide ASA services 
+for Aadhaar based 
+
+benefit reaches its 
+authentication. 
+
+intended recipient in a 
+secured manner.  It  A pilot with e-Pass 
+has also necessitated application of Centre 
+
+electronic for Good Governance 
+
+authentication of (CGG), Andhra 
+Pradesh has been 
+
+Government websites 
+completed. 
+
+in order to build trust 
+among the users. e-  Integration 
+
+Pramaan addresses the guidelines for 
+
+e-Authentication departments have 
+been formulated. 
+
+needs by providing a 
+guiding framework to 
+all government 
+departments and aims 
+to establish uniform 
+
+168 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+electronic 
+authentication 
+mechanisms. Identity 
+management, e-
+Authentication, 
+Authorization, 
+Credential 
+Registration, 
+Permission 
+Assignment and 
+Single sign-on are key 
+components of e-
+Pramaan. It also 
+envisages creation of 
+e-Pramaan gateway 
+with a centralized 
+identity directory. e-
+Pramaan gateway will 
+be used as a shared 
+infrastructure by 
+central and state 
+government 
+departments/agencies 
+for their e-
+
+169 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Authentication needs 
+and will incorporate 
+Aadhaar based 
+authentication 
+mechanisms provided 
+by UIDAI. 
+
+   India Portal    
+
+India Portal is a Content Enhancement 
+Mission Mode Project - This is an ongoing 
+in the integrated activity and content is 
+service category under regularly enhanced 
+the NeGP. This Portal under different 
+is envisaged to be a sections/modules of 
+unified portal that will India Portal namely 
+provide 'single Business, Overseas, 
+window access' to Citizen, Governments, 
+information and Sectors, Know India 
+services to be and Services 
+electronically 
+
+Award ceremony for 
+delivered from all 
+
+Web Ratna – Awards 
+state sector 
+
+were given in 8 
+institutions and 
+
+different categories 
+
+170 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+organizations. for Government 
+Ministries/ 
+Departments/States/O
+ffices to promote 
+exemplary e-
+governance initiatives. 
+
+Training and support 
+for has been provided 
+for the 
+implementation of 
+website design 
+guidelines. 
+
+   Standards for e-    
+Governance 
+
+ Mechanism for 
+Standards for e- formulation of MDDS 
+
+Governance are a high in various domains 
+
+priority activity which has been approved. 
+
+will ensure sharing of  MDDS for 
+information and Panchayati Raj & 
+seamless PDS & Health have 
+
+interoperability of been initiated. 
+
+data and e-
+  Best practices and 
+
+171 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Governance Standard document 
+applications under for preservation of e 
+
+NeGP. records have been 
+drafted. 
+
+ Technology 
+Standards in 
+Interoperability 
+Framework for e-
+Governance (IFEG) 
+have been notified in 
+June 2012. 
+
+2 National Provide wide  754.00  Cyber Security   Enhancement of 
+Informatics range of E- security in UP and 
+Centre (incl. Network and   
+
+Governance Chhattisgarh States.  
+75.00 application security 
+
+(NIC) infrastructure and Enhanced  March, Implementation of 
+Cr for audit and hardening 
+
+services in the Securing new Data security of 2013 SIEM solution in 
+NER) 
+
+Country at various Centres NICNET and progress. 
+levels right from Enhancement of  
+
+services Implementation of 
+Central security at NIC state Patch management 
+Government, State centres  solution in North 
+
+Providing different 
+Governments to Block. Checking 
+
+level of Cyber 
+district Security training to vulnerabilities in the 
+administrations in NICNET users servers in the Data 
+their initiatives 
+
+172 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+towards providing  Centres in States. 
+good Governance 
+
+ 
+to the people. 
+
+Security on NICNET 
+enhanced in UP and 
+Chhattisgarh. 
+
+ 
+
+          
+Certifying Authority  
+    
+
+Setting up New    
+
+Registration 
+DSC Subscribers March, RA offices have been 
+
+Authorities (RA) 
+will be serviced by 2013 set up in Mumbai, 
+
+ three new RA Pune and other 
+ 
+
+offices in NIC location. 
+ States Centres  to  
+
+ 
+enable better 
+
+ 
+support to the   
+
+ 
+ subscriber and 
+
+ 
+Reduce the delivery  
+
+ 
+time  
+
+173 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+    
+
+ Augmentation of   
+CA Services to 
+
+   
+cater to specialized 
+
+ application of e-   
+governance and 
+
+Enhancement of CA Enhance the March,  
+Services for security features of 2013 
+
+More than 50,000 
+promotion of e- e-Governance 
+
+ DSC‟s issued to 
+Governance  applications 
+
+Government 
+
+ Employees. 
+
+      Design,    
+Development, 
+
+   
+implementation 
+of  e-governance    
+applications at 
+various    
+
+locations/sites in 
+   
+
+sectors such as : 
+
+   
+ Public 
+
+distributions  Faster  services March, These applications 
+(e-PDS) 
+
+174 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ Govt. to citizen 2013 have been 
+Procurement  Ease of use for implemented.. 
+(e- end-users  
+Procurement)  Better 
+
+ Health (e- management   
+
+Hospital)  
+ 
+
+ Office 
+Management Resulting in 
+
+ 
+(e-office) better e-
+
+ Judiciary (e- Governance 
+courts) 
+
+ Rural 
+development 
+(MGNREGS, 
+Punchayat 
+Suite, 
+RuralSoft etc.) 
+
+ Transport 
+(Vahan, 
+Sarathi) 
+
+ Immigration, 
+Visa and 
+Foreigners 
+Registration & 
+Tracking 
+(IVFRT) 
+
+ Property 
+
+175 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Registration 
+ Land 
+
+Records,etc. 
+ 
+
+      Videoconferencing    
+infrastructure 
+development    
+ 
+15 State units and    
+
+some selected district 
+centers would be    
+
+augmented with 
+More usage and Dec-  2012 Delivered and 
+
+additional VC facility 
+ better installed.  
+
+ 
+7 states having more communication 
+
+ 
+than 30  districts facilities  
+would be augmented 
+
+ 
+   
+
+ 
+To meet local needs Sept-2012 
+and improvement Augmentation carried 
+of VC facilities  
+
+out. 
+
+ 
+ 
+
+ 
+
+176 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+      Remote Sensing &    
+GIS 
+
+Service Oriented March, Data From various 
+National GIS National GIS 2013 sources have been 
+Infrastructure, Image Framework with updated and validated. 
+
+ 
+as well as vector GIS Web Services/APIs 
+services, priority to service various  
+sector applications & E-governance & 
+training planning users 
+
+      Data Centre   
+ 
+
+ To provide   
+
+robust and 
+ Enhancement Dec.2013 Enhancement 
+
+scalable 
+of National Completed 
+Data Centre at infrastructure at  
+Shastri Park National Level  
+Delhi and for e-  
+
+Pune    governance  
+ 
+
+ Enhancement services. 
+of NIC State  
+
+Oct., 2012 
+level Data  
+
+Enhancement Done 
+Centres.  
+  
+
+ 
+ National Data 
+
+177 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Centre at March,  
+Bhubaneswar 2013 
+to be  
+established  
+ SFC has been 
+
+approved. 
+
+      High Speed   150 District links have 
+Terrestrial Circuits been upgraded.  
+   
+
+Secondary 100 Mbps 
+Operationalization of   
+
+links from RAILTEL/ 
+connectivity capacity 
+
+To facilitate various March, PGCIL are installed 
+and Bandwidth  
+
+Pan-India e-gov. 2013 apart from existing 
+
+projects Primary link on 
+Creation of   multiple 
+
+ BSNL. 
+virtual private 
+network to cater 
+various mega e-gov 
+projects. 
+
+ 
+
+      NICNET    
+International 
+Gateway project    
+ 
+
+178 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Gateway Bandwidth    
+will be upgraded to 20 
+
+Enhanced and March, NICNET Internet 
+Gbps  
+
+efficient availability 2013 Gateway is already 
+of Internet Services enhanced  and new 
+
+ 
+Gateway will be 
+installed at Chennai 
+
+3 National The objective of - 360.00 - NKN will NKN will facilitate End of FY  
+Knowledge the National interconnect all creation, 2012-13 
+
+(incl. 
+Network Knowledge institutions engaged acquisition and  
+
+Network is to 25.00 in research, higher sharing of 
+(NKN) 
+
+bring together all Cr. for education and Knowledge  
+NER) 
+
+ the stakeholders in scientific resources among 
+Science, development in the the large  
+
+ 
+ Technology, country, over a participating 
+
+ 
+Higher Education, period of time.  Institutions; 
+
+ 
+Research &  collaborative  
+Development, and The output of the research; 
+Governance with project will be a high countrywide  
+speeds of the order capacity countrywide classrooms 
+of gigabits per Infrastructure at (CWCR) etc. and  
+second coupled education & research help the country to 
+with extremely Institute level, which evolve as  
+low latencies; will be available Knowledge 
+through PoPs in 24x7 to support Society.  
+the respective education and 
+
+179 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+institutions/ research application,   
+organisation. and other application 
+ as envisaged by these  
+
+institution which 
+require very high  
+
+bandwidth.  
+ 
+
+ 
+
+ 
+FY 2012-13 
+
+ 
+*Budget Provision 
+was Rs. 360 cr at BE 
+
+ 
+stage and it was 
+revised to Rs. 152.19  
+Cr. against the 
+projected outlay of  
+Rs 2406 cr.  Out of 
+which Rs. 3.39 Cr.  
+released for Initial 
+Phase which excludes  
+Rs. 0.61 Cr. as 
+interest adjusted. An  
+amount of Rs. 118.80 
+Cr. released for Final  
+
+Phase.  The total 
+amount released Rs.  
+
+122.19 Cr.  The 
+balance could not be 
+
+180 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+released due to  
+instructions imposed 
+by MOF.    
+
+  
+
+Target  for 2012-13:   
+
+i. To complete (i) A total of 988 links 
+the NKN backbone 
+
+to Institutions have 
+for the CORE 
+(which includes all been commissioned 
+
+the POPs at the state and made operational. 
+
+level). This includes 274 
+ links to institutions 
+ under NMEICT, 
+ which have been 
+ 
+
+migrated to NKN. 
+ 
+
+ii. Extending the 
+(ii) SWAN have been 
+
+NKN connectivity to 
+integrated with NKN 
+
+additional 350 
+institutes. for a total of 21 
+
+ states/UTs are:  
+Andhra Pradesh, 
+
+ Gujarat, Karnataka, 
+Tamil Nadu, Uttar 
+
+ 
+Pradesh, Maharashtra, 
+
+181 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ Pondicherry, 
+Chhattisgarh, 
+
+ 
+Rajasthan ,Bihar , 
+
+ Himachal Pradesh, 
+West Bengal, Assam, 
+
+ Chandigarh, Odisha, 
+Madhya Pradesh, 
+
+ 
+Haryana, Tripura, 
+
+ Sikkim, Kerala, Delhi. 
+
+iii. Completion of (iii) SDC has been 
+the infrastructure integrated with NKN 
+work and for a total of 17 
+operationalization of States/UTs are:  
+all POPs at state 
+
+Gujarat, Karnataka, 
+level. 
+
+Tamil Nadu, 
+ 
+
+Maharashtra, Uttar 
+ Pradesh, Rajasthan, 
+
+Manipur, Meghalaya, 
+ 
+
+Tripura, West Bengal, 
+
+ Andhra Pradesh, 
+Odisha, Chandigarh, 
+
+ Haryana, Sikkim, 
+Kerala, Madhya 
+
+182 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ Pradesh. 
+
+iv. Create various (iv) CUG for CDAC 
+Test-bed created. 
+infrastructures for 
+research in the field  
+of networks and 
+security.  
+
+ 
+
+(v) CUG for CSIR 
+v. Facilitating done and created an 
+
+implementation of 
+integration template 
+
+model projects 
+indentified by to enable CSIR-ONE 
+
+MPEC and project . This is their 
+
+monitoring them on ERP solution. 
+a timely basis. 
+  
+
+vi. Establishment (vi) NKN is now 
+of international connected with  
+R&D connectivity & TEIN4 
+internet gateways. 
+  
+
+vii. International (vii) NKN Connectivity 
+connectivity with has been extended to 60 
+other NRENs. 
+
+183 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ district links. 
+
+viii. Extending the (viii)  NKN PoPs are 
+NKN connectivity to created at Guwahati, 
+secondary PoPs of 
+
+Hyderabad, Bangalore, 
+NKN at the district 
+
+Bhopal and Mumbai. 
+headquarter level. 
+
+ 
+ 
+
+ix. Operationalizati
+(ix) NKN has 
+
+on of Data Centre at 
+NKN to deliver conducted 12 
+
+common services (as workshops across the 
+mentioned in the country including a 
+figure) to all the National Level 
+member organizations Workshop at IIT, 
+and establishment of a 
+
+Mumbai. 
+full-fledged Network 
+Monitoring Centre. 
+ 
+
+Procurement of 
+equipment for 
+connecting the 
+remaining institutions 
+under NKN. 
+
+ 
+
+184 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+4. Manpower Human Resource - 127.69 -  Continuation of Availability of March 2013 Academic Activities: 
+Development Development in Information trained security 
+(incl. Skill the country in the (incl. Security professionals in  The Resource 
+Development area of 27.00 Curriculum at Centres (RCs-
+in IT) Industry/Governme
+
+Information Cr. for Certificate/B.Tech 06)/Participating 
+Security.   nt. Institutes (PIs - 33) 
+
+NER) / M.Tech/ Ph.D 
+ levels  have launched 
+
+ 
+ academic courses on 
+
+ Information Security 
+More secured 
+
+ Continuation of from doctoral level 
+ training of environment for 
+
+to short-term level; 
+Government BPO, Commerce So far more than 
+
+ Officials and and governance. 36,000 students 
+ have been trained/ 
+
+  undergoing training 
+ in various long-
+
+ Reduction in Cyber term/ short-term 
+ Continuation of crimes 
+
+ courses at these 
+Awareness institutes.   
+Programmes for 
+
+  Four (04) 
+school children, Faculty training 
+
+ students, teachers programmes for PIs 
+etc.  organized through 
+
+  TIFR & IISc. 
+ Information 
+
+ Security Labs set up 
+at all the RCs and 
+
+185 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ PIs. 
+ Schemes for 
+
+ Travel Fellowship 
+for attending 
+
+ conferences, paper 
+presentation, short-
+
+ 
+term courses, 
+workshops, tutorials 
+etc. for students and 
+faculty of RCs/PIs, 
+and Revised Ph.D 
+Scholarship/Fellows
+hip for students of 
+RCs/PIs evolved and 
+launched. 
+  
+Government Officer 
+Training: 
+implemented 
+through six 
+implementing 
+agencies viz. NIC, 
+CERT-In, STQC, 
+CDAC DOEACC 
+Society, ERNET 
+
+186 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+India. 
+
+ Organized 
+training of seventy 
+eight (78) Master 
+Trainers so far 
+through IISc. 
+Bangalore at ISTM, 
+Delhi, IISc., 
+Bangalore & CMU, 
+USA.  
+ Organized an 
+Advanced level 
+training programme 
+for a batch of 20 
+participants at 
+CMU, USA through 
+IISc. Bangalore. 
+ Organised 
+training of one more 
+batch of Master 
+Trainers at ISTM, 
+Delhi.  
+ Various 
+Training 
+Programmes for 
+Government 
+
+187 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Officers are being 
+conducted by six (6) 
+Implementing 
+Agencies.  
+ A modular 
+courseware on 
+Information Security 
+(10 Modules) for 
+short duration 
+training programmes 
+has been 
+designed/developed 
+through CDAC, 
+Hyderabad. The 
+courseware has also 
+been integrated with 
+e-learning tool (e-
+Sikshak) and hosted 
+through website by 
+C-DAC Hyderabad. 
+ 
+
+Information Security 
+Awareness: 
+implemented 
+through CDAC 
+
+188 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Hyderabad. 
+
+ So far 464 
+workshops have 
+been organized 
+across the country 
+covering about 
+17,706 Teachers/ 
+Parents/ CSC/ 
+NGOs, etc., and 
+about 46,462 school 
+children/ Engg. / 
+Degree college 
+students.  
+ During these 
+workshops, around 
+35,400 Awareness 
+Kits (with 
+promotional 
+material and Hand 
+Books) were 
+distributed.  
+ Hindi version 
+of Security 
+Awareness 
+Handbook 
+developed and 
+
+189 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+10,000 copies were 
+distributed. 
+ 30 posters on 
+various topics of 
+Information Security 
+Awareness were 
+designed and around 
+72,200 posters were 
+distributed to target 
+users. Further, 
+around 30,000 
+stickers were 
+distributed in 
+Mumbai Internet 
+Safety Week 2010 
+in association with 
+Mumbai Cyber 
+Police, NASSCOM, 
+and DSCI. 
+ Fifteen (15) 
+cartoon videos 
+developed for 
+children. 
+ A dedicated 
+website for 
+information security 
+awareness 
+
+190 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+(http://www.infosec
+awareness.in) has 
+been developed.  
+ Course 
+material like 
+guidelines for XP, 
+Linux, wireless 
+configurations 
+developed.  
+ Several 
+Security e-Books 
+developed (Security 
+Guidebook, Security 
+Tool Kit, Children 
+Hand Book, 
+Guidebook for 
+Teachers and 
+Parents) and made 
+available on the web 
+site - 8500 
+downloads so far.  
+ 
+
+Certification 
+Scheme for 
+Information Systems 
+Security 
+
+191 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Professionals: 
+implemented 
+through DOEACC 
+Society. 
+
+ A national 
+level certification 
+scheme for 
+Information Systems 
+Security 
+professionals 
+evolved with 
+DOEACC 
+Gorakhpur as nodal 
+centre. The scheme 
+consists of three 
+levels (both in 
+regular as well as 
+direct mode) viz.  
+ Level-1: 
+Certified System 
+Security Analyst 
+(CSSA) - Launched 
+in July 2010. 
+ Level-2: 
+Certified System 
+Security 
+
+192 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Professional (CSSP) 
+- Launched in 
+January 2011. 
+ Level-3: 
+Certified Forensic 
+Professionals 
+(CFP)/ Certified 
+Information System 
+Security Auditor 
+(CISSA)/ Certified 
+System Security 
+Solution Designer 
+(CSSD) - Launched 
+in October 2011.  
+ 484 candidates 
+for Level-1; 101 
+candidates for 
+Level-2; and 28 
+candidates for 
+Level-3 have been 
+registered. 
+ So far four 
+exams have been 
+conducted for Level-
+1, three exams 
+conducted for Level-
+2 and one exam has 
+
+193 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+been conducted for 
+Level-3.  48 
+candidates have 
+cleared Level-1, 12 
+candidates have 
+cleared Level-2 and 
+4 candidates have 
+cleared Level-3. 
+Miscellaneous 
+
+ Two Appraisal 
+Workshops covering 
+all the RCs/PIs and 
+implementing 
+agencies conducted 
+so far at IIT Madras 
+and IIT Guwahati. 
+ In line with the 
+recommendations of 
+the PRSG, the 
+duration of the  
+ ISEA Project 
+has been extended 
+up to 31.3.2013. 
+ 
+
+  Human Resource     Training of 250 Create skilled Dec 2012  NIELIT Centre, 
+Development in students each by manpower in the (NIELIT Shillong 
+
+194 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+the North-Eastern NIELIT Centres at area of IECT   Shillong) (Meghalaya) has 
+Region Shillong leading to socio- commenced 
+
+July 2013 
+(Meghalaya), economic operations from 
+
+(NIELIT 
+Gangtok (Sikkim) development of the December 2009. 
+
+Gangtok) 
+and Itanagar region.  So far 1366 
+(Arunachal Pradesh)  students have been 
+
+enrolled/trained in 
+January various long term 
+
+2014 and short term 
+(NIELIT courses since 
+Itanagar) inception.  
+
+  NIELIT Centre, 
+Gangtok (Sikkim) 
+
+ 
+has commenced 
+operations from 
+December 2010. 
+DOEACC courses 
+„O‟ level in IT, 
+„CCC‟, „BCC‟ and 
+other short term 
+course have been 
+started. So far 580 
+students have been 
+
+195 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+enrolled in various 
+long term and short 
+terms courses since 
+inception. 
+
+ NIELIT Centre, 
+Itanagar 
+(Arunachal 
+Pradesh) has 
+commenced 
+operations from 
+February 2011. 
+The centre is 
+presently offering 
+DOEACC „O‟ & 
+„A‟ level course in 
+IT, CCC and other 
+short term courses. 
+So far 514 students 
+have been enrolled 
+in various long 
+term and short 
+terms courses since 
+inception. 
+
+196 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  Setting up of    Setting up of Regional Create skilled Nov 2014  NIELIT has 
+Regional Institute Institute of e-Learning manpower in the obtained land 
+of e-Learning & & Information area of IECT around 42 acres 
+Information 
+
+Technology at Ajmer leading to socio- from State Govt. of 
+Technology at 
+Ajmer (Rajasthan) (Rajasthan) economic Rajasthan free-of-
+
+development of the cost. Project 
+region.  Management 
+
+Consultant has 
+been appointed for 
+construction 
+activities of 
+NIELIT campus. 
+Necessary Campus 
+Drawings 
+prepared.  
+
+ NIELIT Centre in 
+Ajmer District at 
+Kekri has started 
+training programs 
+since September 
+2012 in DOEACC 
+„O‟, „A‟ level in IT 
+and „O‟ level in 
+
+197 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Computer 
+hardware. So far 
+117 students are 
+undergoing 
+training programs.  
+
+  IT Skill     Training in IT Skills To reach IT Feb 2013  Training 
+development for to improve the education to remote programme on IT 
+the disadvantaged employability of the corners of the Skills – 17,657 
+segments of the 
+
+rural youth country, including students 
+society in 9-10 
+States and one UT belonging to SC/ST rural as well as trained/undergoing 
+
+& Minority disadvantaged training/ scheduled 
+Communities - segments of for training. 
+48,000 students population such as 
+
+ 
+SC/ST, OBC, 
+
+ 
+disabled persons,  
+
+ Training program on minorities, 
+
+ITES-BPO economically  Training 
+
+(Customer Care and weaker sections, programme on 
+
+Banking) to improve etc.   ITES-BPO 
+(Customer Care 
+
+the employability of 
+and Banking) – 
+
+the rural youth 
+4,808 students 
+
+belonging to 
+trained/undergoing 
+
+Women, SC/ST & 
+
+198 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Minority training/ scheduled 
+Communities - for training. 
+9,000 students 
+
+ 
+ Training in 
+
+ Training 
+Electronics 
+
+programme on 
+Equipment Repair & 
+
+Electronics 
+Maintenance to 
+
+Equipment Repair 
+improve the 
+
+& Maintenance – 
+employability of the 
+
+10,002 students 
+rural youth 
+
+trained/ undergoing 
+belonging to SC/ST 
+
+training/ scheduled 
+& Minority 
+
+for training. 
+Communities - 
+32,400 students.  
+
+ 
+
+  Advanced Faculty     To impart advanced Skilled engineering Jun 2013  A total of 495 
+Training in training through faculty members faculty members 
+Emerging Trends innovative and with hands-on from 20 states in 
+of Hardware, 
+
+participative exposure to India were trained 
+Embedded 
+Systems and learning-teaching industry relevant under this 
+
+Information approaches within a areas of IECT.  programme.  
+
+Technology - C- project based 
+
+199 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+DAC Hyderabad training framework   Six(6) One-day 
+to 500 engineering Workshops/Semina
+
+ 
+faculty members. rs were conducted 
+
+ covering latest 
+ 
+
+technological 
+Research 
+
+ To conduct ten trends and possible 
+Orientation to 
+
+Workshops/ research directions 
+faculty members 
+
+Seminars on latest in relevant topics. 
+who attended the 
+
+technological trends The topics covered 
+training programs 
+
+and possible are Cloud 
+in the area of IECT.   
+
+research that can be Computing, 
+
+taken up in IT. Mobile and 
+Ubiquitous 
+learning, W-
+Suraksha: Securing 
+Web, Information 
+Technology, 
+Computers, 
+Telecommunicatio
+n and Electronics 
+in Intelligent 
+Transportation 
+Systems, Open 
+Source 
+
+200 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Technologies etc. 
+
+ 
+
+  Internet    Roll out of Availability of June 2012 ICANN has 
+Proliferation & Internationalized Domain Names in a delegated 7 ccTLDs 
+Governance: Domain Names in 7 few major Indian (Hindi-Devanagari, 
+Implementation of 
+
+major Indian Scripts-Languages Bengali-Bengali, 
+Internationalized 
+Domain Names in Languages namely Increase in the Gujarati–Gujarati, 
+
+Indian Languages Hindi, Bengali, number of Internet Punjabi–Gurumukhi, 
+
+under .IN Gujarati, Panjabi, users. Hosting of Tamil–Tamil, 
+Registry. Tamil, Telugu and local language Telugu-Telugu and 
+ Urdu.  websites. Overall Urdu – Perso-
+
+increase in the Arabic). Out of that 
+ 
+
+number of users on .भभभभ is integrated 
+the Internet. Help in and tested by NIXI. 
+development of 
+content in local 
+language. 
+
+  An Open Source    Development of a An open source June  2012 User Interface, Open 
+Web Browser for framework, with the web browser with source web 
+the Blind People  required toolset, to voice feedback for browser code 
+ 
+
+enable the sightless the blind with compilation and its 
+people browse the speech facilitation compilation in 
+
+201 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+web. Open Source for navigation or Windows 
+Web Browser with data entry in a web environment, 
+Text extraction page. speech input 
+engine; Text to methodology and 
+Braille output  in speech 
+transliteration and Braille 
+system in Linux transliteration 
+platform; Integration activities have 
+with Braille been completed. 
+Devices; Integrating 
+
+ 
+an open source 
+English TTS engine Scope of the project 
+to the web browser; modified based on 
+Pilot Deployments, blind users of the 
+Evaluation and user model developed 
+Testing of the and demonstrated 
+system; Facilitation under the project. 
+of browsing through 
+mouse for the blind; 
+Formatting the 
+extracted text into 
+TTS or Braille 
+transliteration 
+engine access 
+
+202 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+format; System 
+Evaluation and 
+Testing 
+
+  Deploying    Omnipresent A April, 2012 Optical Ethernet 
+Omnipresent Ethernet, telecommunication Switch developed 
+Ethernet Based  
+
+indigenously product built in indigenously and 
+Data-Centers in 
+
+developed by the India, using the router 
+Actual Networks – 
+Validation of Principle Indigenous deployment has 
+
+Project Periscope  Investigator through technology and been done in two 
+
+ the DIT funded deployed.   Data Centres of 
+project PERISCOPE MTNL in Mumbai 
+
+ 
+(Pragmatic Efficient with service 
+Reliable providers using the 
+Internetworking data centre assured 
+Solution using upto 85%. 
+Consumer centric 
+
+ 
+Omnipresent 
+Ethernet) in a real  
+network - two-data-
+centers of a tier-1  
+
+service provider. 
+ 
+
+Manufacturing of 50 
+routers of OEthernet 
+
+203 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+technology; Control  
+plane development; 
+Deployment in 
+MTNL. 
+
+  Virtualized Cloud    To build a cloud Develop, deploy, September, All Ethernet backbone, 
+Computing based on networking test and validate 2013 VM(Virtual 
+Infrastructure technologies – light-trails and Machine) 
+using Light-trails 
+
+providing end-to- Omnipresent migratory testing 
+and Very Fast 
+Switching end services from Ethernet layer to and optical 
+
+ the application layer demonstrate - interfaces have 
+all the way to the stand-alone end-to- been created. 
+physical layer. end service 
+Demonstration of manifested for 
+high-speed traffic cloud computing 
+over the first version needs; Intricacies of 
+of the test-bed; virtualization over a 
+Creation of a distributed 
+security framework infrastructure 
+for cloud would be 
+computing; investigated; Since 
+Demonstration of this is a first end-to-
+virtualization of end solution, 
+resources over 100 performance from 
+
+204 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+km fiber; Study of an end-to-end 
+autonomic two stage would be measured 
+control algorithm; so as to showcase 
+Implementation of applications over a 
+security between real network. 
+virtual machines. 
+
+ 
+Implementation of 
+admission control 
+and of the two stage 
+autonomic control 
+algorithm and 
+services over 8 node 
+test-bed.  
+
+  Testing and    Maintenance and Roll out of domain 2014 PRSG approved One 
+Deployment of possible names in all the year extension 
+IDN Tools, emendations to the major Indian w.e.f 5th May 
+Maintenance and 
+
+IDN policies languages 2014. First Hindi 
+Up-gradation of 
+Policies and developed in line be released in the 
+
+Assistance to with ICANN first 
+
+NIXI  updations; phase(Launching 
+– C-DAC Pune Introduction of new the “.भभभभ” on 
+
+languages and August 15, 2014) 
+scripts; Deployment and subsequently 
+
+205 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+and Integration of other TLDs could 
+the 7 languages be launched. A 
+approved by browser plug-in to 
+ICANN; Proposing detect possibly 
+the remaining 15 phised URL is in 
+languages to its final stage. 
+ICANN; Creation of 
+tools for prevention 
+of scamming and 
+phishing; 
+Organizing 
+International 
+Conference and IDN 
+stakeholder 
+meetings. Providing 
+variant tables and 
+ABNF‟s for the 22 
+official languages. 
+Developing 
+language policies 
+for all 22 languages. 
+Organising language 
+specific community 
+workshops for 
+
+206 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+gathering 
+community 
+consensus. 
+Maintenance & 
+Introduction of new 
+languages and 
+scripts all 22 official 
+languages including 
+alternative scripts, 
+policies, tools like 
+Floating keyboard 
+and fonts etc. 
+Deployment and 
+Integration of the 
+Indian languages 
+that are added by 
+ICANN /IANA in 
+the root zone.  
+
+  Global Internet    Initiating and Bringing out April, 2012  The Institute 
+Governance and conducting educational infrastructure was 
+Advocacy (GIGA)  
+
+fundamental and courseware on set up in March 
+2011. 
+
+applied research to Internet and its 
+ 35 research 
+
+State and re-state Governance 
+publications 
+
+207 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Legal Systems and aspects. Including     12 International 
+Instruments and its fundamental conference and 
+
+interface with research in human domestic meets. 
+
+Internet Technology interface 
+in every branch of technology. The 
+Law Civil, Criminal, institution will also 
+Evidential, Fiscal undertake advocacy 
+and International. initiatives for 
+
+industry, law 
+Employment / 
+
+agency and govt in 
+Immigration/  
+
+the areas of Internet 
+
+ Governance based 
+on the study carried 
+out with policy 
+makers, 
+international 
+organizations and 
+experts in the 
+domain area. 
+
+  Design and    Development of a Design and develop September, Project completed 
+Development of a dynamic firewall a dynamic firewall 2012 with following 
+Dynamic Firewall that shall provide outcomes : 
+Solution Evolve adaptive  
+
+mechanisms for 
+ mechanisms 1. Rules governing 
+
+208 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+(behavior model); firewall auto re- dynamic firewall 
+dynamic firewall configuration, is generated 
+
+rules; algorithms formulation of 2. Verification and 
+validation of rules 
+
+and mechanisms for adaptive rules and 
+done. 
+
+validation and ensures the rule and 
+ 
+
+consistency policy consistency.  
+verification of the 
+
+ 
+dynamic rules; Re-
+configuration of the 
+firewall based on 
+consistent and 
+validated set of rules 
+as features of a 
+dynamic firewall as 
+a product. 
+
+  Design &    Voice based Internet To design, develop, March 2012 The voice based web 
+Development of Browsing System in integrate and browsing mapped 
+Voice based Hindi for the Health deliver voice with NVDA 
+Internet Browsing 
+
+Domain. Deliver enabled search system existing in 
+System in Hindi 
+for the Health voice enabled search system for all devices and the 
+
+Domain system for individuals and health domain 
+individuals and Visually Impaired semantics for a 
+Visually Impaired persons. Providing larger coverage of 
+
+209 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+persons.  user Interface to the health domain 
+query in Hindi in improved. 
+
+ 
+both Textual and 
+Spoken form on the 
+World Wide Web 
+for Education and 
+Health Domains.  
+
+ 
+
+And Provide 
+Ranked Output 
+results in textual 
+and speech form in 
+the search query 
+language. 
+
+  Shruti-Drishti -    Develop a prototype The project September, An 8 pixel picture 
+Advanced system and envisages to 2012 based sound 
+Technology for demonstrate the convert the stream language. A 
+Visually Impaired 
+
+same through a of images into visually impaired 
+using a Novel 
+Approach of mobile handset and sound captured by person used the 
+
+PicDhwani to teach C-DAC- camera. Visually system effectively 
+
+(PIcture and NISAL Language challenged users and demonstrated 
+Character (C-DAC‟s Non- can visualize the the system 
+
+210 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Visualization Invasive Sound images after developed so far by 
+through Sound). Accessible training of C-DAC- recognizing the 
+ Lemmatization NISAL language. alphabets by using 
+
+Language) to a This will help the keyboard and 
+group of young Visually through a mobile 
+blind children. Challenged and phone. 
+
+partial blind to 
+ 
+
+recognize and read 
+the text material. 
+
+  Design and    Design and The outcome April,  2014 Project extended till 
+Development of a development of a envisaged is the September 14. 
+Cooperative High platform to enable Design and 
+Performance FPGA board layout 
+
+generation of high development of a 
+Traffic GENErator design completed. 
+for Time-Sensitive speed, low latency, platform to enable 
+
+Detailed action 
+Network realistic, highly generation of high 
+
+plan is prepared 
+AnalYSis resolute and precise speed, low latency, 
+(GENESYS) .completion of 
+
+network traffic and realistic, highly 
+some of the 
+
+interconnect resolute and precise 
+development 
+
+interface for next network traffic and 
+activity, testing 
+
+generation gigabit interconnect 
+integration with 
+
+transport networks. interface for next 
+component being 
+
+To develop a generation gigabit 
+developed by 
+
+Cooperative (PC & transport networks. 
+
+211 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+FPGA) High CDAC Hyderabad 
+Performance Traffic 
+Generator 
+configurable & 
+programmable 
+module to generate / 
+facilitate high speed 
+data transfer 
+capability also to 
+enable pre / post 
+processing and 
+analyze network 
+traffic. Also 
+function as a 
+network interface 
+for high speed 
+network and 
+protocol wrapper 
+between 40G 
+Ethernet to OTU3. 
+
+ 
+
+  Characterization    To explore the usage Analysis report on April, 2013 Project completed 
+of UDT for Bulk of UDT as an usage of UDT for with following 
+
+212 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Data Transfer alternative network reliable bulk data outcomes: 
+Applications in protocol for Grid, transfer 
+High Speed and i.  Design and Develop 
+
+Cloud and Peer-to- applications and 
+Wireless security framework 
+
+Peer applications UDT support for 
+Networks  based on UDP 
+ and enable security identified ii. Cloud 
+
+in high-speed applications; application for 
+networks and to Security enabled sector 
+monitor the UDT APIs and Test sphere(Sector-
+
+performance with report providing the Sphere is a system 
+for distributed data 
+
+the last mile having performance & 
+storage, distribution, 
+
+wireless network. throughput details and processing) 
+Investigating the over NKN fabric  
+usage of UDT for and last mile 
+Bulk Data Transfer wireless networks iii.  Two draft paper 
+
+Applications in with Availability of for RFC in IETF 
+submited. 
+
+High Speed and pilot production 
+Wireless Networks - facility in the 
+Identify the high organization.  
+speed applications 
+using Grid / Cloud; 
+Transform the 
+applications for the 
+usage of UDT 
+protocol; Design 
+
+213 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+and development of 
+security API‟s for 
+UDT; Evaluating 
+the performance 
+with the identified 
+applications for 
+security enable UDT 
+protocol and Testing 
+on National 
+Knowledge Network 
+fabric. 
+
+  E-learning     Design and  E-learning June, 2012 The activities related 
+Development of standard to exploration of Rich 
+
+ Service Oriented compliant tool (extended 
+Internet Application 
+
+Architecture based with support to upto Dec. 
+ (RIA) framework and 
+
+Standards Compliant Personalized 2012) 
+e-Learning prototype 
+
+learning  
+ Framework with  An integrated  demonstration of 
+
+Personalized Learning 
+ conversion tool sample application, 
+
+Features - to develop for creating  exploration of web 
+
+ an intelligent e- SCORM mining related 
+learning system compliant content  
+
+aspects, exploration of 
+catering to  Integrated video 
+
+ Personalized E-
+personalized learning streaming 
+complying with Learning Environment 
+
+capability 
+
+214 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+standards, using   related aspects and 
+technologies like identification of 
+service oriented   
+
+relevant services, 
+architecture (SOA), 
+web mining and Rich   design of services 
+
+internet applications oriented architecture 
+
+(RIA).    for e-learning 
+
+  framework, 
+  
+
+incorporation of 
+ 
+
+  standards compliance 
+features, development 
+
+ 
+  of Web Mining 
+
+ algorithm for 
+  
+
+incorporation into e-
+ 
+
+  Learning framework 
+
+ and development of 
+  SCORM compliant 
+
+ 
+  content conversion 
+
+tool have been 
+ 
+
+  completed. Two 
+
+ workshops on e-
+  
+
+Learning standards & 
+ 
+
+  personalized e-
+Learning were also 
+
+ 
+
+215 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+   conducted.    
+
+ 
+ Creation of an Feb., 2012* An Open Source 
+
+Design and environment that Framework for 
+Development of a presents learning (extended 
+
+Adaptive Instruction 
+Framework   for material upto August  
+
+to deliver instruction 
+Adaptive   Instruction depending on the 2012) 
+(FAI) – to deliver in personalized 
+
+learner model and 
+instruction in preferences  manner has been 
+
+personalized manner,  developed.   For 
+to set up FAI server,  checking the usability 
+to provide Indian  and effectiveness of 
+language support.   
+
+the framework science 
+ 
+
+  and social science 
+
+  subjects of standard 
+ VI as per NCERT 
+
+  syllabus were used. 
+  
+
+ Adaptive Instruction 
+  server is setup where 
+
+  courses are deployed. 
+ Instructional mark-up 
+
+  
+ language has been 
+
+ 
+ formalized and is 
+
+  enhancement with 
+ 
+
+ support for 
+
+216 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+   personalization 
+
+ parameters and 
+  
+
+pedagogical tags.  
+ 
+
+ To improve codec  
+Video    Compression   Image codec using 
+
+standard H.264 or 
+and Decompression MATLB, which will 
+
+to develop video April, 2012 
+for E-Learning - to 
+
+compression and use lesser bandwidth, 
+improve latency and 
+
+decompression (extended was developed.  For 
+performance of video 
+
+(codec) standard upto Oct. video codec using 
+compression and 
+
+for better quality 2012) 
+decompression H.264, Ffmpeg codec 
+
+of video such as 
+techniques based on with webm 
+
+128 kbps.   
+standard H.264 for technology was used. 
+
+ A setup for e-
+lower bandwidths Merging of image and 
+
+Learning using  
+(below 128 kbps) and 
+
+the proposed video to bring them in 
+to provide better  
+
+standard the single UI was 
+quality of video and 
+
+ completed as a tool. 
+audio at lower  
+bandwidths and lesser The image codec and 
+
+ 
+latency for e-  Video encoder is 
+Learning.   shared with Brihaspati 
+  LMS for integration.  
+  
+
+ 
+   
+
+ 
+   
+
+ 
+ Lab Framework 
+
+Online Labs (Olabs) 
+for experiments March Online 30 practical 
+
+217 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+for School Lab   Self evaluation 2012* experiments science 
+Experiments – to offer through Quiz & experiments with 
+a joyful interactive experiments (extended 
+
+content aligned to 
+learning experience  To train subject up to 
+
+CBSE syllabus for 
+for the student and to teachers August 
+provide an class 9 & 10 for the 
+
+ Pilot testing by 2012) 
+environment to subjects of Physics 
+
+students. 
+extend, improve,   and Chemistry were 
+refine and assist the developed and are 
+learning and/ or   available for free 
+experimentation public access on 
+process.    
+
+http://www.olabs.co.i
+   n.  CD version of 
+
+ Olabs is also available 
+  
+
+ for schools with 
+restricted or no 
+
+   
+internet usage 
+
+   
+ 
+
+ 
+ Development of  
+
+Adaptable e-Learning Accessible E-   First Version of the 
+Accessibility Model Learning May 2013 Tool (Prototype) 
+for the Disabled -  to Framework   related to accessible e-
+carry out R&D in the 
+
+ Launch of E-  learning Framework 
+area of providing a Learning web 
+
+ and Web portal was 
+solution for Portal with the th
+accessibility for the launched on 26  July 
+
+218 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+disabled in the domain support of local  2012 and the Product 
+of E-Learning that language Prototype CDs were 
+would result in  Awareness and  
+
+distributed to 10 
+development of tools training associating Special 
+and products in the programmes and  
+
+area of accessibility Schools of Bangalore 
+workshops to be 
+
+from the emerging  
+organized and Hyderabad. MOU 
+
+and promising  has been signed with 
+ 
+
+technologies.  National Institute for 
+ 
+
+  the Mentally 
+Handicapped 
+
+  
+ (NIMH), 
+
+  Secunderabad. 
+ 
+
+ Directors, Principals 
+ 
+
+  and Special Educators 
+
+ from identified 
+  schools related to 
+  
+
+ mentally retarded, 
+ autism disorders etc. 
+
+ 
+  attended the one day 
+
+ workshop/ Awareness 
+  
+
+Program from 
+  
+
+ Bangalore and 
+ Hyderabad.  
+
+ 
+
+219 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  Mobile learning  Development of 
+
+Content generation, content suitable prototype for mobile 
+
+adaptation and for finishing  
+streaming application 
+
+distribution in m- school students in has been completed. 
+learning environment the area of soft March 
+
+Online survey has 
+for Mobile phone skill, data 2012* 
+
+applications - To structure and C been conducted to 
+
+programming and (extended gather user 
+identify and develop 
+mobile learning Entrepreneurship upto March requirements. The 
+
+content and to adapt  Software for 2013) content structure has 
+
+and render the mobile video been identified and 
+developed content for streaming  
+
+reviewed by experts.  
+mobile phones application 
+
+Content development 
+suitable for finishing  M-Learning 
+
+school students. Also environment set for C-Programming, 
+
+up for students of Data structure have 
+to develop mobile 
+video streaming finishing schools been completed and 
+
+application and to  content related to Soft 
+deploy and distribute skills and 
+the mobile learning Entrepreneurship is 
+content to the students going on. Also 
+of finishing schools 
+
+developed mobile 
+ video streaming 
+
+application for J2ME 
+and Android 
+platforms.  Design 
+
+220 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+and development of 
+Admin module and 
+Device detection, 
+Profiling and 
+Categorization 
+module have been 
+completed. Testing of 
+software, review of 
+contents, deployment 
+and testing at C-DAC, 
+Hyderabad, TCE, 
+Madurai and JNTU, 
+Hyderabad, content 
+uploading are under 
+process. 
+
+      Fresh project   Few fresh proposals 
+proposals for E- received and are under 
+Learning in the area examination 
+like development of 
+authoring tools, Video 
+Compression/ 
+decompression 
+techniques, 
+developing content 
+independent of 
+
+221 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Platform and 
+environment, 
+Personalized Learning 
+and content 
+management system 
+etc. will be invited 
+from various 
+academic institutions, 
+R&D labs etc. These 
+projects will be placed 
+before Working 
+Group for 
+deliberations/ 
+recommendations 
+before approval by the 
+competent authority.   
+
+ 
+5 Technology The major - 35.00 - New Projects    
+
+Development objectives of the 
+for Indian (incl. Development of Indian Language to Sep 2012 Project being finalized 
+
+programme are: 
+Languages 3.00 Cr 
+
+Indian Language to English Machine 
+for 
+
+   
+ NER) English Machine Translation.  
+
+Translation System.   
+(1)  To develop  
+information Development of Dec 2012 Project being 
+
+Automatic Speech 
+processing tools to Voice interface using conceptualized 
+
+Recognition  for 
+facilitate human speech recognition in 
+
+222 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+machine Indian Languages for Mobile   
+interaction in Railways/ Geospatial 
+
+   
+Indian languages information. 
+and to create and Indian Language  Project under 
+
+Development of Tree 
+access to Resources  for  approval process 
+
+bank structures for 
+multilingual June 2012 
+
+Natural Language 
+Indian Languages. 
+
+knowledge  
+Processing  
+
+resources/content.  applications.  
+ 
+
+(2) To promote Digital Archival Preservation of the  
+collaborative facility  for TDIL developed source  
+development of Project Outcomes code for various Project initiated 
+futuristic April 2012 
+
+Indian Language 
+technologies   
+
+Technologies for  
+leading to 
+
+ future research and  
+innovative technology transfer.  
+products and   
+services.   
+
+Development of  
+ Morphological Indian Language  
+
+Tool for Machine Project initiated 
+Analyzers in Indian 
+
+ April 2012 
+Languages. Translation 
+
+ 
+Systems  
+
+Research &  
+Development for, Promotion and 
+
+223 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+promotion and Proliferation of  Project being evolved 
+proliferation of Localization  with fine tuned 
+
+Dec 2012 
+Localization in technologies in deliverables  
+official languages, Indian Languages  
+
+ 
+Dev. of localization 
+
+ 
+tools showcasing  
+
+ 
+Laboratory etc.   
+
+ 
+Development of   
+Voice interface using  
+
+speech recognition in ASR engines in  
+Project being 
+
+Indian Languages for Indian Languages 
+Jan 2013 conceptualized 
+
+Railways/ Geospatial for Mobile and 
+
+information Geospatial 
+  
+
+information 
+ 
+
+  
+ 
+
+ 
+  
+
+ 
+Mobile Web Initiative 
+
+  
+in Indian Languages Development of 
+
+Mobile Web  Community Group on 
+ Standards and Mobile Web 
+
+Dec  2012 constituted. Project on 
+Mobile Ok in 
+
+ Mobile Web 
+Indian Languages 
+
+Standardization being 
+
+224 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+   evolved 
+ 
+
+Sanskrit –Hindi MT Sanskrit NLP Tool  
+System Consortium– and Sanskrit-Hindi Project being initiated 
+Phase -II  
+
+MT system would 
+  
+
+be developed  
+  
+
+ Sep  2012 
+Development of  
+
+PLS of 3.00 lakh  
+Pronunciation 
+
+words for 5 Indian  
+Lexicon for 5 Indian 
+
+Languages  
+Languages based on Project initiated  
+Phonemic and   
+
+Phonetic Study.  
+ April 2012 
+
+   
+  
+
+   
+
+  
+
+   
+ 
+
+ 
+On-Going Projects  
+
+  
+Enhancement of 
+
+Six Consortium Mode  
+systems   
+
+projects –Phase –II in Performance  of Eng-Indian languages 
+the areas of Eng- MT , OCR and Machine Translation, 
+
+225 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Indian languages OHWR and CLIA  Indian Languages – 
+Machine Translation , in Indian Indian Languages 
+
+Indian Languages – Languages. Feb 2013 Machine Translation, 
+ OCR, OHWR and 
+
+Indian Languages 
+  Cross-lingual 
+
+Machine Translation ,  Information Access 
+OCR , OHWR and   (CLIA) with more 
+Cross-lingual  language pairs and 
+
+ 
+Information Access  improved efficiency 
+
+(CLIA).  are being developed. 
+ 
+
+   
+Stake holders  
+
+consultation and    
+
+Validation of the Web  
+Internationalization   
+
+following :  
+, Standardization  Best Practices for 
+and W3C India Internationalization of 
+
+Consolidation of 
+Initiative  E-Gov in Indian 
+
+inputs for 
+ Languages submitted 
+
+internalization in  Dec 2012 to E-Gov Localization 
+W3C standards   Standards Group for 
+namely CSS, PLS,  inclusion in National 
+
+  
+Xforms, XHTML and E-Gov Framework. 
+
+  
+E-Gov activity. 
+
+  Indic Layout Task 
+
+  Force constituted to 
+ 
+
+ work on W3C 
+ Internationalization 
+
+226 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+   Core Working Group 
+  
+
+   Draft requirements of 
+ CSS requirements in 
+
+   Indic Languages 
+ evolved.  
+
+   Stakeholders 
+ consultations initiated. 
+
+  
+  
+
+   Community Group on 
+ Mobile Web initiated. 
+
+   Project on Gap 
+ Analysis for Mobile 
+
+   Web in Indian 
+ Languages   initiated. 
+
+    
+  
+
+   Draft requirement for 
+ E-pub in Indian 
+
+Uploading of    Languages evolved. 
+Language Technology  Community Group 
+
+  
+Software Tools & being formed 
+
+resource Indian Language  
+ 
+
+Technology 124 Language 
+ Proliferation and  Resources and Tools 
+
+have been uploaded to 
+Deployment Centre 
+
+Support for CD user TDIL Data Centre.  
+
+227 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+base. National Roll-Out Dec 2012  
+Plan  Phase-II 
+
+Percolation of CDs to   
+new spheres.   Unified CD for 
+
+ Bhartiya Open Office 
+Reviewing of CD  in 22 Indian 
+
+ 
+Contents & also Languages developed. 
+
+ 
+upgrades of open Uploaded on TDIL 
+
+Feb 2013 Data Centre : 
+source regions.  http://www.tdil-dc.in 
+Development of   
+
+ 
+Indian Languages  
+
+ 
+fonts for Mobile  
+
+ 
+handsets  
+
+ 
+ 
+
+Development of Text-  
+ 
+
+to Speech  Systems Alpha version TTS 
+Indian Languages  
+
+Systems integrated  
+integrated with Screen with screen readers  
+reader and Mobile for 12 Indian Project under 
+
+Environment Languages and TTS  implementation 
+
+systems for Mobile 
+   
+
+Environment for  6 
+
+Alpha version of Indian Languages Feb 2013  
+
+Speech Recognition 
+Beta Version of  
+
+Systems in 5 Indian  
+228 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Languages  for ASR system for   
+Agricultural domain agricultural domain Alpha version of 
+
+ 
+for seven Indian Automatic Speech 
+
+ Recognition for 
+Languages   agricultural price 
+
+ 
+ domain in 6 Indian 
+
+ Languages developed.   
+ 
+
+ The systems are being 
+Sep 2012 
+
+tested and evaluated 
+Alpha version of NLP 
+
+NLP Tool for  by C-DAC and NIC 
+Dashboard 
+
+Indian Languages , Team. 
+
+ Dashboard   
+Alpha version of the 
+
+Development 
+ 
+
+ NLP Dashboard 
+Environment for 
+
+developed 
+NLP Applications  
+
+Alpha version of 
+ 
+
+Prosodically guided Voice based Search  
+Phonetic Engine and engines in Indian  
+Phonetic search Languages  June.  2012 
+
+engine in Indian Project under 
+ 
+
+Languages. implementation.  
+
+ 
+ 
+
+ 
+ 
+
+229 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Feb 2013 
+
+ ICT Setting up   - Around 100 ICT Access for the less March, 101 ICT vocational 
+Vocational additional ICT infrastructures set up privileged children 2013 centres made 
+Centres for centres to be at various schools in the proximity of operational and 
+Skill identified in /Vocational Training these centres to further identification 
+Creation for consultation with learn ICT skills and of more schools with 
+
+Centres provided with 
+the Children States/ UTs for enabling them to help of States/UTs in 
+
+special ICT assistive 
+with implementation. seek employment progress. 
+
+tools and technologies 
+Disabilities and earn 
+
+for the enablement of 
+in the area livelihoods 
+
+physically challenged 
+of 
+
+blind, low vision and 
+Information 
+
+deaf & dumb children.  
+Technology. 
+
+LAN and Internet 
+connectivity is also 
+provided. 
+
+ Establishment Operationalising    Around 250 ICT The joint project to November, 250 ICT rural centres 
+of 250 ICT ICT centres in centres in the schools empower rural in Govt. schools at 
+centres in rural 2013 
+
+Government under MoU initiated students with ICT Ajmer/Jaipur areas 
+Rajasthan schools in rural with the State skills and Internet have been given 
+
+areas in the Educational connectivity to connectivity for 
+District of Ajmer authorities and access information delivering online 
+
+pertinent to their facilities and a data 
+
+230 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+and Jaipur. ERNET India. career and was centre/NoC has also 
+provided with been established at 
+Internet and ICT/ Ajmer. 
+computer lab 
+facilities. 
+
+ Prototyping a Carrying out    Proof of Concept Avail and quantify March, KVSNet project tie up 
+Virtual Educational Cloud (PoC) pilot test bed Techno-economic 2014 for the selection of 18 
+Scalable E- based infrastructure, R&D benefits of cloud KV schools and initial 
+Infrastructure implementation of system level model for schools, survey/study of tech. 
+based with Govt. KVS services, and hosted migrate to IT requirements 
+Educational Schools in Delhi, educational generic approach of completed & 
+Services for Bangalore and applications. the cloud and procurement process 
+Schools Chennai. expose test bed to for implementation of 
+
+international the cloud set up have 
+research efforts. been in progress. 
+
+ Establishmen Setting up Bio-IT    Next phase of setting Entrepreneurs & March, The Bio-IT research 
+t of the Bio- Research and up of the Ganit lab. in skills development 2015 and training facility 
+IT Training facility PPP model with in Bio-IT in the has been set up at 
+collaborative and creation of private sector country. IBAB, Bangalore. 
+facility at professional consortium to carry on Research and training 
+Institute of manpower in Bio- the research, training activities are in 
+Bio- IT field, R&D in programme in the area progress. The centre is 
+Informatics of genome now preparing a 
+
+231 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Applied Bio- Bio-IT area. sequencing, DNA and detailed technical 
+technology molecular biology. proposal for next 
+(IBAB), phase to 
+Bangalore. commercialize with 
+
+GoI/GoK bridge 
+support. 
+
+6 Facilitation of Facilitation by - 0.10 - Information ITIRs proposed to Long term Continuation from XI 
+setting up of providing a Technology promote impact over to XIIth Plan period is 
+Integrated transparent and an Investment Regions investments and 25-35 years. proposed, and ITIR 
+Townships (E- investment (ITIRs) to set up make the country a proposals from the 
+Infrastructure) 
+
+friendly policy of progressively in hub for both States of Karnataka, 
+IT Investment different States/UTs domestic and Odisha and AP under 
+Regions (ITIRs) and cater to an exports market, due processes for 
+projects for IT/ estimated requirement reap the benefits of CCEA approval. 
+ITeS units in the equated to an area of costing, networking 
+States/ UTs. 1660 sq.kms of built and efficiency 
+
+up space by 2022 for through common 
+IT/ITeS & Electronic support 
+Hardware infrastructure and 
+Manufacturing sector. services, boost 
+
+manufacturing 
+efficiency, augment 
+exports and 
+
+232 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+generate 
+employment. 
+Decongesting the 
+existing cities 
+through dispersed 
+modern townships 
+in suburban and 
+Tier II & III cities 
+in the country. 
+
+7 Cyber Security  Security Policy, - 45.20 -  An enabling  Implementation  Ongoing.  Govt. and critical 
+(incl. CERT- compliance & mechanism for of cyber security sector 
+In, IT Act) assurance  (includes achieving Crisis  Status of 
+
+organizations are 
+ 3.00 Cr. conformance with Management compliance 
+
+for NER) provisions of IT Plan (CMP) and to be implementing the 
+
+ ascertained at 
+Act, statutes and security best security best 
+
+periodic 
+ other policy practices in practices in 
+
+ intervals. 
+initiatives of the Central Govt. accordance with 
+
+ Government and Ministries/  ISO 27001 
+ regulatory bodies. Deptt. as well as  standard and as per 
+ Improvement in States/UT 
+ security posture of   the advice issued 
+
+ by CERT-In.  
+organisations and  
+
+ enhancement in the  Services of CERT-
+ ability of IT  In empanelled IT 
+ systems and  
+
+ security auditors 
+ 
+
+233 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ networks to resist   are being used to 
+ cyber attacks.  verify compliance. 
+   
+  Sectoral 
+
+  Crisis 
+   Crisis 
+
+Management Plan 
+Management 
+
+for countering 
+ Plans to be 
+
+  
+developed cyber terrorism has 
+
+been updated and 
+ and 
+
+  
+implemented released. 
+
+ Central 
+   
+
+Government 
+
+    ministries/depts 
+ and states & UTs 
+
+   
+ are preparing their 
+
+ own sectoral 
+  
+
+ 
+CMPs for 
+
+    implementation. 
+
+    
+Enabling 
+
+ Workshops for 
+   
+
+ critical sectors, 
+
+   States and UTs 
+ 
+
+were conducted. 
+    
+
+  
+ 
+
+ 
+
+234 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+   Verification of Ongoing.  Cyber security 
+security drills to assess 
+
+ Periodic 
+  posture,   cyber preparedness of 
+
+compliance and security organisations to 
+  preparedness of drills to be withstand cyber 
+
+Government conducted to attacks were 
+  
+
+and critical verify organized. A 
+sector security national drill was 
+
+  th th
+organisations posture and held on 19  and 20  
+
+ compliance. 
+  December 2012. 
+
+ 
+ 
+
+ 
+   
+
+ Empanel-  Twenty Two 
+
+ ment auditors were 
+  activities to empanelled for 
+
+ be conducted audit of IT 
+  at periodic infrastructure from 
+
+intervals 
+   cyber security 
+
+ point of view after 
+
+   a fresh round of 
+ 
+
+skill assessment. 
+     
+
+ Audit of  Eight IT Security 
+   
+
+IT audits of critical 
+infrastructure sector organizations 
+
+   
+of key have been carried 
+organisations out by CERT-In.  
+
+ 
+ 
+
+235 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+   Cyber Security  Ongoing, ● Test / evaluation of 
+conformity Upgradation IT products is 
+
+  Assessment of existing being undertaken 
+Infrastructure 
+
+  test  facility to validate the 
+(Product, 
+
+and products as well as 
+Process & 
+
+  enhancement 
+People) the capability of 
+
+of skills and 
+ testing upto EAL 
+
+  capabilities 
+ Enhancement of 4.     Testing and 
+
+  IT product  evaluation of 
+security testing 
+
+ products in the 
+  facility and category of 
+
+infrastructure.    
+“Boundary 
+
+   
+ protection devices” 
+
+    was completed for 
+
+ one Router at 
+   EAL3 & one Data 
+
+ 
+   Diode at EAL4. 
+
+ 
+
+ Security  Trained manpower  Specific training  Ongoing Cyber Forensics 
+
+awareness, skill to implement facilities, Training Labs. have 
+Training 
+
+development and techniques to training modules been established in 
+programmes 
+
+training  secure IT and content on specific the States of 
+ infrastructure.    development 
+
+topics of Manipur, Nagaland, 
+  
+
+cyber Mizoram, Assam, 
+ 
+
+236 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  Trained manpower  Awareness and security to be Meghalaya, Tripura, 
+to collect, analyse training organised Sikkim and Jammu & 
+
+ and process digital programmes to 
+ Kashmir to  train the 
+
+evidence.   facilitate 
+ Police Officers 
+
+ information  
+facilitating Cyber 
+
+sharing to deal 
+  
+
+Pre trained manpower with crisis Crime investigation. 
+
+will help in securing situations.  1500 Police Officers 
+ 
+
+cyber space and check  in these states have 
+ 
+
+ cyber crimes. also been trained for 
+  
+
+Seizure, acquisition, 
+   
+
+ analysis and 
+
+ presentation of 
+  
+
+ digital evidence. 
+ 
+
+  
+  In addition, 2 Cyber 
+
+  Forensics Training 
+  
+
+Labs have been setup 
+   
+
+ at Pune and Kolkata 
+
+   and 2 more are being 
+ set up at Mumbai and 
+
+ 
+  Bangalore. About 
+
+  
+7000 Police and 
+
+  
+  officials have been 
+
+ trained using these 
+
+237 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+    Labs. 
+
+ 
+   Two Awareness 
+
+ Workshops have been 
+   
+
+ organised at 
+
+   Chandigarh and 
+ 
+
+Gandhinagar and 
+    wherein a total 262 
+
+ Police Officers 
+   
+
+attended. 
+ 
+
+   
+ Twenty Six 
+
+   awareness training 
+ 
+
+programs have been 
+    
+
+conducted by CERT-
+ In covering Cyber 
+
+   
+ crimes, Cloud 
+
+   Security, Penetration 
+ 
+
+testing, Cyber 
+    Forensics, Web 
+
+    Application Security, 
+Securing Critical 
+
+ 
+   Information 
+
+ Infrastructure, 
+Advanced 
+
+238 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+    Information Security, 
+
+ DDoS Attacks & 
+   
+
+Mitigation, Threat & 
+ 
+
+   Vulnerability 
+ Management, 
+
+    Windows Security, 
+Wireless Security,  
+
+    
+Advanced 
+
+ 
+   Application Security, 
+
+ Information Security 
+   
+
+ Policy, Compliance 
+& Auditing  and MS 
+
+    
+SQL Database 
+
+    Security. Around 820 
+
+ persons trained. 
+   
+
+ Multimedia based 
+   
+
+ Multi-lingual 
+
+   brochures / pamphlets 
+ 
+
+for Cyber Security 
+    awareness focusing 
+
+ on threats from 
+   
+
+Personal Computers, 
+ 
+
+USB Devises, Mobile 
+
+239 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+    and Smart Phones, 
+
+ Modems and Credit / 
+   
+
+Debit / ATM Cards 
+ 
+
+   have been designed 
+ and action is in 
+
+    progress to provide 
+security tips to the 
+
+    
+end users at the time 
+
+ 
+   of purchase of these 
+
+ products.  
+   
+
+ Ten Public 
+    dissemination 
+
+programs conducted 
+    
+
+to create awareness 
+ 
+
+   on Cyber Security in 
+ English and Hindi on 
+
+   
+ Rajya Sabha, Lok 
+
+   Sabha and AIR. 
+ 
+
+     
+
+ 
+    
+
+  
+   
+
+ 
+
+240 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ Security R&D  Development Research and  Ongoing.   Working 
+for indigenous /enhancement of development of Formulation  Group constituted 
+skills & skills and expertise indigenous cyber of proposals with experts from 
+capabilities    in areas of cyber security solutions, Academic/ R&D 
+
+with special 
+ security  organisations, Govt 
+
+proof of concepts focus on 
+ and user 
+
+ and prototypes and cryptanalysis, 
+organisations 
+
+ skilled manpower malware 
+provided advisory 
+
+ in areas of cyber research, support for 
+ mobile 
+
+security including   implementation of 
+ security, R&D programme. 
+
+  
+cloud  
+
+ security,  
+  Crypto Analysis 
+
+ & Research advanced R&D proposals were 
+cyber  
+
+  Network & formulated in the 
+
+ System  forensics & areas of (i) Cyber 
+ Security evaluation of Security Early 
+
+ proposals by Warning Framework 
+ - Mobile Working 
+
+ using core Internet 
+Group 
+
+  Monitoring & Protocols BGP and 
+ Forensics  Periodic DNS, (ii) Speech 
+
+ review of 
+ Vulnerability based Multi-Level 
+
+ individual 
+assessment and  
+
+ projects Person 
+remediation  
+
+ Authentication 
+  
+
+ System, (iii) Integer 
+ Based Homomorphic 
+
+241 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  through  Encryption 
+sponsored  Techniques for Data 
+
+  
+projects at Privacy and Auditing 
+
+ 
+  recognized R&D in Cloud Computing, 
+
+organisations.    (iv) Three-
+   dimensional Face 
+
+ 
+Recognition 
+
+   
+ techniques based on 
+
+ 
+  range images and (v) 
+
+  Wireless Sensor 
+  Network Security.  
+
+  
+Eleven projects were 
+
+   
+ initiated.  
+
+   
+  Twenty five 
+
+ 
+  projects were 
+
+  reviewed by the 
+  respective Project 
+
+  
+Review and Steering 
+
+   Committee (PRSG) 
+ projects and follow up 
+
+   
+actions have been 
+
+ 
+ taken. 
+
+   
+  
+
+   
+
+242 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ Security incident  Enhancing the  Rapid response,  Ongoing. Facility for 
+– early warning security of resolution and 
+and response communications recovery  Upgradation correlation of logs 
+
+(CERT-In) and information  Security incident of CERT-In from various 
+
+ infrastructure in the facilities and 
+prediction, security appliances 
+
+capabilities for 
+ country  prevention and such as Firewall, IPS 
+
+crisis 
+ protection management etc has been 
+
+  Security and implemented to 
+ assurance emergency 
+
+ achieve effective 
+ response. 
+
+ threat detection and 
+  Comprehen
+
+ Enhancement of mitigation 
+ sive threat 
+
+security capabilities.   
+ assessment 
+
+cooperation 
+ and attack  The disaster 
+
+  mitigation by 
+recovery centre for 
+
+ means of net 
+
+  traffic CERT-In is nearing 
+
+ analysis and completion at CDAC 
+
+  deployment Bangalore. 
+ of honey 
+
+Procurement of 
+  pots. 
+
+hardware is in 
+  Realtime 
+
+  progress.  
+Malware 
+
+ tracking and Around 16078 cyber 
+  
+
+analysis with 
+security incidents 
+
+ special focus 
+  on virus/bots reported, tracked and 
+
+ Real time   handled. The types of 
+
+243 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+   response to incidents handled are 
+cyber Phishing, Network 
+
+   security 
+scanning/probing, 
+
+incidents 
+    Malicious code, 
+
+Denial of Service, 
+    Email hacking, 
+
+Website intrusions 
+    
+
+and website 
+ 
+
+   defacements.  
+
+ 
+   Around 5435062 Bot 
+
+ infected and the same 
+   were informed to 
+
+ ISPs for mitigation.  
+   
+
+ Around 16643 
+   
+
+ Website defacements 
+
+   and 1807 Open Proxy 
+ Servers tracked. 
+
+   
+  
+
+   
+ Alerts, 9 Security alerts, 42 
+
+   Advisories 
+and Security Advisories 
+
+vulnerability and 97 Security 
+Notes 
+
+244 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+    Vulnerability notes 
+issued. 
+
+    
+
+Security Bulletins 
+    
+
+covering various 
+
+ cyber security issues, 
+   intrusion trends and 
+
+ defence mechanisms 
+   
+
+are being published 
+ 
+
+   every month.  
+ 
+
+ 
+    
+
+ 
+ Ongoing, 
+
+ Enabling  A legal framework, ● Legal Framework   Cyber Regulation 
+Legal framework    which will instill  Profiling 
+
+that can Advisory Committee 
+the 
+
+for supporting E- confidence of the users effectively requirements has been 
+Commerce and E- and investors in the support growth for reconstituted and 
+Governance area of Information 
+
+of E-Commerce enhancing notified under 
+activities   Technology in the the Section 88 of this 
+ country, will be in and E-
+
+provisions of 
+place.  Governance in the existing Act. 
+
+  the country. legal 
+framework Organized meetings 
+
+  Operation and with Secretary (IT) of 
+ Ongoing 
+
+maintenance of the respective State 
+ Cyber Appellate  Awareness Governments and 
+
+Tribunal programmes 
+for Police officials 
+
+245 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  adjudicating dealing with cyber 
+officers to be crime cases reviewed 
+organized 
+
+the current status of 
+Disposal disposal of cases in 
+off  
+
+the States and 
+Appeals 
+
+identified follow-up 
+relating to 
+
+actions for expediting 
+the Cyber 
+Law the disposal of cases. 
+
+8 Promotion of Promotion of - 5.00 - (a) Further action (a) to (h) of March, (a)    The Empowered 
+Electronics / Electronics for setting up of Quantifiable 2013 Committee (EC) was 
+IT Hardware 
+
+Hardware Semiconductor Wafer Deliverables: These  constituted vide this 
+Manufacturing Fabs for manufacture would encourage Deptt‟s O.M no. 8 
+ Manufacturing in 
+
+of Chips in India investment in (76) / 2010-IPHW 
+ the country. th
+
+based upon the Electronics/ IT dated 9  May 2011. 
+ 
+ recommendation of hardware Empowered 
+
+ Empowered manufacturing Committee has had 
+committee and sector, leading to meetings on 
+Government growth of 30.5.2011, 5.8.2011, 
+approvals   production of 9.11.2011, 9.12.2011, 
+ Electronics 19.1.2012, 20.3.2012, 
+ hardware industry 16.7.2012, 25.9.2012, 
+ from 11.2% 30.10.12, 24.12.12, 
+ (estimated for 16&18.1.13   and 
+ 2011-12) to 14% in 6.2.13. An 
+ 2012-13. advertisement for 
+  Expression of Interest 
+
+246 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  (EOI) was made in 
+  leading national and 
+  international print 
+  media and websites. 
+  The preliminary 
+  responses received 
+  were considered and 
+  additional 
+  information as per a 
+  template was sought 
+  from 16 applicants 
+  with the objective of 
+  ascertaining their 
+  seriousness and 
+  viability of their 
+  proposal. Based on 
+  the information 
+  received and 
+  presentations made, it 
+  has been decided that 
+  business proposals be 
+  invited from the 
+  leading technology 
+  providers.  M/s 
+  Accenture has been 
+  identified as the 
+  Global Consulting 
+  firm to prepare the 
+
+247 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  template and appraise 
+  the detailed proposals 
+  received. The 
+  template for detailed 
+  business proposal 
+  was issued to the 
+  applicants on 
+  5.4.2012. The 
+  responses have been   
+  examined in 
+  consonance with the 
+  observations of 
+  Empowered 
+  Committee. EC 
+  submitted its Report 
+  containing   the 
+  recommendations and 
+  a draft Cabinet Note 
+  was circulated on 
+  22.3.2013 for Inter-
+  Ministerial 
+  Consultations. Hence, 
+  the action is 
+  completed.  
+   
+   
+   
+   
+
+248 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+b) To take action for At least two (b) The Cabinet in 
+th
+
+obtaining approval for clusters would be its meeting dated 12  
+introduction of  initiated. July, 2012 has 
+modified  approved the proposal 
+Special Incentive  of this Department on 
+Package Scheme to  policy of Modified 
+bridge the disability  Special Incentive 
+cost in  Package (M-SIPS) to 
+manufacturing of  offset disability and 
+electronics hardware  attract investments in 
+in the country.  Electronics System 
+  Design and 
+  Manufacturing 
+  (ESDM) Industries. 
+  The Policy has been 
+
+th
+  notified on 27  July, 
+  2012 and published in 
+  the official Gazette of 
+  India. The guidelines 
+  for operationalising 
+  the scheme have been 
+
+th
+  announced on 7  
+  November 2012 after 
+  consultation with 
+  Ministry of finance; 
+  D/o Commerce; DIPP.  
+  An Appraisal 
+  Committee as per 
+
+249 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  para. No. 6.1 of 
+  notification has been 
+  constituted and nodal 
+  officer for M-SIPS as 
+  per guidelines have 
+  also been notified.  An 
+  EoI has been floated 
+  for engagement of an 
+  agency to act as PMU 
+  for appraisal of 
+  applications.  The 
+  amount of application 
+  fee has been notified.   
+  The applicatons 
+  seeking incentives 
+  under the Scheme 
+  worth investment of 
+  Rs. 1800 crore appx. 
+  were received and 
+  examined. The first 
+  meeting of the 
+  Appraisal Committee 
+  held on 22-3-13. The 
+  Technical Evaluation 
+  Committee for 
+  automotive electronics 
+  vertical have been 
+  constituted. E-Portal 
+
+250 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  for receiving and 
+  interface was 
+  developed and 
+  launched in the month 
+  of March 2013. 
+  Action completed.  
+   
+c) To take action for At least three major (c)  The cabinet in its 
+
+rd
+obtaining approval investment meeting held on 3  
+regarding setting up of proposals (FDI) July 2012 approved 
+Electronics would be attracted the proposal of this 
+Manufacturing in ESDM sector. Department on 
+Clusters  Electronics 
+to promote ecosystem  Manufacturing 
+for promotion of  Clusters (EMC) 
+manufacturing of  Scheme to provide 
+electronics hardware  world-class 
+in the country.  infrastructure for 
+  attracting investments 
+  in the Electronics 
+  Systems Design and 
+  Manufacturing 
+  (ESDM) Sector. After 
+  the approval of the 
+  Cabinet note, the 
+  notification of the 
+  policy had been issued 
+
+nd
+  on 22  October 2012.   
+
+251 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  The guidelines for 
+  Brownfield clusters 
+  have been issued in 
+  the month January   
+  2013.  The guidelines 
+  for formation of 
+  Special Purpose 
+  Vehicle (SPV) were 
+  sent to Deptt. of 
+  Economic Affairs for 
+ seeking concurrence.  
+ The EMC guidelines 
+ for operationalisation 
+ of Scheme have been 
+ finalized and 
+ submitted for 
+ obtaining approval. 
+ The applications for 
+ setting of EMCs have 
+ been received and are 
+ under examination. 
+ The notification for 
+ declaration of 5 
+ Brownfield Clusters 
+ were issued in March 
+ 2013. Action 
+ completed.  
+  
+
+252 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+d) To obtain in- (d) EDF is proposed 
+principle approval of to be set up as a 
+Planning Commission “Fund of Funds” to 
+on the Detailed create need based 
+Project Report “Daughter Funds” for 
+prepared for setting up various innovation 
+of a dedicated and manufacturing 
+“Electronics stages, with an outlay 
+Development Fund” of Rs.10,000 crore. 
+for promotion of All funds are 
+Innovation, R&D, proposed to be 
+Indian IPR and professionally 
+development of Indian managed. A Detailed 
+Microprocessor and Project Report (DPR) 
+thereafter obtaining for setting up of EDF 
+approval of EFC. has been prepared in 
+ consultation with the 
+ Industry and other 
+ stakeholders and sent 
+ to Planning 
+ Commission for 
+ seeking in-principle 
+ approval. Planning 
+ Commission asked to 
+ keep in abeyance till 
+ finalization of XIIth 
+ Plan. In the 
+ meanwhile, a proposal 
+
+253 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ was setting up of a 
+ fund was received 
+ from M/s. Walden 
+ Intl, which is under 
+ consideration of a 
+ committee headed by 
+ Principal Scientific 
+ Advisor , which has 
+ held three meeting so 
+ far. Therefore, action 
+ on part of DeitY 
+ completed.  
+  
+e) Developing and (e) The “Electronics 
+mandating Standards and Information 
+for Electronics Goods Technology Goods 
+and Setting up of a (Requirements for 
+Programme Compulsory 
+Management Unit Registration) Order, 
+(PMU) for supporting 2012” was  notified 
+the same. through the Gazette of 
+ India on 03 Oct. 2012 
+ under the provision of 
+ compulsory 
+ Registration Scheme 
+ of BIS Act, 1986. 
+ This order becomes 
+ effective from 03 
+
+254 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ April 2013. The order 
+ necessitates creation 
+ of institutional 
+ mechanism for 
+ developing and 
+ mandating standards 
+ and certification for 
+ electronic products to 
+ strengthen Quality 
+ Assessment 
+ infrastructure 
+ nationwide in 
+ accordance with 
+ enshrined objective of 
+ the NPE 2012.With 
+ this perspective in the 
+ background, 
+ Department of 
+ Electronics and 
+ Information 
+ Technology (DeitY) 
+ has initiated the 
+ process for creating a 
+ suitable framework in 
+ the country for 
+ ensuring compliance 
+ of Electronics & IT 
+ goods to Standards of 
+
+255 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ Safety. The Order 
+ mandates compulsory 
+ registeration of 15 
+ categories of 
+ electronics item and 
+ initiatives were taken 
+ to create awareness; 
+ recognisation of test 
+ laboratories by 
+ Bureau of Indian 
+ Standards for testing 
+ of electronic products. 
+ The Technical 
+ Advisory Committee 
+ was constituted and 
+ meetings were held to 
+ resolve technical 
+ issues.   
+  
+f) Implementation of (f) A Communications 
+Communications and and Brand Building 
+Brand Building Campaign for 
+(C&BB) Campaign promotion of ESDM 
+for the promotion of sector in India has 
+Electronics System been launched with 
+Design and the objective to build 
+Manufacturing “Made in India” as 
+(ESDM) industry of leading global brand 
+
+256 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+India: As a part of in ESDM and 
+this project, the increasing awareness 
+Electronics e- regarding initiatives 
+Newsletter would taken by Government 
+continue to to promote 
+disseminate the investments in ESDM 
+information regarding sector. As a part of the 
+ESDM; State level Campaign, State level 
+Workshops; specific workshops, specific 
+verticals related verticals related 
+workshops and workshops and 
+outreach activities in outreach activities in 
+academia academia pertaining 
+pertaining to ESDM to ESDM are being 
+would be promoted. Action was 
+promoted. Further, initiated to conduct a 
+activities envisaged in Communications 
+the Campaign would Need Assessment 
+be implemented based Study to help 
+upon the outcome of orchestrate the 
+Communications Campaign and M/s. 
+Need Assessment Nielsen was awarded 
+study and requisite to do this study 
+approvals. regarding promotion 
+ of investment in 
+ ESDM sector. 
+ State Level 
+ Workshops 
+
+257 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  State Level 
+ Workshop for Andhra 
+ Pradesh by CII, April 
+ 25-26, 2012 
+  State Level 
+ Workshop for Orissa 
+ by ISA, July 18, 2012  
+  State Level 
+ Workshop for Uttar 
+ Pradesh by ELCINA, 
+ Oct 9, 2012 
+  State Level 
+ Workshop for 
+ Puducherry by MAIT 
+  State Level 
+ Workshop for Gujarat 
+ by ICA, Jan 5, 2013 
+ Support to Industry 
+ Workshops 
+  IPCA Expo by 
+ IPCA, July 25-27, 
+ 2012 
+ 
+
+ Strategic Electronics 
+ 
+
+Summit, by ELCINA-
+ 
+
+ISA, July 26, 2012  
+ 
+
+ Source India 2012 in 
+ 
+
+December   
+ 
+
+258 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  ELCINA EFY Feb 
+ 2013 
+  ISA Vision Summit 
+ Feb 2013 
+  ISA‟s Workshop on 
+ ESDM Supply Chain 
+  
+ Workshops in 
+ Colleges 
+ 24 Workshops have 
+ been conducted in 9 
+ states 
+  
+ Logo support to 
+ Workshops 
+  LED Expo2012 
+  Electronica 
+ Prodcutronica, Sept 
+ 11-13, 2012 
+  National Telecom 
+ Awards, by CMAI, 
+ May 11, 2012 
+ 
+
+ Focus 2012 by 
+ 
+
+ASSOCHAM, May 4, 
+ 
+
+2012 
+ 
+
+ International 
+ 
+
+Conference on Indian 
+ 
+
+259 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ Defence by 
+ ASSOCHAM, March 
+ 30, 2012 
+  ICOMM 2012 by 
+ CMAI, Sept 14-15, 
+ 2012 
+ Round Table with 
+ MCIT on Dec 14, 
+ 2012 by MAIT 
+  
+ Electronics e- 
+ Newsletter was started 
+ in Nov 2011 and 12 
+ issues have been 
+ brought out since 
+ then. It now reached 
+ out to 28000+ people. 
+  
+ Design of Collaterals 
+ for  Communication 
+ with International 
+ Companies 
+ Approval for award of 
+ work to IIT, new 
+ Delhi for design 
+ collaterals for 
+ Communication with 
+ 
+
+260 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ prospective investors 
+ has been received for 
+ designing and 
+ development of 
+ Collaterals.   
+ Other outreach 
+  Special Issue of Yojna 
+ on ESDM was 
+ brought out on ESDM 
+ had also been sent to 
+ 10,000 colleges 
+ Two Articles were 
+ publications being 
+ brought out by ITA 
+ Taiwan 
+  RFP process for 
+ developing Posters 
+ on ESDM had been  
+ sent to all 
+ stakeholders in Govt. 
+ and Industry is 
+ underway and will 
+ be completed.An 
+ effort is on to seek 
+ suggestions from all 
+ stakeholders to get a 
+ Catch-line developed 
+ 
+
+261 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ for ESDM sector is 
+ underway.  
+  
+g) Finalization of (g)  The Cabinet in 
+Guidelines for its meeting dated 2nd 
+implementation of the February 2012  has 
+Policy for Preference approved  the 
+
+to domestically proposal of this 
+
+manufactured Department on  
+
+electronic goods in policy of Preference 
+
+procurement due to to domestically 
+
+security manufactured 
+electronic goods in 
+
+considerations and in 
+procurement of those 
+
+Government 
+electronics products 
+
+Procurement. 
+which have  security 
+
+ 
+implications of the 
+
+ 
+Country  and in 
+
+ Government 
+ procurement for its 
+ own use consistent 
+ with our World 
+ Trade Organisation 
+ (WTO) 
+ commitments. The 
+ graded value-
+ addition norm for 
+ electronic products to 
+ qualify as being 
+
+262 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ domestically 
+ manufactured has 
+ been prescribed. The 
+ objective to attract 
+
+ investment and 
+
+ promote electronics 
+
+ and IT hardware 
+
+ manufacturing in the 
+
+ country having value 
+addition. The policy 
+
+ 
+was notified on 10th 
+
+ 
+February 2012 and 
+
+ 
+published in Official 
+
+ 
+Gazette on 
+
+ 
+15.2.2012. The draft 
+
+ guidelines for 
+ operationalizing the 
+ policy were finalized 
+ and sent to Ministry 
+ of Finance for 
+ seeking concurrence 
+ on 20.09.2012. Deptt. 
+ of Telecommunica-
+ tion has issued 
+ notification dated 
+ 5/10/12 for providing 
+ preference to 
+ domestically 
+
+ manufactured 
+
+263 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ telecom products in 
+ Government 
+ Procurement. DeitY 
+ has issued 
+
+ notification dated 
+
+ 17/12/12; 22-1-13 
+
+ and 12-3-13 for 
+
+ providing preference 
+
+ to domestically 
+manufactured 
+
+ 
+Desktop PCs, Dot 
+
+ 
+Matrix Printers, 
+
+ 
+Laptop PCs, Tablet 
+
+ 
+PCs and Smart Card 
+
+ 
+in Government 
+
+ Procurement.  
+  
+h) Study for (h)   For causing the 
+Assessment of Skill study, an EoI was 
+Gap and Capacity floated in February 
+Building in ESDM 2012 and the RFP was 
+Sector. issued in December 
+
+2012. The technical 
+and financial bids were 
+evaluated and 
+submitted for 
+obtaining approval of 
+competent authority 
+for award of study. 
+
+264 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+9 STQC Establishment of 7.00 120.00 - 1.Up gradation of Test Allocated budget March, Test & Calibration 
+Quality Assurance  (incl. & Calibration will be spent for up 2013 infrastructure in 
+Infrastructure in 14.00 facilities to cater to gradation of test  different stages of 
+the country to Cr  for state-of-the-art and calibration  procurement 
+facilitate quality NER) products with facility to meet the   
+products & emerging demand industry.     
+services at par technologies     
+with global     
+standards and 2. Revenue target Revenue of Rs. 50 March, Labs earned Rs.  49.8 
+practices realization.  crores approx. 2013 Crores. 
+
+ likely to be   
+ generated.   
+    
+3. Upgrade s/w test S/w Test Tools for March, Procurement action 
+facilities for e- “Mission critical 2013 completed 
+Governance Project” like   
+application  defense/space will be   
+ procured.    
+     
+4. To up-grade Bio-Metric devices March, Certification Scheme 
+Biometric device to be certified. 2013 is in operation. 32 bio-
+Certification Scheme   metric devices 
+
+   approved 
+    
+
+5. Upgrade testing and Tools and skills to be March, Completed. 
+Auditing facilities for upgraded for better 2013  
+security of Network, services   
+systems, applications    
+
+265 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+and websites     
+    
+6.  Progress of Construction activity  March, Approval of 
+construction activity of first phase to be 2013 competent authority is 
+of STQC Building at completed.  being sought for 
+Noida.    handing over the 
+   project to CPWD 
+    
+7.  Human Resource SC/ST/OBC/women March, On-going activity 
+Development    by / weaker section of 2013  
+conducting DOEACC society and  
+„O‟ & „A‟ level unemployed youth 
+courses in NE region. of NE region will 
+
+be benefited in 
+Computer field.  
+
+10 Technology IT for Industrial - 79.00 - National Mission on Enhancement of April, 2012  
+Development Applications Power Electronics R&D infrastructure 
+
+(incl. 
+Council Technology 
+
+7.00 Cr and design 
+(including (NaMPET) Phase II: 
+
+for capability in the 
+ITRA)  NER)  
+
+area of Power 
+ Initiation of 
+
+ 
+two exploratory Electronics 
+
+projects. Technology 
+ 
+
+ contributing to 
+ design-led 
+
+Electronics 
+Hardware 
+
+266 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ manufacturing. 
+
+ To strengthen     Initiation of two  July, 2012  
+local base for technology  
+
+ 
+R&D/ application development/ 
+
+ demonstration 
+in Electronics and 
+
+projects 
+IT in the field of 
+
+  
+ Industrial     Holding of 3 Short-  Sept, 2012  
+
+Electronics, term Courses. Nov., 2012 
+Agriculture and  Jan., 2013 
+related areas.     First National  Oct.2012  
+
+Workshop 
+Academic Meet.  
+
+    Automation System Technology Center (ASTeC) 
+
+    Completion of Demonstration and Sept., 2012 Completed 
+remaining availability of cost 
+development work   
+
+effective solutions 
+including two 
+
+of Automation 
+demonstration 
+projects at industrial Technologies to 
+
+sites and take TOT Indian user and 
+
+related activities for manufacturing 
+the developed industries. 
+technologies in 
+ASTeC Project. 
+
+267 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+     Application of Electronics for Agriculture & Environment (e-AGRIEN) 
+
+     Completion of Enhancement of Sept. 2012 Completed 
+development and R&D infrastructure, 
+
+  
+field trials of two design capability 
+technologies and demonstration   
+developed. on application of 
+
+electronics for   
+ 
+
+agriculture and 
+  
+
+ environment. 
+
+  
+
+  
+
+    Organisation of Dec., 2012 Organised 
+International 
+Conference on 
+Sensing 
+Technologies. 
+
+    Intelligent Transportation System (ITS) 
+
+     Conduct second Demonstration and July, 2012 Conducted at IIT, 
+
+National Workshop availability of cost Madras 
+ 
+
+effective IT 
+
+268 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+on ITS solutions for the 
+road transportation 
+
+ 
+sector. 
+
+       Completion of field  Sept., 2012  
+trials of Wireless 
+Traffic Control   
+System, Intelligent 
+Parking Lot   
+
+Management System 
+  
+
+and Red light 
+Violation System. 
+
+       To complete the  March,  
+
+development work 2013 
+
+and field testing/ 
+demonstration of 
+remaining four 
+technologies and 
+progress TOT 
+related activities. 
+
+  Information    Projects on Enhancement of March, 2014 The second phase of 
+Technology in Application research and  National Ubiquitous 
+Emerging Areas Development and application Computing research 
+
+ research        development in the Initiative has been 
+To promote involving Ubiquitous      area of Ubiquitous initiated in C-DAC. 
+
+269 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+research & foster Computing will be Computing.  
+development in taken up in two  3 Indo-US projects on 
+the         Emerging areas: ubiquitous computing 
+areas of IT such  Agriculture & have been initiated. 
+as Ubiquitous healthcare  
+computing  Collaborative 
+- Free & Open research in the 
+Source Software 
+
+field of Smart 
+(FOSS) 
+
+Grid, Intelligent 
+-Bioinformatics 
+
+Home & Rural 
+-Perception Engg. 
+
+healthcare 
+Etc. 
+
+ 
+Research publications, 
+patents, technology 
+demonstration are the 
+outputs 
+ 
+
+      Free & Open Proliferation of   
+Source Software Free & Open   
+(FOSS): Source Software    March 2014  
+ (FOSS), application  A new project titled 
+ Initiate development development and “Development of Self-
+
+of Component based contributing           aware Service 
+OS to growth of FOSS Oriented Component 
+
+  based Operating 
+ System” has been 
+ initiated jointly at IIT-
+ Madras and 
+
+270 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ C-DAC 
+  
+ Training, GCC A project “Hardware 
+
+compiler interfacing for 
+improvements and Android based 
+applications on devices” initiated at 
+Android platform. ICFOSS, Kerala. 
+
+  
+ 
+
+ Introduction of 
+BOSS in CBSE Project ongoing 
+
+schools for training 
+and courseware 
+development to 
+study, explore and 
+develop multicore 
+processors 
+
+ 
+      Open Source based Contribute to better March, Project ongoing 
+
+Simulator understanding of 2014  
+development to study,    m ulticore processor  
+explore        and architecture. 
+develop               
+multicore processors. 
+ 
+
+271 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+      Three Centres of Provide ICT Sep., 2012 Achieved 
+Excellence established support to develop   
+to provide Human software tools, 
+Resource algorithms database 
+Development                  with applications in 
+in Bioinformatics    B i o i nformatics. 
+and promote research  
+in drug discovery 
+applications. 
+ 
+
+      A software tool would  Oct. 2012  
+be developed for 
+complete genome 
+analysis with 
+applications in      
+drug discovery 
+applications. 
+
+      5 Agri Bioinformatics  December In Progress 
+Centres established 2013  
+would build up and  
+host databases for 
+usage by crop 
+scientist/ Agri bio-
+infotmaticians. 
+
+      Development of  April 2014 In Progress 
+Algorithms & high   
+end computational            
+
+272 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+tools including 
+databases for 
+analyzing genomes 
+and proteomes. 
+ 
+All software tools, 
+databases, algorithms 
+developed in       
+above initiatives       
+would       be hosted as 
+open source for free 
+access by scientific 
+community      and      
+also would be 
+published in national 
+and international 
+research journals. 
+ 
+
+      Application Understanding April 2016 In Progress 
+development in functions related to   
+Perception Engg. in human perception 
+following areas: and its 
+- Security  applications leading 
+
+applications  to algorithm 
+- Assisted/enhanced development for 
+
+Living usage in computer 
+- Tele presence for Science 
+
+ 
+273 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+distance education. 
+
+      Finite Element Model Development of April 2014 In Progress 
+for Human model Computer          
+to be developed for based Human Body  
+use in Impact,    Model in the        
+Textile       and Indian context. 
+Medical Applications.  
+ 
+
+      Prototype Technology March, In Progress 
+Development of a Development for 2013  
+very low power societal needs.  
+consumable     device  
+to monitor 
+transportation and 
+storage of sensitive 
+items like Blood bag 
+and medicines. 
+
+  High Performance    High fidelity Enhanced R&D March, Progressing 
+Computing computational design capabilities in 2015  
+ of engineering systems High Performance  
+Promote R&D in on HPC platforms. Computing,   Green 
+High Performance  Computing      and 
+Computing, Cloud  Computation of 
+
+Digital 
+Computing, Mobile Multi-Phase Flows 
+
+Preservation. 
+Computing, Green and Aero acoustics. 
+Computing and  
+
+ Real-Time Sign 
+Digital Preservation Language 
+
+274 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Technologies and Computational 
+their Applications Algorithms. 
+  Nonconforming 
+ Spectral Element 
+
+Methods for 
+Elliptic Interface 
+Problems. 
+
+ Computational 
+Analysis of 
+Neutrophil 
+Chemotaxis in 
+Response to 
+Multiple Cues. 
+
+ Hybrid CPU/GPU-
+CUDA        Parallel 
+Algorithms            for 
+Algebraic Problems. 
+
+ 
+     Centre of Excellence  March, Progressing 
+
+for Digital 2014  
+Preservation  
+(ongoing). 
+ Standards for 
+
+Digital 
+preservation. 
+
+ Preservation of E-
+district data, E-
+courts data, 
+
+275 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Government records 
+and Cultural 
+Heritage records. 
+ 
+
+     ICT for smart  July, 2013 Progressing 
+buildings with low   
+carbon emissions 
+(ongoing) 
+ 
+ ZigBee enabled 
+
+Devices for energy 
+measurement and 
+flow monitors. 
+
+ ZigBee enabled 
+Temperature, 
+Humidity and Air 
+quality interfaces. 
+
+ ZigBee enabled 
+Controllers and 
+Routers. 
+
+ ZigBee enabled 
+building 
+automation 
+network. 
+
+ 
+
+ 
+
+276 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  Promotion of    The ongoing Promotion of March, 10 new TIDE centres 
+Innovation & Technology innovation in ICTE 2014 were supported. The 
+Intellectual Incubation & by supporting  scheme is in progress. 
+Property Rights Development       of    i n cubation activities  
+(IPR) the Entrepreneur    a  n  d   nurturing of 
+
+entrepreneurs. 
+ (TIDE) scheme would 
+
+ 
+support 27 institutes       
+of       higher learning 
+for incubation of 80 
+technology start-up 
+companies. 
+ 
+
+      Multiplier Grant Promotion of March, 2013 In progress 
+scheme (MGS) for collaborative   
+fostering collaborative    r e search between   
+research between    a cademic/R&D  One Proposal 
+
+ recommended. 
+academia & institution           
+
+  
+Industries       would    a nd industry. 
+
+  
+be continued. The  
+
+  
+activities in this  
+
+  
+regard are as   
+below:  
+
+  
+- Appraisal of projects   
+  
+
+  
+- Development of a   
+
+ 
+MGS Portal   
+
+   
+Fostering IPR 
+
+IPR facilitation   
+
+277 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+support to DeitY ecosystem in ICT March, 2013 In progress. 
+Societies and sector by way of   
+
+Grantee     Institutions providing facilitation   
+
+through filing of    s  ervices, awareness   
+
+125 IPRs creation and   
+development of 
+
+   
+requisite tools and  
+
+  
+databases.  
+  Extension for 
+
+Implementing SIP- March, 2013 scheme under 
+EIT Scheme to process 
+provide support to      
+SMEs for filing 
+International Patent -5 
+cases to be processed 
+ 
+
+      Creating IPR   In progress 
+awareness in E&IT   
+sector through  
+ 20 IPR clinics/  
+
+Seminars. March, 2013 
+ Customization           
+
+of WIPO‟s  
+Multimedia tool March, 2013 
+"IP Panorama" for  
+Indian SMEs.  
+
+ Development            
+
+of Multimedia March, 2013 
+ 
+
+278 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+course for IP 
+teaching 
+
+ 
+      Initiation of New   In progress 
+
+projects for   
+augmenting IPR  
+infrastructure through  
+ICT technologies March, 
+such as IP exchange 2013 
+of IPRs,  
+Establishment of 
+Prior Art Search 
+Centers & 
+Development of 
+Digital Rights 
+management tools 
+ 
+
+ Setting up of    Research and training Availability of This is a  
+Bio-IT research facility, IPR (0-5) advanced bio- 5 year 
+and training and entrepreneurship informaticians for duration 
+facility IPR and development   (5-10), clinical genomics project 
+entrepreneurship initiated in 
+
+Trained manpower research and 
+development. March 2010. 
+
+(100) development. applications, 
+  
+
+ emerging   job 
+opportunities. 
+ 
+ 
+
+279 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+11 Micro- To establish - 100.00 - 2 nano-electronics It would enable  March 2013 One large Project 
+electronics nanoelectronics & (includes projects will be creation  of a strong “Nano-Fabrication 
+and Nano-  
+
+microelectronics Rs. initiated. R&D base  in  Prototyping Facility 
+technology 5.00 for SMEs and start-
+
+base in the country microelectronics 
+Development Cr. for  
+
+ ups for MEMs/ NEMs 
+through setting up 
+
+Programme NER) and nanoelectronics  at IIT Bombay” 
+of centres of   in the country  initiated to encourage 
+excellence,  and support start-up 
+
+   
+technology companies and SMEs 
+
+ 
+development & for product 
+
+capacity building development and 
+ 
+
+commercialization.   
+through sponsored 
+
+ One small project 
+R&D projects in initiated for the 
+the area of 
+
+ development of 
+nanoelectronics, grapheme based gas 
+nanometrology,  sensor at Sikkim 
+
+Manipal Institute of 
+Microelectronics  Technology in North 
+and MEMS. Eastern region. 
+
+ 
+
+280 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+      2 microelectronics   A project initiated at 
+projects will be Tezpur University for 
+
+initiated. setting up of MEMS 
+fabrication facility 
+
+ and impart training for 
+fabrication of MEMS 
+devices to researchers 
+and students both in-
+house and nearby 
+institutes and research 
+organizations.  
+ 
+A study proposal 
+initiated for technical 
+evaluation of various 
+processor 
+architectures available 
+today and preparation 
+of a detailed proposal 
+for setting up a 
+resource centre for 
+design and 
+development of 
+microprocessor.  
+
+281 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+  To protect the    Bringing into force Prevent April 2012- Action taken to bring-
+Intellectual relevant Sections of infringement of IP March 2013 into-force Section 93 
+Property (IP) i.e. Semiconductor of semiconductor & 94 of the SICLD 
+layout-design of a Act. Actions pursued 
+
+Integrated Circuits integrated circuits 
+Semiconductor for Gazette 
+Integrated Circuit Layout-Design Act. and also to promote notification of 
+by Registering the semiconductor Convention Countries 
+
+ 
+Design in integrated circuits under Semiconductor 
+Semiconductor  layout-design. Integrated Circuits 
+Integrated Circuits Layout-Design Act 
+Layout-Design  2000. Draft 
+registry notification forwarded 
+  to Ministry of Law & 
+
+Justice, Govt. of 
+ India, for vetting. 
+
+ 
+Registration of layout Registrar for SICLDR 
+designs of integrated has been appointed on 
+circuits.  temporary basis (as 
+
+additional 
+ responsibility) and 
+
+recruitment of the 
+ other staffs is under 
+
+process. 
+Under the project  
+“Specialised Human Trained 60 specialised 
+Resource manpower under 
+
+282 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Development in IC M.Sc.  (one semester) 
+Layout-Design” 30 IC layout-design 
+specialised manpower course. Applications 
+
+st
+in IC layout-Design for 1  batch invited 
+(M.Sc.) and PG for admission in P.G 
+Diploma Course Diploma Course in IC 
+would be trained. Layout-Design course 
+
+under the project. 
+
+12 Convergence, To undertake - 25.00 - Initiation of 20-25  On an Eighteen new project 
+Communicati R&D in  projects in average 6 proposals were 
+on  approved and are being 
+
+Convergence, (Incl. development/applicati projects in 
+Broadband 2.00 Cr implemented in the 
+
+Communication & on of the next quarter are 
+for following areas: 
+
+and Strategic 
+Broadband NER) generation wired proposed to  
+
+Electronics 
+Technologies and /wireless be initiated. -Next Generation 
+
+Strategic communication  & The projects Communication, SDR 
+& Cognitive Radio 
+
+Electronics broadband are 
+including white spaces, 
+
+ technologies such as generally of 60 GHz Wireless 
+The outcome of SDR, Cognitive 1-3 years Network, MIMO / 
+R&D projects will Radio, MIMO, duration. OFDM,  TETRA, 
+
+result in OFDM, Wi-Fi, WiMAX, Green 
+Wireless Mesh 
+
+establishing WiMAX, WSN, 
+Network Applications: 
+
+capability in UWB, TETRA, Intelligent transport 
+emerging Broadband on Power systems, landslide 
+
+283 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+technologies Line, NGN & projects detection, gas 
+
+bringing economic in applications for detection, underwater 
+detection, 6LoWPAN) 
+
+benefits and e- disaster management, 
+ 
+
+inclusion, safety, safety, security, - Broadband 
+security and surveillance and Technologies: Smart 
+improved quality robotic systems. antenna & broadband 
+
+of life.  antenna, RF MEMS, 
+Multimedia over IP 
+
+The R&D will To arrive at 
+ 
+
+lead to excellence specifications for - Content based 
+in state-of-art users suiting to Indian network, mobile value 
+technologies, conditions, added applications, 
+
+creation of demonstration and DTH multilingual 
+subtitling 
+
+patents, support testing of new 
+ 
+
+productionisation products and - ICT applications in 
+and cost effective technologies strategic sector: ST 
+deployment for developed. radar & advanced 
+
+both domestic and  robotics, amateur radio 
+digital connectivity. 
+
+international Execution of MoUs 
+ 
+
+markets. and Transfer of There are 42 ongoing 
+Technology (ToTs) projects that are under 
+
+implementation and are 
+being monitored by 
+respective PRSGs. 
+ 
+ 
+
+284 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+13 Media Lab To undertake and - 11.30 3.00 4 projects will be  Development and 2 projects Project Initiated: 
+Asia  facilitate (incl. initiated  in the Deployment of ICT will be  1. Development 
+
+Research, 3.00 Cr following areas:  based models in initiated & Deployment of 
+for 
+
+Development and  thrust areas of during Apr Mobile based Agro 
+NER) Advisory System in 
+
+deployment ICT – Empowerment Media Lab Asia – Sept 2012 
+North East India 
+
+activities of Differently abled viz. Livelihood 2 projects (m4AgriNEI) 
+ICT – Healthcare enhancement, Emp         w i l l   b e         2  .           D   e  p  l o  y  m   e  n  t   o  f                                                   
+ICT – Livelihood owerment of the initiated  ICT in 50 schools in 
+enhancement  Differently abled, during Oct the state of Mizoram 
+
+ICT – Education Healthcare and 2012 – Mar 3. Development 
+
+education 2013 & Deployment of 
+District Level 
+Integrated e-
+Solution for Health 
+(DIneSH)  
+
+4. Development 
+& Deployment of 
+Healthpedia- a 
+collaborative 
+encyclopedia portal 
+for Health & 
+Healthcare 
+
+      5 projects will be  The projects Project 
+completed will be Completed: 
+
+completed 
+1. Development 
+
+as per 
+
+285 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ schedule. of models for use of 
+ICT to improve 
+
+ social infrastructure 
+& public interaction 
+
+ for the emerging 
+knowledge based 
+
+ society and 
+integrated rural 
+development for 
+enhancing livelihood 
+security (Grameen 
+Gyan Kendra) 
+
+2. Digital Library 
+of e-Text, Braille, 
+Large Print & Audio 
+Content for Visually 
+Impaired students at 
+graduate & post 
+graduate level & 
+competitive 
+examinations 
+
+3. Deployment of 
+Punarjjani ™ (ICT 
+based assessment 
+tool for MR 
+children) in 100 
+schools  
+
+4. Chanderi 
+286 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+Integrated ICT for 
+Development 
+Programme for 
+making Chanderi 
+weaving cluster, an 
+ICT enabled 
+Community with 
+integrated overall 
+development of 
+artisans & their 
+socio-economic 
+empowerment  
+
+5. Deployment of 
+ICT in 50 schools in 
+the state of Mizoram 
+
+14 Components  To support 0.60 25.00 15.50  To initiate new  To develop April 2012 Projects: Solar cells 
+& Materials infrastructure projects on solar suitable alternative based on quantum 
+Development development and (incl. cells including materials for green dots and organic 
+
+1.00 Cr 
+Programme  R&D and hybrid, based on energy source  
+
+technology for semiconductors: 
+CBD technique, &  To sustain the 
+
+NER) Hybrid devices at 
+development organic & nano RoHS Testing Lab 
+projects for the composites based IACS, Kolkata, 
+
+ To develop 
+development of photovoltaic and materials for EMI Sustainability of 
+Electronic also on the areas of shielding, RoHS testing 
+Materials at         nano oxide based optoelectronic laboratory, CMET, 
+C-MET aromatic gas micro- Hyderabad 
+
+sensors, photoconductor electromagnetic 
+
+287 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ sustainability of devices   interference shielding 
+RoHS testing lab, polymer, 
+
+ electromagnetic optoelectronic micro-
+interference 
+
+ photoconductor 
+shielding polymer, 
+optoelectronic devices at Mahatma 
+
+ micro- Gandhi University, 
+
+photoconductor Kerala had been 
+ 
+
+devices initiated 
+
+ 
+      To successfully  To develop the March 2013   Though progress 
+
+ complete the  on- aerogel capacitor was satisfactory, one 
+going projects on  To develop year extension was 
+
+ To support  broadband EMI Piezoelctric given for two projects, 
+development and shielding,   carbon   Multilayer Actuator viz, hybrid solar cells 
+
+initiatives to aerocapacitor, hybrid for MEMS based & environmentally 
+ solar cells, Micro valve sound methods for 
+
+eradicate the 
+environmentally  To develop recovery of metals 
+
+issues related to  sound methods for Broadband EMI from PCB to complete 
+electronics recovery of  metals shielding materials the desired targets.  
+products affecting from PCB,  using Magneto-  
+the environment  piezoelectric dielectric 
+
+multilayer Nanoparticles   
+ actuatormicro  To develop 
+valve, pilot alternative source 
+ production of Nano- of energy  
+PZT  compositions   To explore the 
+&    piezoceramic 
+
+288 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ components, environmental 
+polymer based friendly recycling 
+ chemical sensor, technology for 
+flexible thin  film Printed circuit 
+transistors, value boards  
+added  products from  To develop 
+WEEE plastic, technology for 
+ prototypes aprons, WEEE plastics 
+glass  sheets and  To develop 
+curtains from lead flexible transistor 
+ free x-ray absorbing  To develop lead 
+materials free  x-ray 
+
+absorbing  apron 
+   To nurture     Consolidation of Multi-institutional June 2012 Completed  
+
+photonic work carried out Work biophotonics 
+technologies  in the Biophotonics for Health care 
+relevant in IT and area. 
+
+  optical     Optical fiber based Developing Sept. 2012 Completed  
+communication as Strain and technology for 
+well as develop Temperature High Power Fiber 
+technologies in the sensing. laser by 
+broader nanoparticles 
+
+  application areas     Solid State Lighting Dev of Silica on Dec. 2012 Completed  
+of Photonics area – Blue OLED Silicon Technology 
+through sponsored development work. for Opto electronic 
+R & D projects. 
+
+devices 
+
+289 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+      Dev of Wave- March 2013 Completed  
+guides using rare 
+
+ Innovative light 
+extraction earth doped glass 
+
+technology initial systems 
+analysis. 
+
+ 
+
+     Evolution of Green March 2013 On-going  
+ UV LED using Photonics 
+
+MBE design work. technology 
+
+rd nd
+     Developing of a Sept. 2012 3  batch trained. 2  
+
+ Manpower resource base of photonics conclave 
+ 
+
+Development based personnel trained to held at IIT(M), 
+on Photonic carry out advanced Chennai on 12.12.12. 
+Research research in Project is on-going  
+Fellowship 
+
+Photonics 
+
+      Further work in To initiate new March 2013 2 new projects on 
+Photonics including projects  fibre lasers and fibre 
+on Manpower sensors are under 
+development  consideration for 
+
+initiation. 
+
+ C-MET  To support    To continue the core  Process for March 2013  New batch of 
+ R & D programme in the Integrated Glass- cryocoolers with a 
+
+290 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+ projects for  the following areas:  Ceramic cold tip at the 
+ development  of Packaging  expander side of the 
+Electronic  Integrated  Generation of device is being 
+
+Electronics & 3D 
+ Materials Nano-powders, planned. It is 
+
+Nano-scale Nanocomposite 
+Packaging  proposed to connect a 
+
+& Quantum dots 
+ Nano scale of metal part to the 
+
+Materials and metals/semicond expander section for 
+Composites  for uctors/ for  better heat removal. 
+Myriad Electronics 
+Applications Technology and  Based on the 
+
+ Ultra High Purity allied shrinkage 
+Materials(Metals, applications calculations, the post 
+Alloys& Refractory  Process fire screens for the 
+Materials) and technology /Pilot 
+
+top layer of „g-
+Compound plant scale 
+Semiconductors  production of switch‟ was designed 
+
+ E-waste ultrapure metals and sent for screen 
+
+management  Process for fabrication.  
+ NABL accredited renewable 
+
+facilities  energy material   Indigenously 
+
+ Materials for  Process/technolo developed microwave 
+Renewable Energy  gy for sensors circuit boards 
+
+ Actuators  and and actuators withstood up to 500 
+Sensors W compared to a 
+
+targeted power 
+handling capability of 
+
+291 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+300 W. 
+
+ 350 gms of Nano 
+Aluminum powder 
+was submitted to the 
+HEMRL, Pune for 
+their trials run. 
+
+ N-doped TiO2 
+synthesized using 
+Sol-gel method and 
+characterized using 
+UV-Visible 
+spectroscopy 
+
+ Prepared Graphene –
+PDMS 
+nanocomposites . 
+
+ Preparation of 
+formulation with 
+commercially 
+available colour guard 
+(Henkel) & Bi2S3 
+
+glass nanocomposite 
+at optimized 
+
+292 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+conditions is 
+completed. 
+Optimization of the 
+viscosity, adherence 
+and thickness is in 
+progress. 
+
+          Directional freezing 
+and purification 
+
+rd
+experiment on 3  
+batch of 5N pure 
+gallium completed. 
+
+ 6H and 4H SiC 
+wafers have been 
+studied for micro-
+pipes through KOH 
+etching and 
+microscopic 
+observation at 
+DMRL. 
+
+  Solvent extraction 
+experiments are 
+continued on aqua 
+regia and nitric acid 
+
+293 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+dissolved PCBs for 
+the separation of Au, 
+Cu, Ag, Pd and Pt 
+with LIX – 64 and 
+TBP solvent by 
+varying 
+concentrations of 
+PCBs dissolved 
+solution to optimize 
+the conditions for 
+extractions. 
+
+ Eleven numbers of 
+mobile phones of 
+different brands 
+available in Indian 
+grey market have 
+been analyzed at 
+nearly 11 locations in 
+the mobile phone 
+circuit. Majority of 
+them are found to be 
+not in compliance 
+with RoHS directive 
+
+294 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+with respect to Pb 
+content. 
+
+ Conducted 
+experiments to 
+improve cell 
+efficiency. 
+
+15  Electronics Objective:   - 11.50 - Facility for production Establishment of December PRSG reviewed the 
+in Health & To promote (Incl. of LINAC machines Batch Fabrication 2012 progress of the project 
+Telemedicine 
+
+development of 1.00 Cr  Facility for Linear  in Dec. 2012. The 
+ 
+ medical electronic for  Accelerator  setting up of Batch 
+
+ equipment, NER)  machines  Production Facility at 
+ rehabilitation    SAMEER Khargar 
+
+devices and    campus is completed. 
+
+Telemedicine    However, Bench 
+marking of the Facility 
+
+Systems.    
+by third party is in 
+
+   
+progress.  
+
+   
+ 
+
+   
+TOT of 6MV Medical 
+
+Commercialisation of ToT for December LINAC - The PRSG in 
+LINAC technology indigenously 2012 its meeting in October 
+ developed medical  2012 finalised the 
+
+ electronics  Industrial partner for 
+ToT. PRSG again in its 
+
+ products.  
+meeting in Dec 2012 
+
+   discussed and resolved 
+295 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+   some of the issues 
+
+   regarding finalisation 
+of MoU. ToT terms are 
+
+   
+being worked out by 
+
+   SAMEER in 
+   consultation with the 
+   industry partner and on 
+
+   finalisation will be 
+approved by the 
+
+   
+competent authority in 
+
+   DeitY for signing of 
+   agreement. 
+    
+
+Creation of facility for Deployment of March 2013 PRSG reviewed the 
+progress of the project 
+
+cancer treatment at Linear Accelerator  
+in December 2012.  
+
+four hospitals machines for cancer  The Siddharth 3 Linac 
+ treatment  machine is ready to be 
+   dispatched to Indore 
+
+   hospital and Siddharth 
+4, meant for hospitals 
+
+   
+at Amaravati is in the 
+
+   final integration stage. 
+   Siddharth 5 and 
+   Siddharth 6 are meant 
+
+   for ACTREC Mumbai 
+and Vadamalayan 
+
+   
+Hospital Madurai are 
+
+   also getting integrated 
+
+296 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+   and tested at 
+
+   SAMEER, Navi 
+Mumbai Site 
+
+   
+preparation at 
+
+   Amaravati, Indore and 
+   Madurai hospitals are 
+   in progress and 
+
+   deployment is subject 
+to hospital readiness 
+
+   
+and necessary 
+
+   clearance is required 
+   from AERB for 
+   commissioning of the 
+
+   system.  
+ 
+
+   
+Two new projects have 
+
+Launching of new Initiation of new March 2013 
+been initiated (i)  
+
+projects in identified R&D projects in the 
+Design and 
+
+thrust areas area of Medical 
+Development of  a 
+
+electronics & 
+mobile device based 
+
+Telemedicine 
+open-source tele-
+
+ 
+consultation system 
+and (ii) Setting up of 
+Medical Electronics 
+Lab at NIELIT, 
+Agartala. 
+
+297 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+16 IT for Empowerment of - 16.94 - To conceive and Capacity building New New Project initiated  
+Masses Women and formulate projects for of Women, SC, ST projects by 
+(Gender Development of (Includ empowerment of through ICT –  IT infrastructure 
+
+March, 2013 
+SC,ST)  SC / ST using ICT  es Rs. Women and creation and 
+
+training and  
+2.00 development of SC / capacity building 
+
+infrastructure  
+Cr. for ST. in IT tools of 
+
+creation across Scheduled Tribes 
+NER) 
+
+different States / (ST) candidates of 
+UTs  Madhya Pradesh 
+
+ Capacity building 
+of SC & ST 
+students of North 
+Orissa University 
+& its affiliated 
+colleges in IT 
+tools in Odisha 
+
+ Capacity building 
+for the upliftment 
+of 2000 Scheduled 
+Tribes (ST) 
+candidates of 
+Union Territory of 
+Lakshadweep 
+
+ 
+ 
+
+298 
+
+ 
+
+
+
+CHAPTER – IV 
+REVIEW OF PAST PERFORMANCE (2012-13 – up to 31.03.2013) 
+
+Sr. Name of Objective/ Outlay 2012-13 Quantifiable Projected Processes/ Status as on 
+No. schemes/ Outcome (Rupees in crore) Deliverables /Physical Outcomes Timelines 31.03.2013 
+
+Programmes Outputs 
+Non- Plan Compl 
+Plan Budget EBR  
+
+17 OTHERS Sectt. Economic 31.30 43.67 - To meet running To run office   
+Services expenditure of the smoothly 
+
+Secretariat and Plan 
+Schemes 
+
+Foreign Trade 3.10 - - CST reimbursement of Export Promotion 
+STPI units 
+
+Exhibitions 0.80 - - To organise Trade Promotion 
+exhibitions abroad for 
+promotion of Trade 
+
+Others (Seminars/ 0.50 - - To organise seminars/ Promotion of 
+Workshops) workshops for Electronics and IT-
+
+development of ITeS Industry 
+electronics in IT 
+
+ 
+
+299

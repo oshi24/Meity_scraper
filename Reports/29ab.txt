@@ -1,0 +1,1997 @@
+﻿भारत सरकार 
+GOVERNMENT OF INDIA 
+
+ 
+इलेे ॉिनकी और सूचना ौ ोिगकी मंं ालय 
+
+की  
+अनुदानो ंकी ौरेवार माँग  
+
+ 
+DETAILED DEMANDS FOR GRANTS 
+
+OF 
+MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY 
+
+ 
+2023 - 2024 
+
+
+
+ 
+ 
+ 
+ 
+
+िवषयसूची 
+TABLE OF CONTENTS 
+
+पृ /Page   
+
+अनुदानोकें ोरेवरमाँग – अनुदान सं ा 27 इले ॉिनकी और Detailed Demands for Grants- Demand No.27 Ministry of 
+1  
+
+सूचना ौ ोिगकी मं ालय 1. 1-15
+Electronics and Information Technology 
+
+2. ित ान की अनुमािनत मतातथाइस के िलए ावधान 2. Estimated Strength of establishment and provision therefor 16 
+कि य योजना म बा पसे सहायता ा  प रयोजनाओ ंपर य के िलए Project-wise provision for expenditure on externally-aided 
+
+3. 3. 17 
+प रयोजनावार ावधान  projects in the Central Plan. 
+वष 2023-24 को 25 लाख पये अथवा इससेअिधक लागत के य के Statement showing broad details of expenditure (Other than 
+
+4. (क  ायोिजतऔर क ीय े  की योजनाओ ं के अलावा) ावधान के 4. Centrally Sponsored and Central Sector Schemes) provisions 18 
+ापक ौरे दशानेवाला िववरण प  costing ₹25 lakh and above in BE 2023-24 
+
+वष 2023-24 म गैर सरकारी िनकायो ंको सहायता अनुदान के िलए िकए Details of Provision in BE 2023-24 for Payment of Grants-in-
+5. 5. 19 
+
+गये ावधान का ौरा aid to Non-Government Bodies 
+कायअनुबंध - 5 करोड़ पये अथवा उससे अिधक लागत के अलग अलग Works Annexure - Details of individual works costing ₹5 crore 
+
+6. 6. 20 
+काय  का ौरा or above 
+सावजिनक े ो ं के उधयमो ं तथा िवभागीयउप मो ं की प रयोजनाओ ं की Statement showing revised cost estimates of project of Public 
+
+7. 7. 21 
+संशोिधत लागत के अनुमान दशानेवाला िववरण प  Sector Undertakings and Department Undertakings 
+वष 2023-24 म गैर सरकारी िनकायो ंको पाँच लाख से अिधक मू वाली Particulars of Government Property of value exceeding 
+
+8. सरकारी संपि  के अंतरण अथवा उपहार के जानकारी देनेवाला िववरण 8. rupees five lakh proposed to be transferred/gifted to Non- 22 
+प  Government bodies in 2023-24 
+वष 2023-24 म बजटअनुमान म अंतररा ीय िनकायो ंको िदए जाने वाले Statement showing contributions to International Bodies 
+
+9. 9. 23 
+अंशदान दशानेवाला िववरण प  provided for in the Budget Estimates for 2023-24 
+31.3.2022 की थित के अनुसार क ीय सरकार ारा दी गयी गारंटी और Statement showing the Guarantees given by the Central 
+
+10. 10. 24 
+बकाया की जानकारी देनेवाला िववरण प  Government and outstanding as on 31.03.2022 
+वष 2021-22 के दौरान िनजी सं थानो/ंसंगठनो/ंअलग अलग यो ंको Statement showing Grant-in-aid exceeding ₹5 lakh 
+
+11. ीकृत 5 लाख पये (आवत ) अथवा 10 लाख पये (अनावत ) से ादा 11. (Recurring) or ₹10 lakh (Non-recurring) sanctioned to private 25 
+का सहायता अनुदान दशानेवाला िववरण प  institutions/ organisations/ individuals during 2021-2022 
+भारत के समेिकत िनिध (सीएफआइ) से 10 लाख पये से अिधक ित वष Statement showing the source of funds for grantee bodies 
+
+12. का अनुदान ा  करने वेलअनुदान ाहीिन कायो ं के िलए िनिध के ोत 12. receiving grants of over ₹10 lakh per year from Consolidated 26 
+दशानेवाला िववरण प  Fund of India (CFI) 
+बजट अनुमान 2023-24 म ू सेवा िवशेष / सेवा का नया साधन के िलए Particular of New Service/ New Instrument of Service for 
+
+13 13 27 
+ावधान which provision is made in the Budget Estimates 2023-24 
+
+14 नकद बंधन णाली 2023-24 14 Cash Management System 2023-24 28 
+
+15. ल ो ंके शीष वार िव ृत ावधान दशानेवाला िववरण प  15. Annexure showing Object Headwise detailed provision  29 
+
+ 
+ 
+ 
+
+
+
+अनुदानों की ौरेवार मांग, 2023-2024 DETAILED DEMANDS FOR GRANTS
+मांग सं ा DEMAND NO. 27
+
+Ministry of Electronics and Information Technology 
+इले ॉिनकी और सूचना ौ ोिगकी मं ालय
+
+राज  Revenue पंूजी Capital जॊड़ Total (हज़ार पयों म) 
+भा रत Charged ... ... ... (In Thousands of Rupees)
+ीकृत Voted 161803600 3686800 165490400
+
+िववरण इस कार है:- The details are as follows:-
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Revised Estimates Budget Estimates
+2021-22 2022-23 2022-23 िववरण Description 2023-24
+
+1 2 3 4 5 6 7
+राज  भाग Revenue Section
+सिचवालय- आिथक सेवाएं(मु  शीष)  3451 Secretariat - Economic Services(Major Head)
+   सिचवालय (लघु शीष)   00.090 Secretariat(Minor Head)
+इले ॉिनकी और सूचना ौ ोिगकी मं ालय   15 Ministry of Electronics and  Information Technology
+
+577919 680000 660000    वेतन  15.00.01 Salaries 450000
+124 1000 1000    समयोप र भ ा  15.00.03 Overtime Allowance(OTA) …
+… 500 500    पुर ार  15.00.05 Rewards 500
+
+12886 13000 13000    िचिक ा उपचार  15.00.06 Medical Treatment 14000
+… … …   भ े 15.00.07 Allowances 290000
+… … …   छु ी या ा  रयायत 15.00.08 Leave Travel Concessions 10000
+… … …    िश ण  य 15.00.09 Training Expenses 1000
+
+7572 20000 20000    देशीय या ा  य  15.00.11 Domestic Travel Expenses 20000
+5856 12500 12500    िवदेश या ा  य  15.00.12 Foreign Travel Expenses 25000
+
+235551 231200 439000    कायालय  य  15.00.13 Office Expenses 180000
+2661 4000 4000    िकराया, महसूल और कर  15.00.14 Rents, Rates and Taxes 4000
+535 1500 1500   मु ण और  काशन  15.00.16 Printing and Publication 2500
+… … …   िडिजटल उपकरण 15.00.19 Digital Equipment 33000
+
+22419 15000 15000    अ   शासिनक  य  15.00.20 Other Administrative Expenses …
+… … …   साम ी और आपूित 15.00.21 Materials and Supplies 3000
+… … …   ईंधन और  ेहक 15.00.24 Fuels and Lubricants 6000
+
+1685 2500 2500    िव ापन और  चार  15.00.26 Advertising and Publicity 3000
+27996 66000 155000   लघु िसिवल तथा िबजली के काय  15.00.27 Minor Civil and Electric Works 45000
+3436 5000 5000     ावसाियक सेवाएं  15.00.28 Professional Services 5000
+
+… … …   मर त और रखरखाव 15.00.29 Repair and Maintenance 10000
+29258 20000 45000    अ  संिवदा क सेवाएं  15.00.30 Other Contractual Services …
+
+… … …   बक और एजसी शु 15.00.39 Bank and Agency Charges 1000
+… … …   अ  राज   य 15.00.49 Other Revenue Expenditure 1000
+
+1551 1000 1000    अ   भार  15.00.50 Other Charges …
+… … …    ता ए न ान   15.96 Swachhata Action Plan
+
+9806 15000 15000    कायालय  य  15.96.13 Office Expenses 20000
+… … …    सूचना ौ ोिगकी   15.99 Information Technology
+
+4588 10000 10000    कायालय  य  15.99.13 Office Expenses …
+
+943843 1098200 1400000 जॊड़ - इले ॉिनकी और सूचना  ौ ोिगकी मं ालय ... Total - Ministry of Electronics and Information Technology 1124000
+
+943843 1098200 1400000    जॊड़ - सिचवालय … Total - Secretariat (Minor Head) 1124000
+
+
+
+2
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Budget Estimates
+Description
+
+2021-22 2022-23 2022-23 2023-2024
+1 2 3 4 5 6 7
+
+संल  कायालय (लघु शीष)   00.091 Attached Offices (Minor Head)
+रा ीय सूचना िव ान क  (एनआईसी)   13 National Informatics Centre (NIC)
+  थापना   13.01 Establishment
+
+7351888 7847000 8450000    वेतन  13.01.01 Salaries 5380000
+231 500 500    मजदूरी  13.01.02 Wages 500
+132 100 200    समयोप र भ ा  13.01.03 Overtime Allowance(OTA) …
+… … …    पुर ार 13.01.05 Rewards 3000
+
+60962 60000 70000    िचिक ा उपचार  13.01.06 Medical Treatment 60000
+… … …   भ े 13.01.07 Allowances 3083000
+… … …   छु ी या ा  रयायत 13.01.08 Leave Travel Concessions 70000
+
+19730 35000 40000    देशीय या ा  य  13.01.11 Domestic Travel Expenses 100000
+597 5000 9000    िवदेश या ा  य  13.01.12 Foreign Travel Expenses 50000
+
+281286 280000 330000    कायालय  य  13.01.13 Office Expenses 320000
+50456 40000 40000    िकराया, महसूल और कर  13.01.14 Rents, Rates and Taxes 30000
+
+741 1000 1000     काशन  13.01.16 Publications 2000
+… … … अ  के िलए िकराया 13.01.18 Rent for Others 10000
+… … … िडिजटल उपकरण 13.01.19 Digital Equipment 160000
+
+7362 7500 10000    अ   शासिनक  य  13.01.20 Other Administrative Expenses …
+21757 40000 50000 साम ी और आपूित  13.01.21 Supplies and Materials …
+
+… … … ईंधन और  ेहक 13.01.24 Fuels and Lubricants 8000
+150 500 700    िव ापन और  चार  13.01.26 Advertising and Publicity 10000
+
+336184 522000 437000    लघु िनमाण काय  13.01.27 Minor Civil and Electric Works 120000
+2563989 2570000 3123500     ावसाियक सेवाएं  13.01.28 Professional Services 3000000
+
+… … … मर त और रखरखाव 13.01.29 Repair and Maintenance 350000
+7486 500 500    सहायता अनुदान-सामा  13.01.31 Grants in Aid General 4000
+
+… … …   अ  राज   य 13.01.49 Other Revenue Expenditure 1000
+… 500 22100    अ   भार  13.01.50 Other Charges …
+
+ क ीय सावजिनक खरीद पोटल (सीपीपीपी)   13.03 Central Public Procurement Portal (CPPP)
+… … … िडिजटल उपकरण 13.03.19 Digital Equipment 5000
+
+2856 200 200    पूित और साम ी  13.03.21 Supplies and Materials …
+60000 50000 70000     ावसाियक सेवाएं  13.03.28 Professional Services 70000
+
+ डेटा क  और ाउड सेवाएं   13.04 Data Centres and Cloud Services
+496397 327900 327900     कायालय  य  13.04.13 Office Expenses 348500
+
+   िश ण   13.05 Training
+… … …    िश ण  य  13.05.09 Training Expenses 150000
+
+712 1000 1000     देशीय या ा  य  13.05.11 Domestic Travel Expenses 50000
+6400 10000 15000     अ   शासिनक  य  13.05.20 Other Administrative Expenses …
+
+… 300 300      ावसाियक सेवाएं  13.05.28 Professional Services 300
+   उ ृ ता क   13.06 Centre of Excellence
+
+7906 20000 20000     ावसाियक सेवाएं  13.06.28 Professional Services 5000
+   ता काय योजना   13.96 Swachhta Action Plan
+
+1334 1000 1000    कायालय  य  13.96.13 Office Expenses 1000
+   सूचना ौ ोिगकी   13.99 Information Technology
+
+123396 100000 150000     पूित और साम ी  13.99.21 Supplies and Materials …
+11401952 11920000 13169900 जॊड़ - रा ीय सूचना िव ान क  (एनआईसी) ... Total - National Informatics Centre (NIC) 13391300
+11401952 11920000 13169900 जॊड़ - संल  कायालय ... Total - Attached Offices (Minor Head) 13391300
+12345795 13018200 14569900  जॊड़ मु  शीष 3451 ... Total Major Head 3451 14515300
+
+
+
+3
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates Budget Estimates
+िववरण Description
+
+2021-22 2022-23 2022-23 2023-24
+1 2 3 4 5 6 7
+
+   जनगणना सव ण और सांख् ियकी (मु  शीष)  3454 Census Surveys and Statistics (Major Head)
+   सव ण और सां की  02 Surveys and Statistics
+   अन  पहचान ीम (लघु शीष)   02.206 Unique Identification Scheme (Minor Head)
+   भारतीय अन  पहचान ािधकरण   01 Unique Identification Authority of India
+   आधार स म सेवाएं एवं स् थापना   01.09 Establishment and Aadhar Enabled Services
+
+12017997 8820000 8820000    सहायता अनुदान-सामा  01.09.31 Grants in Aid General 7850000
+3150000 1750000 1750000    पंूजी आ यों के सृजन हेतू अनुदान  01.09.35 Grants for Creation of Capital Assets 900000
+479998 530000 530000    सहायता अनुदान-वेतन  01.09.36 Grants in Aid Salaries 650000
+
+15647995 11100000 11100000    जॊड़ - भारतीय अन  पहचान ािधकरण ... Total - Unique Identification Authority of India 9400000
+15647995 11100000 11100000    जॊड़ - अन  पहचान ीम ... Total - Unique Identification Scheme (Minor Head) 9400000
+15647995 11100000 11100000    जॊड़ मु  शीष 3454 ... Total Major Head 3454 9400000
+
+   पूव त् तर े  (मु  शीष)  2552 North Eastern Areas(Major Head)
+
+दूरसंचार और इलैक् टॉिनक् स उ ोग - इलैक् टॉिनक् स(लघु शीष)   00.172 Telecommunication and Electronics Industries - Electronics(Minor Head)
+
+   जनश  िवकास काय म   25 Manpower Development Programme
+… 500000 350000    सहायता अनुदान-सामा  25.00.31 Grants in Aid General …
+… 500000 350000    जॊड़ - जनश  िवकास काय म ... Total - Manpower Development Programme …
+
+   इले ॉिनक शासन काय म   26 Electronic Governance Programme
+… 680000 680000    सहायता अनुदान-सामा  26.00.31 Grants in Aid General 600000
+… 400000 400000 पंूजी आ यों के सृजन हेत ूअनुदान 26.00.35 Grants for Creation of Capital Assets …
+… 1080000 1080000    जॊड़ - इले ॉिनक शासन काय म ... Total - Electronic Governance Programme 600000
+
+   रा ीय ान नेटवक काय म   27 National Knowledge Network Programme
+… 1000000 700000    सहायता अनुदान-सामा  27.00.31 Grants in Aid General 400000
+… 1000000 700000    जॊड़ - रा ीय ान नेटवक काय म ... Total - National Knowledge Network Programme 400000
+
+इले ॉिनकी / आईटी हाडवेयर िविनमाण को ो ाहन (एम-िस , ईडीएफ एवं Promotion of Electronics and IT Hardware Manufacturing (MSIPS, EDF & 
+  28
+
+र िविनमाण) Manufacturing Clusters)
+… 1326200 …    सहायता अनुदान-सामा  28.00.31 Grants in Aid General …
+… … …   अ  राज   य 28.00.49 Other Revenue Expenditure 590000
+… … 773500    सहायता अनुदान-सामा  28.00.50 Other Charges …
+
+   जॊड़ -इले ॉिनकी / आईटी हाडवेयर िविनमाण को ो ाहन (एम-िस , ईडीएफ Total - Promotion of Electronics and IT Hardware Manufacturing (MSIPS, 
+… 1326200 773500 ... 590000
+
+एवं र िविनमाण) EDF & Manufacturing Clusters)
+आईटी और आईटीईएस उ ोगों को बढ़ावा देना   29 Promotion of IT and ITeS Industries
+
+… 120000 …    सहायता अनुदान-सामा  29.00.31 Grants in Aid General 100000
+… 120000 … जॊड़ - आईटी और आईटीईएस उ ोगों को बढ़ावा देना ... Total - Promotion of IT and ITeS Industries 100000
+
+
+
+4
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates Budget Estimates
+िववरण Description
+
+2021-22 2022-23 2022-23 2023-24
+1 2 3 4 5 6 7
+
+   पूव त् तर े  (मु  शीष)  2552 North Eastern Areas(Major Head)
+
+दूरसंचार और इलैक् टॉिनक् स उ ोग - इलैक् टॉिनक् स(लघु शीष)   00.172 Telecommunication and Electronics Industries - Electronics(Minor Head)
+
+ सूचना ौ ोिगकी, इले ॉिन  और सीसीबीटी म अनुसंधान और िवकास   30 R&D in Information Techology, Electronics and CCBT
+… 700000 350000    सहायता अनुदान-सामा  30.00.31 Grants in Aid General 600000
+
+… 700000 350000    जॊड़ - सूचना ौ ोिगकी, इले ॉिन  और सीसीबीटी म अनुसंधान और िवकास ... Total - R&D in Information Techology, Electronics and CCBT 600000
+
+   साइबर सुर ा प रयोजनाएँ   31 Cyber Security Projects
+… 400000 100000    सहायता अनुदान-सामा  31.00.31 Grants in Aid General 400000
+… 400000 100000    जॊड़ - साइबर सुर ा प रयोजनाएँ ... Total - Cyber Security Projects 400000
+
+ धानमं ी ामीण िडिजटल सा रता अिभयान   32 Pradhan Mantri Gramin Digital Saksharta Abhiyan
+… 50000 50000     सहायता अनुदान-सामा  32.00.31 Grants in Aid General …
+… 50000 50000   जॊड़ - धानमं ी ामीण िडिजटल सा रता अिभयान ... Total - Pradhan Mantri Gramin Digital Saksharta Abhiyan …
+
+   िडिजटल पेमट को बढ़ावा   34 Promotion of Digital Payments
+… … …   अ  राज   य  34.00.49 Other Revenue Expenditure 1511300
+… 200000 2200000     अ   भार 34.00.50 Other Charges …
+… 200000 2200000    जॊड़ - िडिजटल पेमट को बढ़ावा ... Total - Promotion of Digital Payments 1511300
+
+   बड़े पैमाने के इले ॉिन  और आईटी हाडवेयर के िलए पीएलआई   35 PLI for Large Scale Electronics and IT Hardware
+… 5300000 2000000    अ   भार  35.00.50 Other Charges …
+… 5300000 2000000    जॊड़ - बड़े पैमाने के इले ॉिन  और आईटी हाडवेयर के िलए पीएलआई ... Total - PLI for Large Scale Electronics and IT Hardware (Subhead) …
+
+  भारत म सेमीकंड र और िड े मै ुफै रंग इकोिस म के िवकास के िलए    Modified Programme for Development of Semiconductors and Display 
+37
+
+संशोिधत काय म Manufacturing Ecosystem in India
+  भारत म कंपाउंड सेमीकंड र/िसिलकॉन फोटोिन /ससर फैब/िड ीट  Modified Scheme for setting up of Compound Semiconductors/ Silicon 
+सेमीकंड र फैब और सेमीकंड र असबली,   टे ंग, मािकग और पैकेिजंग Photonics/Sensors Fab/Discrete Semiconductors Fab and Semiconductor 
+
+37.01
+(ATMP)/आउटसोस सेमीकंड र  असबली और टे  (OSAT) सुिवधाओं की Assembly, Testing, Marking and Packaging (ATMP)/ Outsourced 
+थापना के िलए  संशोिधत योजना Semiconductor Assembly and Test (OSAT) facilities in India
+
+… … …   अ  राज   य 37.01.49 Other Revenue Expenditure 1800000
+… … 200000     अ   भार 37.01.50 Other Charges …
+
+  भारत म सेमीकंड र फैब की थापना के िलए संशोिधत योजना 37.02 Modified Scheme for Setting up of Semiconductor Fabs in India
+… … …   अ  राज   य 37.02.49 Other Revenue Expenditure 999800
+
+  भारत म िड े फै  की थापना के िलए संशोिधत योजना 37.03 Modified Scheme for Setting up of Display Fabs in India
+… … …   अ  राज   य 37.03.49 Other Revenue Expenditure 100
+
+  सेमी-कंड र लेबोरेटरी, मोहाली का आधुिनकीकरण 37.04 Modernisation of Semi-Conductor Laboratory, Mohali
+… … …   अ  राज   य 37.04.49 Other Revenue Expenditure 100
+
+ िडजाइन से जुड़ी ो ाहन योजना 37.05 Design Linked Incentive Scheme
+… … …   अ  राज   य 37.05.49 Other Revenue Expenditure 200000
+
+… … 200000    जॊड़ - भारत म सेमीकंड र और िड े मै ुफै रंग इकोिस म के िवकास     Total - Modified Programme for Development of Semiconductors and 
+... 3000000
+
+के िलए संशोिधत काय म Display Manufacturing Ecosystem in India
+  मता िनमाण और कौशल िवकास योजना 38 Capacity Building and Skill Development Scheme
+
+… … …     सहायता अनुदान-सामा 38.00.31 Grants-in-Aid General 600000
+… … …   जॊड़ - मता िनमाण और कौशल िवकास योजना ... Total - Capacity Building and Skill Development Scheme 600000
+
+
+
+5
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates Budget Estimates
+िववरण Description
+
+2021-22 2022-23 2022-23 2023-24
+1 2 3 4 5 6 7
+
+   पूव त् तर े  (मु  शीष)  2552 North Eastern Areas(Major Head)
+दूरसंचार और इलैक् टॉिनक् स उ ोग - इलैक् टॉिनक् स (लघु शीष)   00.172 Telecommunication and Electronics Industries - Electronics(Minor Head)
+  उ ादन से जुड़ी ो ाहन (पीएलआई) योजना 39 Production Linked Incentive Scheme (PLI)
+  बड़े पैमाने पर इले ॉिन  िविनमाण के िलए उ ादन से जुड़ी ो ाहन 39.01 Production Linked Incentive for Large Scale Electronics Manufacturing
+
+… … …   अ  राज   य 39.01.49 Other Revenue Expenditure 4499000
+  आईटी हाडवेयर के िलए उ ादन से जुड़ी ो ाहन 39.02 Production Linked Incentive for IT Hardware
+
+… … …   अ  राज   य 39.02.49 Other Revenue Expenditure 140000
+… … …   जॊड़ - उ ादन से जुड़ी ो ाहन (पीएलआई) योजना ... Total - Production Linked Incentive Scheme (PLI) 4639000
+
+Total - Telecommunication and Electronics Industries - Electronics (Minor 
+… 10676200 7803500 जॊड़ - दूरसंचार और इलैक् टॉिनक् स उ ोग -  इलैक् टॉिनक् स  (लघु शीष) ... 12440300
+
+Head)
+… 10676200 7803500    जॊड़ मु  शीष 2552 ... Total Major Head 2552 12440300
+
+   उ ोग (मु  शीष)  2852 Industries(Major Head)
+   दूरसंचार और इलैक् टॉिनक उ ोग  07 Telecommunication and Electronic Industries
+   िडिजटल इंिडया ो ाम(लघु शीष)   07.102 Digital India Programme(Minor Head)
+   जनश  िवकास   01 Manpower Development
+
+2123735 2300000 1600000    सहायता अनुदान-सामा  01.00.31 Grants in Aid General …
+2123735 2300000 1600000    जॊड़ - जनश  िवकास ... Total - Manpower Development …
+
+   इले ॉिनक शासन काय म   02 Electronic Governance Programme
+   काय म संघटक   02.01 Programme Component
+
+42 500 500     कायालय  य  02.01.13 Office Expenses …
+168 500 500      काशन  02.01.16 Publications …
+
+4000 5000 5000    अ   शासिनक  य  02.01.20 Other Administrative Expenses …
+… 1000 1000     िव ापन और  चार  02.01.26 Advertising and Publicity 500
+
+27362 30000 30000     ावसाियक सेवाएं  02.01.28 Professional Services 30000
+2175377 2900000 2900000     सहायता अनुदान-सामा  02.01.31 Grants in Aid General 3720500
+
+… 1500 1500     अंशदान  02.01.32 Contributions …
+240900 8500 8500    पूंजी आ यो ंके सृजन हेतू अनुदान 02.01.35 Grants for Creation of Capital Assets …
+
+… … …   अ  राज   य 02.01.49 Other Revenue Expenditure 56400
+… 3000 3000     अ   भार  02.01.50 Other Charges …
+
+2447849 2950000 2950000    जॊड़ - काय म संघटक   02.01 Total - Programme Component 3807400
+   बाहरी सहायता ा  प रयोजना संघटक   02.02 Externally Aided Project Component
+
+266630 250000 250000     सहायता अनुदान-सामा  02.02.31 Grants in Aid General 250000
+266630 250000 250000    जॊड़ - बाहरी सहायता ा  प रयोजना संघटक   02.02 Total - Externally Aided Project Component 250000
+
+2714479 3200000 3200000    जॊड़ - इले ॉिनक शासन काय म ... Total - Electronic Governance Programme 4057400
+   रा ीय ान नेटवक काय म   03 National Knowledge Network Programme 
+
+… 5000 2500     ावसाियक सेवाएं  03.00.28 Professional Services 3000
+3700000 3995000 3040000    सहायता अनुदान-सामा  03.00.31 Grants in Aid General 2567000
+3700000 4000000 3042500    जॊड़ - रा ीय ान नेटवक काय म ... Total - National Knowledge Network Programme 2570000
+
+ इले ॉिनकी / आईटी हाडवेयर िविनमाण को ो ाहन (एम-िस , ईडीएफ एवं   04 Promotion of Electronics and IT Hardware Manufacturing 
+र िविनमाण) (MSIPS, EDF & Manufacturing Clusters)
+
+… 10000 …     दशेीय या ा  य  04.00.11 Domestic Travel Expenses …
+… 50000 …    िवदेश या ा  य  04.00.12 Foreign Travel Expenses …
+… 100 …     कायालय  य  04.00.13 Office Expenses …
+… 100 …     अ   शासिनक  य  04.00.20 Other Administrative Expenses …
+
+131 50000 400    िव ापन और  चार  04.00.26 Advertising and Publicity …
+197566 200000 110700     ावसाियक सेवाएं  04.00.28 Professional Services 70000
+47814 100 …    अ  संिवदा क सेवाएं  04.00.30 Other Contractual Services …
+
+2721700 3139600 280000    सहायता अनुदान-सामा  04.00.31 Grants in Aid General 300000
+2575361 3500000 1300000    पूंजी आ यो ंके सृजन हेतू अनुदान  04.00.35 Grants for Creation of Capital Assets 1000000
+
+… … …   अ  राज   य 04.00.49 Other Revenue Expenditure 4140000
+6387591 12493800 8050000    अ   भार  04.00.50 Other Charges …
+
+  जॊड़ - इले ॉिनकी / आईटी हाडवेयर िविनमाण को ो ाहन (एम-िस , ईडीएफ एवं 
+11930163 19443700 9741100 ... Total - Promotion of Electronics and IT Hardware Manufacturing 5510000
+
+र िविनमाण) (MSIPS, EDF & Manufacturing Clusters)
+
+
+
+6
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates Budget Estimates
+2021-22 2022-23 2022-23 िववरण Description 2023-24
+
+1 2 3 4 5 6 7
+   उ ोग (मु  शीष)  2852 Industries(Major Head)
+   दूरसंचार और इलैक् टॉिनक उ ोग  07 Telecommunication and Electronic Industries
+   िडिजटल इंिडया ो ाम(लघु शीष)   07.102 Digital India Programme(Minor Head)
+   आईटी और आईटीईएस उ ोगों को बढ़ावा देना   05 Promotion of IT and ITeS Industries
+
+317238 500000 642500    सहायता अनुदान-सामा  05.00.31 Grants in Aid General 924000
+… … …   अ  राज   य 05.00.49 Other Revenue Expenditure 306000
+
+380716 230000 250000    अ   भार  05.00.50 Other Charges …
+697954 730000 892500  जॊड़ - आईटी और आईटीईएस उ ोगों को बढ़ावा देना ... Total - Promotion of IT and ITeS Industries 1230000
+
+   सूचना ौ ोिगकी, इले ॉिन  और सीसीबीटी म अनुसंधान और िवकास   06 R&D in Information Technology, Electronics and CCBT
+21915 32500 12500      ावसाियक सेवाएं  06.00.28 Professional Services 50000
+
+4797018 4394200 2811000     सहायता अनुदान-सामा  06.00.31 Grants in Aid General 4423000
+158 1000 24500     अंशदान  06.00.32 Contribution 14500
+… … …   अ  राज   य 06.00.49 Other Revenue Expenditure 12500
+
+2912 4000 2000    अ   भार  06.00.50 Other Charges …
+4822003 4431700 2850000    जॊड़ - सूचना ौ ोिगकी, इले ॉिन  और सीसीबीटी म अनुसंधान           और िवकास ... Total - R&D in Information Technology, Electronics and CCBT 4500000
+
+   साइबर सुर ा प रयोजनाएँ   07 Cyber Security Projects
+2815122 810000 660000    सहायता अनुदान-सामा  07.00.31 Grants in Aid General 3100000
+
+… 1340000 90000    पंूजी आ यो ंक ेसृजन हेतू अनुदान 07.00.35 Grants for Creation of Capital Assets 50000
+2815122 2150000 750000    जॊड़ - साइबर सुर ा प रयोजनाएँ ... Total - Cyber Security Projects 3150000
+
+   िडिजटल पेमट को बढ़ावा   08 Promotion of Digital Payments
+… 150000 50000    िव ापन और  चार  08.00.26 Advertising and Publicity 20000
+
+18203 30000 30000     ावसाियक सेवाएं  08.00.28 Professional Services 30000
+32620 150000 100000    सहायता अनुदान-सामा  08.00.31 Grants in Aid General 105700
+
+… … …   अ  राज   य 08.00.49 Other Revenue Expenditure 10909600
+5920537 1170000 15740000    अ   भार  08.00.50 Other Charges …
+5971360 1500000 15920000    जॊड़ - िडिजटल पेमट को बढ़ावा ... Total - Promotion of Digital Payments 11065300
+
+   धानमं ी ामीण िडिजटल सा रता अिभयान   09 Pradhan Mantri Gramin Digital Saksharta Abhiyan
+2550000 1750000 1750000    सामान ् य सहायता अनुदान  09.00.31 Grants in Aid General …
+2550000 1750000 1750000 जॊड़ - धानमं ी ामीण िडिजटल सा रता अिभयान ... Total - Pradhan Mantri Gramin Digital Saksharta Abhiyan …
+
+ चिपयन सेवा े  योजना   10 Champion Services Sector Scheme
+… 55 …    सहायता अनुदान-सामा  10.00.31 Grants in Aid General …
+… 45 …    अ   भार  10.00.50 Other Charges …
+… 100 …    जॊड़ - चिपयन सेवा े  योजना ... Total - Champion Services Sector Scheme …
+
+   भारत म सेमीकंड र और िड े मै ुफै रंग इकोिस म के िवकास के िलए संशोिधत Modified Programme for Development of Semiconductors and Display 
+13
+
+काय म Manufacturing Ecosystem in India
+Modified Scheme for setting up of Compound Semiconductors/ Silicon 
+
+   भारत म कंपाउंड सेमीकंड र/िसिलकॉन फोटोिन /ससर फैब/िड ीट  सेमीकंड र फैब 
+Photonics/Sensors Fab/Discrete Semiconductors Fab and Semiconductor 
+
+और सेमीकंड र असबली,   टे ंग, मािकग और पैकेिजंग (ATMP)/आउटसोस सेमीकंड र  13.01
+Assembly, Testing, Marking and Packaging (ATMP)/ Outsourced Semiconductor 
+
+असबली और टे  (OSAT) सुिवधाओं की थापना के िलए  संशोिधत योजना
+Assembly and Test (OSAT) facilities in India
+
+… … 228000     सहायता अनुदान-सामा 13.01.31 Grants-in-Aid General 200000
+… … 2000    पंूजी आ यो ंक ेसृजन हेतू अनुदान 13.01.35 Grants for Creation of Capital Assets 7500
+… … …   अ  राज   य 13.01.49 Other Revenue Expenditure 13292100
+… … 1320000    अ   भार 13.01.50 Other Charges …
+
+Total - Modified Scheme for setting up of Compound Semiconductors/ Silicon 
+  जॊड़ - भारत म कंपाउंड सेमीकंड र/िसिलकॉन फोटोिन /ससर फैब/ िड ीट  सेमीकंड र 
+
+Photonics/Sensors Fab/Discrete Semiconductors Fab and Semiconductor 
+… … 1550000 फैब और सेमीकंड र असबली,   टे ंग, मािकग और पैकेिजंग (ATMP)/आउटसोस सेमीकंड र … 13499600
+
+Assembly, Testing, Marking and Packaging (ATMP)/ Outsourced Semiconductor 
+असबली और टे  (OSAT) सुिवधाओं की थापना के िलए संशोिधत योजना
+
+Assembly and Test (OSAT) facilities in India
+  भारत म सेमीकंड र फैब की थापना के िलए संशोिधत योजना 13.02 Modified Scheme for Setting up of Semiconductor Fabs in India
+
+… … …     सहायता अनुदान-सामा 13.02.31 Grants-in-Aid General 130000
+… … …    पंूजी आ यो ंक ेसृजन हेतू अनुदान 13.02.35 Grants for Creation of Capital Assets 2500
+… … …   अ  राज   य 13.02.49 Other Revenue Expenditure 7367700
+… … …   जॊड़ - भारत म सेमीकंड र फैब की थापना के िलए संशोिधत योजना … Total - Modified Scheme for Setting up of Semiconductor Fabs in India 7500200
+
+
+
+7
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates Budget Estimates
+िववरण Description
+
+2021-22 2022-23 2022-23 2023-24
+1 2 3 4 5 6 7
+
+   उ ोग (मु  शीष)  2852 Industries(Major Head)
+   दूरसंचार और इलैक् टॉिनक उ ोग  07 Telecommunication and Electronic Industries
+   िडिजटल इंिडया ो ाम(लघु शीष)   07.102 Digital India Programme(Minor Head)
+  भारत म िड े फै  की थापना के िलए संशोिधत योजना 13.03 Modified Scheme for Setting up of Display Fabs in India
+
+… … …   अ  राज   य 13.03.49 Other Revenue Expenditure 100
+Total - Modified Programme for Development of Semiconductors and 
+
+… … …   जॊड़ -   भारत म िड े फै  की थापना के िलए संशोिधत योजना … 100
+Display Manufacturing Ecosystem in India
+
+  सेमी-कंड र लेबोरेटरी, मोहाली का आधुिनकीकरण 13.04 Modernisation of Semi-Conductor Laboratory, Mohali
+… … …   अ  राज   य 13.04.49 Other Revenue Expenditure 100
+… … …   जॊड़ - सेमी-कंड र लेबोरेटरी, मोहाली का आधुिनकीकरण … Total - Modernisation of Semi-Conductor Laboratory, Mohali 100
+
+िडजाइन से जुड़ी ो ाहन योजना 13.05 Design Linked Incentive Scheme
+… … …     सहायता अनुदान-सामा 13.05.31 Grants-in-Aid General 100000
+… … …    पूंजी आ यों क ेसृजन हेत ूअनुदान 13.05.35 Grants for Creation of Capital Assets …
+… … …   अ  राज   य 13.05.49 Other Revenue Expenditure 1400000
+… … …   जॊड़ - िडजाइन से जुड़ी ो ाहन योजना … Total - Design Linked Incentive Scheme 1500000
+
+   जॊड़ - भारत म सेमीकंड र और िड े मै ुफै रंग इकोिस म के िवकास     के िलए Total - Modified Programme for Development of Semiconductors and 
+… … 1550000 22500000
+
+संशोिधत काय म Display Manufacturing Ecosystem in India
+  मता िनमाण और कौशल िवकास योजना 14 Capacity Building and Skill Development Scheme
+
+… … …     सहायता अनुदान-सामा 14.00.31 Grants-in-Aid General 3875000
+… … …   जॊड़ - मता िनमाण और कौशल िवकास योजना Total - Capacity Building and Skill Development Scheme 3875000
+
+37324816 39505500 41296100    जॊड़ - िडिजटल इंिडया ो ाम ... Total - Digital India Programme (Minor Head) 58457700
+िविनयमन और माणन(लघु शीष)   07.103 Regulation and Certification(Minor Head)
+मानकीकरण, परी ण और गुणव ा माणन (एसटी ूसी)   01 Standardisation, Testing and Quality Certification (STQC)
+   थापना   01.01 Establishment
+
+784206 950000 900000     वेतन  01.01.01 Salaries 600000
+… 50 50    मजदूरी  01.01.02 Wages …
+… 50 50    समयोप र भत ् ता  01.01.03 Overtime Allowance …
+… … …   पुर ार 01.01.05 Rewards 500
+
+8857 8000 10500    िचिकत ् सा उपचार  01.01.06 Medical Treatment 10000
+… … …   भ े 01.01.07 Allowances 350000
+… … …   छु ी या ा  रयायत 01.01.08 Leave Travel Concession 15000
+… … …    िश ण  य 01.01.09 Training Expenses 2000
+
+4955 5000 9000    घरेल ूया ा व्  यय  01.01.11 Domestic Travel Expenses 12500
+611 1000 1000    िवदेशी या ा व्  यय  01.01.12 Foreign Travel Expenses 1500
+
+67463 50000 77500    कायालय व्  यय  01.01.13 Office Expenses 198000
+1628 2000 3500    िकराया, दर एवं कर  01.01.14 Rents, Rates and Taxes 2000
+
+… … …   अ  क ेिलए िकराया 01.01.18 Rent for Others 1000
+… … …   िडिजटल उपकरण 01.01.19 Digital Equipment 10000
+
+1409 2000 2000    अन ् य  शासिनक व्  यय  01.01.20 Other Administrative Expenses …
+3918 5000 6500    आपूित एवं साम ी  01.01.21 Supplies and Materials 10000
+
+… … …   ईंधन और  ेहक 01.01.24 Fuels and Lubricants 2500
+288 300 300    िव ापन एवं  चार  01.01.26 Advertising and Publicity 500
+
+5177 8000 9500    लघु काय  01.01.27 Minor Civil and Electric Works 10000
+1480 1600 1600    व्  यावसाियक सेवाएं  01.01.28 Professional Services 3000
+
+… … …   मर त और रखरखाव 01.01.29 Repair and Maintenance 3000
+55611 50000 58000    अन ् य संिवदात ् मक सेवाएं  01.01.30 Other Contractual Services …
+1386 3000 3000    छा वृि  वजीफा  01.01.34 Scholarships Stipend …
+
+… … …   अवाड और पुर ार 01.01.40 Awards and Prizes 500
+… … …   अ  राज   य 01.01.49 Other Revenue Expenditure 2000
+
+2538 2000 2000    अन ् य  भार  01.01.50 Other Charges …
+   ता ए न ान   01.96 Swachhta Action Plan
+
+1059 2000 2000    कायालय व्  यय  01.96.13 Office Expenses 2000
+   सूचना ौ ोिगकी   01.99 Information Technology
+
+2784 10000 13500     कायालय व्  यय  01.99.13 Office Expenses …
+943370 1100000 1100000    जॊड़ - मानकीकरण, परी ण और गुणव ा माणन एसटी ूसी ... Total - Standardisation, Testing and Quality Certification (STQC) 1236000
+
+
+
+8
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates Budget Estimates
+िववरण Description
+
+2021-22 2022-23 2022-23 2023-24
+1 2 3 4 5 6 7
+
+   उ ोग (मु  शीष)  2852 Industries(Major Head)
+   दूरसंचार और इलैक् टॉिनक उ ोग  07 Telecommunication and Electronic Industries
+  िविनयमन और माणन(लघु शीष)   07.103 Regulation and Certification(Minor Head)
+  साइबर सुर ा (सीईआरटी-इन)   02 Cyber Security (CERT-In)
+   थापना   02.01 Establishment
+
+193407 220000 220000     वेतन  02.01.01 Salaries 159000
+861 5000 5000    िचिकत्  सा उपचार  02.01.06 Medical Treatment 1000
+… … …   भ े 02.01.07 Allowances 90000
+… … …   छु ी या ा  रयायत 02.01.08 Leave Travel Concession 1000
+… … …    िश ण  य 02.01.09 Training Expenses 42200
+
+1159 5000 7500    घरलेू या ा व ् यय  02.01.11 Domestic Travel Expenses 5000
+3593 5000 12500    िवदेशी या ा व ् यय  02.01.12 Foreign Travel Expenses 5000
+
+293310 500000 150000    कायालय व ् यय  02.01.13 Office Expenses 282800
+64722 100000 100000    िकराया, दर एवं कर  02.01.14 Rents, Rates and Taxes 80000
+
+… … …   अ  के िलए िकराया 02.01.18 Rent for Others 87300
+… … …   िडिजटल उपकरण 02.01.19 Digital Equpment 10000
+
+1493 2500 2500    अन ् य  शासिनक व ् यय  02.01.20 Other Administrative Expenses …
+… … …   ईंधन और  ेहक 02.01.24 Fuels and Lubricants 1000
+… 500 500    िव ापन एवं  चार  02.01.26 Advertising and Publicity 500
+… 5000 5000     लघ ुिसिवल तथा िबजली के काय  02.01.27 Minor Civil and Electric Works 4000
+
+9745 15000 15000    व ् यावसाियक सेवाएं  02.01.28 Professional Services 25000
+… … …   मर त और रखरखाव 02.01.29 Repair and Maintenance 1000
+
+56842 80000 70000    अन ् य संिवदात्  मक सेवाएं  02.01.30 Other Contractual Services …
+… 500 500     अंशदान  02.01.32 Contributions …
+… 300 300    छा वृि  वजीफा  02.01.34 Scholarships and Stipend 100
+… … …   अवाड और पुर ार 02.01.40 Awards and Prizes 50000
+… … …   अ  राज   य 02.01.49 Other Revenue Expenditure 100
+… 200 200    अन ् य  भार  02.01.50 Other Charges …
+
+   सूचना ौ ोिगकी   02.99 Information Technology
+3691 11000 11000      02.99.13 Office Expenses …
+
+628823 950000 600000    जॊड़ - साइबर सुर ा (सीईआरटी-इन) ... Total - Cyber Security (CERT-In) 845000
+   माणीकरण ािधकारी के िनयं क (सीसीए)   03 Controller of Certifying Authorities (CCA)
+   थापना   03.01 Establishment
+
+33043 35000 37000    वेतन  03.01.01 Salaries 27500
+378 1500 1500    िचिकत्  सा उपचार  03.01.06 Medical Treatment 1500
+… … …   भ े  03.01.07 Allowances 13300
+… … …   छु ी या ा  रयायत  03.01.08 Leave Travel Concession 1700
+… … …    िश ण  य  03.01.09 Training Expenses 1000
+
+378 1500 1500    घरलेू या ा व ् यय  03.01.11 Domestic Travel Expenses 2000
+… 1000 1000    िवदेशी या ा व ् यय  03.01.12 Foreign Travel Expenses 2500
+
+5305 21500 26100    कायालय व ् यय  03.01.13 Office Expenses 42800
+… … …   िडिजटल उपकरण 03.01.19 Digital Equipment 2000
+
+242 300 300    अन ् य  शासिनक व ् यय  03.01.20 Other Administrative Expenses …
+… … …   ईंधन और  ेहक 03.01.24 Fuels and Lubricants 1000
+78 5000 5000    िव ापन एवं  चार  03.01.26 Advertising and Publicity 2000
+
+202 5000 5000    व ् यावसाियक सेवाएं  03.01.28 Professional Services 1000
+… … …   मर त और रखरखाव 03.01.29 Repair and Maintenance 500
+
+4123 4500 4500    अन ् य संिवदात्  मक सेवाएं  03.01.30 Other Contractual Services …
+… 11500 21500    सामान्  य सहायता अनुदान  03.01.31 Grants in Aid General 25000
+… … …    अंशदान 03.01.32 Contributions 500
+… … …   अ  राज   य 03.01.40 Awards and Prizes 200
+4 700 700    अन ् य  भार  03.01.50 Other Charges …
+
+   सूचना ौ ोिगकी   03.99 Information Technology
+1797 2500 5900    कायालय व ् यय  03.99.13 Office Expenses …
+
+45550 90000 110000  जॊड़ - माणीकरण ािधकारी के िनयं क (सीसीए) ... Total - Controller of Certifying Authorities (CCA) 124500
+1617743 2140000 1810000    जॊड़ - िविनयमन और माणन (लघु शीष) ... Total - Regulation and Certification (Minor Head) 2205500
+
+
+
+9
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates Budget Estimates
+िववरण Description
+
+2021-22 2022-23 2022-23 2023-24
+1 2 3 4 5 6 7
+
+   उ ोग (मु  शीष)  2852 Industries(Major Head)
+   दूरसंचार और इलैक् टॉिनक उ ोग  07 Telecommunication and Electronic Industries
+  उ ोगों/कंपिनयों को सहायता (लघु शीष)   07.187 Assistance to Industries/Companies (Minor Head)
+   बड़े पैमाने के इले ॉिन  और आईटी हाडवेयर के िलए पीएलआई   01 PLI for Large Scale Electronics and IT Hardware
+
+… … 20000    व ् यावसाियक सेवाएं 01.00.28 Professional Services …
+… 40565800 17210000    अ   भार  01.00.50 Other Charges …
+… 40565800 17230000    जॊड़ - बड़े पैमाने के इले ॉिन  और आईटी हाडवेयर के िलए पीएलआई ... Total - PLI for Large Scale Electronics and IT Hardware …
+
+  उ ादन से जुड़ी ो ाहन (पीएलआई) योजना   02 Production Linked Incentive Scheme (PLI)
+  बड़े पैमाने पर इले ॉिन  िविनमाण के िलए उ ादन से जुड़ी ो ाहन 02.01 Production Linked Incentive for Large Scale Electronics Manufacturing
+
+… … …    व ् यावसाियक सेवाएं 02.01.28 Professional Services 45000
+… … …   अ  राज   य 02.01.49 Other Revenue Expenditure 33699400
+
+  जॊड़ - बड़े पैमाने पर इले ॉिन  िविनमाण के िलए उ ादन से जुड़ी ो ाहन ... Total - Production Linked Incentive for Large Scale Electronics Manufacturing 33744400
+… … …   आईटी हाडवेयर के िलए उ ादन से जुड़ी ो ाहन 02.02 Production Linked Incentive for IT Hardware
+… … …    व ् यावसाियक सेवाएं 02.02.28 Professional Services 5000
+… … …   अ  राज   य 02.02.49 Other Revenue Expenditure 1095000
+… … …   जॊड़ - आईटी हाडवेयर के िलए उ ादन से जुड़ी ो ाहन ... Total - Production Linked Incentive for IT Hardware 1100000
+… … …   जॊड़ - उ ादन से जुड़ी ो ाहन (पीएलआई) योजना ... Total - Production Linked Incentive Scheme (PLI) 34844400
+… 40565800 17230000   जॊड़ - उ ोगों/कंपिनयों को सहायता ... Total - Assistance to Industries/Companies 34844400
+
+ाय  और अ  िनकायों की सहायता(लघु शीष)  07.188 Assistance to Autonomous & Other Bodies(Minor Head)
+   उ त क ूिटंग के िवकास के िलए क  (सी-डैक)   01 Centre for Development of Advanced Computing (C-DAC)
+
+369975 240000 240000    सहायता अनुदान-सामा  01.00.31 Grants i Aid General 250000
+50000 10000 10000    पंूजी आ यो ंक ेसृजन हेतू अनुदान  01.00.35 Grants for Creation of Capital Assets 50000
+
+1750000 2250000 2250000    सहायता अनुदान-वेतन  01.00.36 Grants in Aid Salaries 2400000
+2169975 2500000 2500000    जॊड़ - उ त क ूिटंग के िवकास के िलए क  (सी-डैक) ... Total - Centre for Development of Advanced Computing (C-DAC) 2700000
+
+   ए ाइड माइ ोवेव इले ॉिन  इंजीिनय रंग और अनुसंधान के िलए सोसायटी (समीर)   02 Society for Applied Microwave Engineering and Research (SAMEER)
+160000 350000 300000    सहायता अनुदान-सामा  02.00.31 Grants in Aid General 350000
+420000 550000 500000    पंूजी आ यो ंक ेसृजन के िलए अनुदान  02.00.35 Grants for Creation of Capital Assets 550000
+580000 600000 600000    सहायता अनुदान-वेतन  02.00.36 Grants in Aid Salaries 700000
+
+1160000 1500000 1400000  जॊड़ - ए ाइड माइ ोवेव इले ॉिन  इंजीिनय रंग और अनुसंधान के िलए सोसायटी (समीर) ... Total - Society for Applied Microwave Engineering and Research (SAMEER)  1600000
+इले ॉिनक ौ ोिगकी के िलए साम ी के िलए क  (सी-मेट)   03 Centre for Materials for Electronic Technology (C-MET)
+
+80000 200000 200000    सहायता अनुदान-सामा  03.00.31 Grants in Aid General 200000
+300000 500000 500000    पंूजी आ यो ंक ेसृजन हेतू अनुदान  03.00.35 Grants for Creation of Capital Assets 600000
+220000 300000 300000    सहायता अनुदान-वेतन  03.00.36 Grants in Aid Salaries 300000
+600000 1000000 1000000    जॊड़ - इले ॉिनक ौ ोिगकी के िलए साम ी के िलए क  (सी-मेट) ... Total - Centre for Materials for Electronic Technology (C-MET) 1100000
+
+   िडिजटल इंिडया कॉप रेशन (डीआईसी)   04 Digital India Corporation (DIC)
+40000 45000 45000    सहायता अनुदान-सामा  04.00.31 Grants in Aid General 45000
+5000 5000 5000    पंूजी आ यो ंक ेसृजन हेतू अनुदान  04.00.35 Grants for Creation of Capital Assets 5000
+
+45000 50000 50000    सहायता अनुदान-वेतन  04.00.36 Grants in Aid Salaries 60000
+90000 100000 100000    जॊड़ - िडिजटल इंिडया कॉप रेशन (डीआईसी) ... Total - Digital India Corporation (DIC) 110000
+
+   भा राचाय अंत र  अनु योग और भूसूचना सं थान (बीआईएसएजी-एन)   05 Bhaskaracharya National Institute for Space Applications and Geo Information 
+(BISAG-N)
+
+10000 50000 20000    सहायता अनुदान-सामा  05.00.31 Grants in Aid General 20000
+360000 900000 650000    पंूजी आ यो ंक ेसृजन हेतू अनुदान  05.00.35 Grants for Creation of Capital Assets 400000
+
+… 50000 50000    सहायता अनुदान-वेतन  05.00.36 Grants in Aid Salaries 20000
+370000 1000000 720000    जॊड़ - भा राचाय अंत र  अनु योग और भूसूचना सं थान (बीआईएसएजी-एन) ... Total - Bhaskaracharya National Institute for Space Applications and Geo 440000
+
+Information (BISAG-N) 
+  सेमी-कंड र लेबोरेटरी   06 Semi-Conductor Laboratory (SCL)
+
+… … 1693500    सहायता अनुदान-सामा  06.00.31 Grants in Aid General 2556000
+… … 851600    पंूजी आ यो ंक ेसृजन हेतू अनुदान  06.00.35 Grants for Creation of Capital Assets 1134000
+… … 654900    सहायता अनुदान-वेतन  06.00.36 Grants in Aid Salaries 1640000
+… … 3200000   जॊड़ - सेमी-कंड र लेबोरेटरी ... Total -  Semi-Conductor Laboratory (SCL) 5330000
+
+4389975 6100000 8920000    जॊड़ - ाय  और अ  िनकायों की सहायता (लघु शीष) ... Total - Assistance to Autonomous and Other Bodies (Minor Head) 11280000
+
+
+
+10
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Budget Estimates
+2021-22 2022-23 2022-23 Description 2023-24
+
+1 2 3 4 5 6 7
+उ ोग (मु  शीष)  2852 Industries(Major Head)
+दूरसंचार और इलैक् टॉिनक उ ोग  07 Telecommunication and Electronic Industries
+अनुसूिचत जाितयों के िलए िवशेष घटक योजना(लघु शीष)   07.789 Special Component Plan For Schedule Castes(Minor Head)
+   जनश  िवकास काय म   09 Manpower Development Programme
+   जनश  िवकास   09.01 Manpower Development
+
+301461 400000 300000     सहायता अनुदान-सामा  09.01.31 Grants in Aid General …
+301461 400000 300000    जॊड़ - जनश  िवकास काय म ... Total - Manpower Development Programme …
+
+   इले ॉिनक शासन काय म   10 Electornic Governance Programme
+   इले ॉिनक शासन   10.01 Electornic Governance
+
+194276 540000 540000     सहायता अनुदान-सामा  10.01.31 Grants in Aid General 500000
+194276 540000 540000    जॊड़ - इले ॉिनक शासन काय म ... Total - Electornic Governance Programme 500000
+
+   रा ीय ान नेटवक काय म   11 National Knowledge Network Programme
+   रा ीय ान नेटवक (एनकेएन)   11.01 National Knowledge Network (NKN)
+
+700000 800000 610000     सहायता अनुदान-सामा  11.01.31 Grants in Aid General 300000
+700000 800000 610000    जॊड़ - रा ीय ान नेटवक काय म (एनकेएन) ... Total - National Knowledge Network Programme 300000
+
+   आईटी / आईटीईएस उ ोग को ो ाहन   12 Promotion of IT and ITeS Industries
+… 80000 …     सहायता अनुदान-सामा  12.00.31 Grants in Aid General 90000
+… 80000 …    जॊड़ - आईटी / आईटीईएस उ ोग को ो ाहन ... Total - Promotion of IT and ITeS Industries 90000
+
+   सूचना ौ ोिगकी, इले ॉिन  और सीसीबीटी म अनुसंधान और िवकास   13 R&D in Information Technology, Electronics and CCBT
+133748 450000 250000     सहायता अनुदान-सामा  13.00.31 Grants in Aid General 500000
+133748 450000 250000    जॊड़ - सूचना ौ ोिगकी, इले ॉिन  और सीसीबीटी म अनुसंधान और िवकास ... Total - R&D in Information Technology, Electronics and CCBT 500000
+
+   िडिजटल पेमट को बढ़ावा   14 Promotion of Digital Payments
+… … …   अ  राज   य  14.00.49 Other Revenue Expenditure 1340400
+
+2582000 160000 1800000    अ   भार  14.00.50 Other Charges …
+2582000 160000 1800000    जॊड़ - िडिजटल पेमट को बढ़ावा ... Total - Promotion of Digital Payments 1340400
+
+   धानमं ी ामीण िडिजटल सा रता अिभयान   15 Pradhan Mantri Gramin Digital Sakshrta Abhiyan
+250000 500000 500000     सहायता अनुदान-सामा  15.00.31 Grants in Aid General …
+250000 500000 500000    जॊड़ - धानमं ी ामीण िडिजटल सा रता अिभयान ... Total - Pradhan Mantri Gramin Digital Sakshrta Abhiyan …
+
+   इले ॉिन  और आईटी हाडवेयर िविनमाण (एमिस , ईडीएफ और र िविनमाण) को Promotion of Electronics and IT Hardware Manufacturing (MSIPS, EDF & Manufacturing 
+  17
+
+बढ़ावा देना Clusters)
+… 1790000 …     सहायता अनुदान-सामा  17.00.31 Grants in Aid General …
+… … …   अ  राज   य 17.00.49 Other Revenue Expenditure 500000
+… … 797000    अ   भार 17.00.50 Other Charges …
+
+   जॊड़ - इले ॉिन  और आईटी हाडवेयर िविनमाण (एमिस , ईडीएफ और         र 
+… 1790000 797000 Promotion of Electronics and IT Hardware Manufacturing (MSIPS, EDF & Manufacturing 
+
+... 500000
+िविनमाण) को बढ़ावा देना Clusters)
+   साइबर सुर ा प रयोजनाएँ   18 Cyber Security Projects
+
+120000 250000 80000     सहायता अनुदान-सामा  18.00.31 Grants in Aid General 250000
+120000 250000 80000    जॊड़ - साइबर सुर ा प रयोजनाएँ ... Total - Cyber Security Projects 250000
+
+   बड़े पैमाने के इले ॉिन  और आईटी हाडवेयर के िलए पीएलआई 19 PLI for Large Scale Electronics and IT Hardware
+… 3891200 1450000    अ   भार  19.00.50 Other Charges …
+… 3891200 1450000    जॊड़ - बड़े पैमाने के इले ॉिन  और आईटी हाडवेयर के िलए       पीएलआई ... Total - PLI for Large Scale Electronics and IT Hardware (Subhead) …
+
+  भारत म सेमीकंड र और िड े मै ुफै रंग इकोिस म के         िवकास के िलए संशोिधत Modified Programme for Development of Semiconductors and Display Manufacturing 
+21
+
+काय म Ecosystem in India
+
+  भारत म कंपाउंड सेमीकंड र/िसिलकॉन फोटोिन /ससर फैब/ िड ीट  सेमीकंड र फैब Modified Scheme for setting up of Compound Semiconductors/ Silicon 
+ 
+
+Photonics/Sensors Fab/Discrete Semiconductors Fab and Semiconductor Assembly, 
+और सेमीकंड र असबली,   टे ंग, मािकग और पैकेिजंग (ATMP)/आउटसोस सेमीकंड र 21.01
+
+Testing, Marking and Packaging (ATMP)/ Outsourced Semiconductor Assembly and 
+असबली और टे  (OSAT) सुिवधाओं की थापना के िलए संशोिधत योजना Test (OSAT) facilities in India
+
+… … …   अ  राज   य 21.01.49 Other Revenue Expenditure 1489800
+… … 150000    अ   भार 21.01.50 Other Charges …
+
+  जॊड़ - भारत म कंपाउंड सेमीकंड र/िसिलकॉन फोटोिन /ससर फैब/ िड ीट  सेमीकंड र Total - Modified Scheme for setting up of Compound Semiconductors/ Silicon 
+
+… … 150000 Photonics/Sensors Fab/Discrete Semiconductors Fab and Semiconductor Assembly, 
+फैब और सेमीकंड र असबली,   टे ंग, मािकग और पैकेिजंग (ATMP)/आउटसोस सेमीकंड र … 1489800
+
+Testing, Marking and Packaging (ATMP)/ Outsourced Semiconductor Assembly and 
+असबली और टे  (OSAT) सुिवधाओं की थापना के िलए संशोिधत योजना Test (OSAT) facilities in India
+  भारत म सेमीकंड र फैब की थापना के िलए संशोिधत योजना 21.02 Modified Scheme for Setting up of Semiconductor Fabs in India
+
+… … …   अ  राज   य 21.02.49 Other Revenue Expenditure 830000
+… … …   जॊड़ - भारत म सेमीकंड र फैब की थापना के िलए संशोिधत योजना … Total - Modified Scheme for Setting up of Semiconductor Fabs in India 830000
+
+
+
+11
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Budget Estimates
+Description
+
+2021-22 2022-23 2022-23 2023-24
+1 2 3 4 5 6 7
+
+उ ोग (मु  शीष)  2852 Industries(Major Head)
+दूरसंचार और इलैक् टॉिनक उ ोग  07 Telecommunication and Electronic Industries
+अनुसूिचत जाितयों के िलए िवशेष घटक योजना(लघु शीष)   07.789 Special Component Plan For Schedule Castes(Minor Head)
+  भारत म सेमीकंड र और िड े मै ुफै रंग इकोिस म के         िवकास के िलए संशोिधत Modified Programme for Development of Semiconductors and Display 
+
+21
+काय म Manufacturing Ecosystem in India
+  भारत म िड े फै  की थापना के िलए संशोिधत योजना 21.03 Modified Scheme for Setting up of Display Fabs in India
+
+… … …   अ  राज   य 21.03.49 Other Revenue Expenditure 100
+… … … Total - Modified Programme for Development of Semiconductors and Display 
+
+  जॊड़ -   भारत म िड े फै  की थापना के िलए संशोिधत योजना …
+Manufacturing Ecosystem in India 100
+
+  सेमी-कंड र लेबोरेटरी, मोहाली का आधुिनकीकरण 21.04 Modernisation of Semi-Conductor Laboratory, Mohali
+… … …   अ  राज   य 21.04.49 Other Revenue Expenditure 100
+… … …   जॊड़ - सेमी-कंड र लेबोरेटरी, मोहाली का आधुिनकीकरण … Total - Modernisation of Semi-Conductor Laboratory, Mohali 100
+… … … िडजाइन से जुड़ी ो ाहन योजना 21.05 Design Linked Incentive Scheme
+… … …   अ  राज   य 21.05.49 Other Revenue Expenditure 170000
+… … …   जॊड़ - िडजाइन से जुड़ी ो ाहन योजना … Total - Design Linked Incentive Scheme 170000
+
+   जॊड़ - भारत म सेमीकंड र और िड े मै ुफै रंग इकोिस म के िवकास     के िलए Total - Modified Programme for Development of Semiconductors and Display 
+… … 150000 ... 2490000
+
+संशोिधत काय म Manufacturing Ecosystem in India
+  मता िनमाण और कौशल िवकास योजना 22 Capacity Building and Skill Development Scheme
+
+… … …     सहायता अनुदान-सामा 22.00.31 Grants-in-Aid General 500000
+… … …   जॊड़ - मता िनमाण और कौशल िवकास योजना ... Total - Capacity Building and Skill Development Scheme 500000
+
+  उ ादन से जुड़ी ो ाहन (पीएलआई) योजना 23 Production Linked Incentive Scheme (PLI)
+  बड़े पैमाने पर इले ॉिन  िविनमाण के िलए उ ादन से जुड़ी ो ाहन 23.01 Production Linked Incentive for Large Scale Electronics Manufacturing
+
+… … …   अ  राज   य 23.01.49 Other Revenue Expenditure 3735000
+… … …   जॊड़ - बड़े पैमाने पर इले ॉिन  िविनमाण के िलए उ ादन से जुड़ी ो ाहन ... Total - Production Linked Incentive for Large Scale Electronics Manufacturing 3735000
+
+  आईटी हाडवेयर के िलए उ ादन से जुड़ी ो ाहन 23.02 Production Linked Incentive for IT Hardware
+… … …   अ  राज   य 23.02.49 Other Revenue Expenditure 120000
+… … …   जॊड़ - आईटी हाडवेयर के िलए उ ादन से जुड़ी ो ाहन ... Total - Production Linked Incentive for IT Hardware 120000
+… … …   जॊड़ - उ ादन से जुड़ी ो ाहन (पीएलआई) योजना ...  Total - Production Linked Incentive Scheme (PLI) 3855000
+
+4281485 8861200 6477000  जॊड़ - अनुसूिचत जाितयों के िलए िवशेष घटक योजना (लघु शीष)   07.789 Total - Special Component Plan for Scheduled Castes (Minor Head) 10325400
+   जनजाित े  उप योजना(लघु शीष)   07.796 Tribal Area Sub Plan(Minor Head)
+   जनश  िवकास काय म   09 Manpower Development Programme
+   जनश  िवकास   09.01 Manpower Development
+
+297366 300000 250000     सहायता अनुदान-सामा  09.01.31 Grants in Aid General …
+297366 300000 250000    जॊड़ - जनश  िवकास काय म ... Total - Manpower Development Programme …
+
+   इले ॉिनक शासन काय म   10 Electornic Governance Programme
+   इले ॉिनक शासन   10.01 Electornic Governance
+
+215199 430000 430000     सहायता अनुदान-सामा  10.01.31 Grants in Aid General 400000
+215199 430000 430000    जॊड़ - इले ॉिनक शासन काय म ... Total - Electornic Governance Programme 400000
+
+   रा ीय ान नेटवक काय म   11 National Knowledge Network Programme
+   रा ीय ान नेटवक (एनकेएन)   11.01 National Knowledge Network (NKN)
+
+600000 700000 500000     सहायता अनुदान-सामा  11.01.31 Grants in Aid General 250000
+600000 700000 500000    जॊड़ - रा ीय ान नेटवक काय म (एनकेएन) ... Total - National Knowledge Network Programme 250000
+
+   आईटी / आईटीईएस उ ोग को ो ाहन   12 Promotion of IT and ITeS Industries
+… 70000 …     सहायता अनुदान-सामा  12.00.31 Grants in Aid General 80000
+… 70000 …    जॊड़ - आईटी / आईटीईएस उ ोग को ो ाहन ... Total - Promotion of IT and ITeS Industries 80000
+
+… 70000 …    सूचना ौ ोिगकी, इले ॉिन  और सीसीबीटी म अनुसंधान और िवकास   13 R&D in Information Technology, Electronics and CCBT
+
+64639 400000 200000     सहायता अनुदान-सामा  13.00.31 Grants in Aid General 400000
+64639 400000 200000    जॊड़ - सूचना ौ ोिगकी, इले ॉिन  और सीसीबीटी म अनुसंधान और िवकास ... Total - R&D in Information Technology, Electronics and CCBT 400000
+
+   िडिजटल पेमट को बढ़ावा   14 Promotion of Digital Payments
+… … …   अ  राज   य 14.00.49 Other Revenue Expenditure 1083000
+
+1890000 140000 1450000    अ   भार  14.00.50 Other Charges …
+1890000 140000 1450000    जॊड़ - िडिजटल पेमट को बढ़ावा ... Total - Promotion of Digital Payments 1083000
+
+
+
+12
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates Budget Estimates
+िववरण Description
+
+2021-22 2022-23 2022-23 2023-24
+1 2 3 4 5 6 7
+
+उ ोग (मु  शीष)  2852 Industries(Major Head)
+दूरसंचार और इलैक् टॉिनक उ ोग  07 Telecommunication and Electronic Industries
+   जनजाित े  उप योजना(लघु शीष)   07.796 Tribal Area Sub Plan(Minor Head)
+   धानमं ी ामीण िडिजटल सा रता अिभयान   15 Pradhan Mantri Gramin Digital Sakshrta Abhiyan
+
+200000 200000 200000     सहायता अनुदान-सामा  15.00.31 Grants in Aid General …
+200000 200000 200000    जॊड़ - धानमं ी ामीण िडिजटल सा रता अिभयान ... Total - Pradhan Mantri Gramin Digital Sakshrta Abhiyan …
+
+   इले ॉिन  और आईटी हाडवेयर िविनमाण (एमिस , ईडीएफ और र िविनमाण) को Promotion of Electronics and IT Hardware Manufacturing (MSIPS, EDF and 
+  17
+
+बढ़ावा देना Cluster Manufacturing)
+… 1470000 …     सहायता अनुदान-सामा  17.00.31 Grants in Aid General …
+… … …   अ  राज   य 17.00.49 Other Revenue Expenditure 400000
+… … 678400    अ   भार 17.00.50 Other Charges …
+
+   जॊड़ - इले ॉिन  और आईटी हाडवेयर िविनमाण (एमिस , ईडीएफ और र िविनमाण) Total - Promotion of Electronics and IT Hardware Manufacturing (MSIPS, EDF 
+… 1470000 678400 ... 400000
+
+को बढ़ावा देना and Cluster Manufacturing) 
+   साइबर सुर ा प रयोजनाएँ   18 Cyber Security Projects
+
+170000 200000 70000     सहायता अनुदान-सामा  18.00.31 Grants in Aid General 200000
+170000 200000 70000    जॊड़ - साइबर सुर ा प रयोजनाएँ ... Total - Cyber Security Projects 200000
+
+   बड़े पैमाने के इले ॉिन  और आईटी हाडवेयर के िलए पीएलआई 19 PLI for Large Scale Electronics and IT Hardware
+
+… 3243000 1350000    अ   भार  19.00.50 Other Charges …
+… 3243000 1350000    जॊड़ - बड़े पैमाने के इले ॉिन  और आईटी हाडवेयर के िलए पीएलआई ... Total - PLI for Large Scale Electronics and IT Hardware (Subhead) …
+
+  भारत म सेमीकंड र और िड े मै ुफै रंग इकोिस म के         िवकास के िलए संशोिधत Modified Programme for Development of Semiconductors and Display 
+21
+
+काय म Manufacturing Ecosystem in India
+Modified Scheme for setting up of Compound Semiconductors/Silicon 
+
+  भारत म कंपाउंड सेमीकंड र/िसिलकॉन फोटोिन /ससर            फैब/िड ीट सेमीकंड र 
+फैबऔर मीकंड र बली Photonics/Sensors Fab/Discrete Semiconductors Fab and Semiconductor 
+
+  से  अस ,              टे ंग, मािकग और पैकेिजंग (ATMP)/आउटसोस 21.01
+सेमीकंड र ly, Testing, Marking and Packaging (ATMP)/Outsourced Semiconductor 
+
+       असबली और टे  (OSAT) सुिवधाओं की थापना के िलए संशोिधत योजना Assemb
+Assembly and Test (OSAT) facilities in India
+
+… … …   अ  राज   य 21.01.49 Other Revenue Expenditure 1209800
+… … 100000    अ   भार 21.01.50 Other Charges …
+
+ Scheme for setting up of Compound Semiconductors/ Silicon 
+  जॊड़ - भारत म कंपाउंड सेमीकंड र/िसिलकॉन फोटोिन /ससर फैब Total - Modified
+
+/ िड ीट  सेमीकंड र 
+… … 100000 Photonics/Sensors Fab/Discrete Semiconductors Fab and Semiconductor Assembly, 
+
+फैब और सेमीकंड र असबली,   टे ंग, मािकग और पैकेिजंग (ATMP)/आउटसोस सेमीकंड र …
+Testing, Marking and Packaging (ATMP)/ Outsourced Semiconductor Assembly and 1209800
+
+असबली और टे  (OSAT) सुिवधाओं की थापना के िलए संशोिधत योजना Test (OSAT) facilities in India
+  भारत म सेमीकंड र फैब की थापना के िलए संशोिधत योजना 21.02 Modified Scheme for Setting up of Semiconductor Fabs in India
+
+… … …   अ  राज   य 21.02.49 Other Revenue Expenditure 670000
+… … …   जॊड़ - भारत म सेमीकंड र फैब की थापना के िलए संशोिधत योजना … Total - Modified Scheme for Setting up of Semiconductor Fabs in India 670000
+
+  भारत म िड े फै  की थापना के िलए संशोिधत योजना 21.03 Modified Scheme for Setting up of Display Fabs in India
+… … …   अ  राज   य 21.03.49 Other Revenue Expenditure 100
+… … … Total - Modified Programme for Development of Semiconductors and Display 
+
+  जॊड़ -   भारत म िड े फै  की थापना के िलए संशोिधत योजना … 100
+Manufacturing Ecosystem in India
+
+… … …   सेमी-कंड र लेबोरेटरी, मोहाली का आधुिनकीकरण 21.04 Modernisation of Semi-Conductor Laboratory, Mohali
+… … …   अ  राज   य 21.04.49 Other Revenue Expenditure 100
+… … …   जॊड़ - सेमी-कंड र लेबोरेटरी, मोहाली का आधुिनकीकरण … Total - Modernisation of Semi-Conductor Laboratory, Mohali 100
+… … … िडजाइन से जुड़ी ो ाहन योजना 21.05 Design Linked Incentive Scheme
+… … …   अ  राज   य 21.05.49 Other Revenue Expenditure 130000
+… … …   जॊड़ - िडजाइन से जुड़ी ो ाहन योजना … Total - Design Linked Incentive Scheme 130000
+
+   जॊड़ - भारत म सेमीकंड र और िड े मै ुफै रंग इकोिस म के िवकास     के िलए Total - Modified Programme for Development of Semiconductors and Display 
+… … 100000 ...
+
+संशोिधत काय म Manufacturing Ecosystem in India 2010000
+
+  मता िनमाण और कौशल िवकास योजना 22 Capacity Building and Skill Development Scheme
+… … …     सहायता अनुदान-सामा 22.00.31 Grants-in-Aid General 400000
+… … …   जॊड़ - मता िनमाण और कौशल िवकास योजना ... Total - Capacity Building and Skill Development Scheme 400000
+
+
+
+13
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates Budget Estimates
+िववरण Description
+
+2021-22 2022-23 2022-23 2023-24
+1 2 3 4 5 6 7
+
+उ ोग (मु  शीष)  2852 Industries(Major Head)
+दूरसंचार और इलैक् टॉिनक उ ोग  07 Telecommunication and Electronic Industries
+   जनजाित े  उप योजना(लघु शीष)   07.796 Tribal Area Sub Plan(Minor Head)
+  उ ादन से जुड़ी ो ाहन (पीएलआई) योजना 23 Production Linked Incentive Scheme (PLI)
+  बड़े पैमाने पर इले ॉिन  िविनमाण के िलए उ ादन से जुड़ी         ो ाहन 23.01 Production Linked Incentive for Large Scale Electronics Manufacturing
+
+… … …   अ  राज   य 23.01.49 Other Revenue Expenditure 3012000
+Total - Production Linked Incentive for Large Scale Electronics 
+
+… … …   जॊड़ - बड़े पैमाने पर इले ॉिन  िविनमाण के िलए उ ादन से जुड़ी ो ाहन ... 3012000
+Manufacturing
+
+… … …   आईटी हाडवेयर के िलए उ ादन से जुड़ी ो ाहन 23.02 Production Linked Incentive for IT Hardware
+… … …   अ  राज   य 23.02.49 Other Revenue Expenditure 100000
+… … …   जॊड़ - आईटी हाडवेयर के िलए उ ादन से जुड़ी ो ाहन ... Total - Production Linked Incentive for IT Hardware 100000
+… … …   जॊड़ - उ ादन से जुड़ी ो ाहन (पीएलआई) योजना ...  Total - Production Linked Incentive Scheme (PLI) 3112000
+
+3437204 7153000 5228400    जॊड़ - जनजाित े  उप योजना (लघु शीष) ... Total - Tribal Area Sub Plan (Minor Head) 8335000
+51051223 104325500 80961500    जॊड़ - उ ोग (मु  शीष) ... Total - Industries(Major Head) 125448000
+
+79045013 139119900 114434900    जॊड़ - राज  भाग ... Total - Revenue Section 161803600
+पंूजी भाग Capital Section
+
+Capital Outlay on Telecommunication and Electronic Industries(Major 
+ दूरसंचार और वैद्युत उ ोगों पर पंूजी प रव् यय (मु  शीष)  4859
+
+Head)
+  इले ािन  02 Electronics
+   अनुसंधान और िवकास (लघु शीष)   02.004 Research and Development(Minor Head)
+   एसटी ूसी के िलए भूिम और भवन   16 Land and Building for STQC
+   एसटी ूसी काय म   16.10 STQC Programme
+
+29310 50000 50000    मु  िनमाण काय  16.10.53 Major Works …
+… … … भवन  और संरचनाएं 16.10.72 Buildings and Structure 50000
+
+29310 50000 50000   जॊड़ -  एसटी ूसी के िलए भूिम और भवन ... Total - Land and Building for STQC 50000
+  मशीनरी और उपकरण एसटी ूसी और अ  प रयोजनाओं के िलए   17 Machinery and Equipment for STQC and Other Projects
+   एसटी ूसी काय म   17.13 STQC Programme
+
+… … …   मोटर वाहन 17.13.51 Motor Vehicles 1500
+47847 50000 50000   मशीनरी और उपकरण  17.13.52 Machinery and Equipment 50000
+
+… … …   सूचना, कं ूटर और दूरसंचार (आईसीटी) उपकरण 17.13.71 Information, Computer, Telecommunication (ICT) Equipment 15000
+… … …   फन चर और जुड़नार 17.13.74 Furnitures and Fixtures 2500
+
+  साइबर सुर ा (सीईआरटी-इन )   17.17 Cyber Security (CERT-In )
+1308149 1200000 1200000   मशीनरी और उपकरण  17.17.52 Machinery and Equipment …
+
+… … …   सूचना, कं ूटर और दूरसंचार (आईसीटी) उपकरण 17.17.71 Information, Computer, Telecommunication (ICT) Equipment 1400000
+… … …   फन चर और जुड़नार 17.17.74 Furnitures and Fixtures 5000
+
+  माणीकरण ािधकारी के िनयं क (सीसीए) 17.18 Controller of Certifying Authorities (CCA)
+… … …   सूचना, कं ूटर और दूरसंचार (आईसीटी) उपकरण 17.18.71 Information, Computer, Telecommunication (ICT) Equipment 5000
+… … …    फन चर और जुड़नार 17.18.74 Furniture and Fixtures 500
+
+1355996 1250000 1250000   जॊड़ -  मशीनरी और उपकरण एसटी ूसी और अ                      प रयोजनाओं के िलए ... Total - Machinery and Equipment for STQC and Other Projects 1479500
+इले ॉिनकी / आईटी हाडवेयर िविनमाण को ो ाहन    (एम-िस , ईडीएफ एवं र Promotion of Electronics and IT Hardware Manufacturing (MSIPS, EDF & 
+
+  18
+िविनमाण) Manufacturing Clusters)
+
+… 100 …  िनवेश  18.00.54 Investment …
+जॊड़ - इले ॉिनकी / आईटी हाडवेयर िविनमाण को      ो ाहन (एम-िस , ईडीएफ एवं 
+
+… 100 … ... Total - Promotion of Electronics and IT Hardware Manufacturing (MSIPS, …
+र िविनमाण) EDF & Manufacturing Clusters)
+
+1385306 1300100 1300000  जॊड़ -अनुसंधान और िवकास (लघु मुख) ... Total - Research & Development (Minor Head) 1529500
+1385306 1300100 1300000  जॊड़ मु  शीष 4859 ... Total Major Head 4859 1529500
+
+
+
+14
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates Budget Estimates
+िववरण Description
+
+2021-22 2022-23 2022-23 2023-24
+1 2 3 4 5 6 7
+
+  अन् य सामान् य आिथक सेवाओ पर पंूजी प रव् यय (मु  शीष)  5475 Capital Outlay on Other General Economic Services(Major Head)
+  िदशा और शासन (लघु शीष) 00.001 Direction and Administration (Minor Head)
+  सिचवालय- आिथक सेवाएं   01 Secretariat-Economic Services
+  इले ॉिनकी और सूचना ौ ोिगकी मं ालय 01.30 Ministry of Electronics and Information Technology
+
+… … …    मोटर वाहन 01.30.51 Motor Vehicles 5000
+… … …    मशीनरी और उपकरण 01.30.52 Machinery and Equipment 5000
+… … …   सूचना, कं ूटर और दरूसंचार (आईसीटी) उपकरण 01.30.71 Information, Computer, Telecommunication (ICT) Equipment 120000
+… … …   भवन  और संरचनाएं 01.30.72 Buildings and Structure 99000
+… … …   अवसरंचना क संपि 01.30.73 Infrastructural Assets 1000
+… … …    फन चर और जुड़नार 01.30.74 Furniture and Fixtures 45500
+… … …    अ  अचल संपि यां 01.30.77 Other Fixed Assets 500
+… … …   जॊड़ - इले ॉिनकी और सूचना ौ ोिगकी मं ालय ... Total - Ministry of Electronics and Information Technology 276000
+
+… … …   जॊड़ -सिचवालय- आिथक सेवाएं   01 Total - Secretariat-Economic Services 276000
+… … …   जॊड़ - िदशा और शासन (लघु शीष) ... Total - Direction and Administration (Minor Head) 276000
+
+मशीनरी और उपकरण (लघु शीष)   00.052 Machinery and Equipments(Minor Head)
+ रा ीय सूचना िव ान क  (एनआईसी)   07 National Informatics Centre
+  रा ीय सूचना िव ान काय म िनकनेट और नए    िजला क   07.01 National Informatics Programme NICNET and New District Centres
+
+… … …    मोटर वाहन 07.01.51 Motor Vehicles 3600
+447990 745600 591900   मशीनरी और उपकरण  07.01.52 Machinery and Equipment 56800
+
+… … …   सूचना, कं ूटर और दरूसंचार (आईसीटी) उपकरण 07.01.71 Information, Computer, Telecommunication (ICT) Equipment 899400
+… … …   भवन  और संरचनाएं 07.01.74 Furniture and Fixtures 11000
+… … …   अ  अचल संपि यां 07.01.77 Other Fixed Assets 500
+
+  सटल प क ो ोरमट पोटल (सीपीपीपी)   07.11 Central Public Procurement Portal (CPPP)
+74305 60000 62700    मशीनरी और उपकरण  07.11.52 Machinery and Equipment …
+
+… … …   सूचना, कं ूटर और दरूसंचार (आईसीटी) उपकरण  07.11.71 Information, Computer, Telecommunication (ICT) Equipment 70000
+  एनआईसी रा  और िजला क ों के िलए भूिम  और भवन   07.12 Land and Building for NIC State and District Centres
+
+121275 200000 100000    मु  िनमाण काय  07.12.53 Major Works …
+… … …   भवन  और संरचनाएं 07.12.72 Buildings and Structure 200000
+
+   साइबर सुर ा   07.13 Cyber Security
+438200 420000 200000     मशीनरी और उपकरण  07.13.52 Machinery and Equipment …
+
+… … …   सूचना, कं ूटर और दरूसंचार (आईसीटी) उपकरण 07.13.71 Information, Computer, Telecommunication (ICT) Equipment 400000
+   डाटा सटर और ाउड सेवाएं   07.14 Data Centres and Cloud Services
+
+999500 1104400 500000    मशीनरी और उपकरण  07.14.52 Machinery and Equipment …
+… … …   सूचना, कं ूटर और दरूसंचार (आईसीटी) उपकरण 07.14.71 Information, Computer, Telecommunication (ICT) Equipment 200000
+
+   उ ृ ता क   07.15 Centre of Excellence
+51113 50000 10000     मशीनरी और उपकरण  07.15.52 Machinery and Equipment …
+
+… … …   सूचना, कं ूटर और दरूसंचार (आईसीटी) उपकरण 07.15.71 Information, Computer, Telecommunication (ICT) Equipment 40000
+2132383 2580000 1464600    जॊड़ - रा ीय सूचना िव ान क  ... Total - National Informatics Centre 1881300
+2132383 2580000 1464600    जॊड़ - मशीनरी और उपकरण (लघु शीष) ... Total - Machinery and Equipments (Minor Head) 1881300
+2132383 2580000 1464600    जॊड़ मु  शीष 5475 ... Total Major Head 5475 2157300
+
+3517689 3880100 2764600    जॊड़ - पंूजी भाग ... Total - Capital Section 3686800
+82562702 143000000 117199500    कुल जोड़ ... Grand Total 165490400
+
+
+
+15
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Budget Estimates
+Description
+
+2021-22 2022-23 2022-23 2023-24
+1 2 3 4 5 6 7
+
+य की कमी म लेखा म समायोिजत बरामदगीः का िववरण Details of Recoveries adjusted in Accounts in reduction of Expenditure
+राज  भाग Revenue Section
+सिचवालय- आिथक सेवाएं (मु  शीष)  3451 Secretariat - Economic Services(Major Head)
+अिधक भुगतान की वसूिलयां घटाएं(लघु शीष)  00.911 Deduct-Recoveries of Overpayments(Minor Head)
+
+-1880 ... ...  घटाइय ेवसूिलयां  00.00.70 Deduct Recoveries ...
+-1880 ... ...    जॊड़ - अिधक भुगतान की वसूिलयां घटाएं ... Total - Deduct-Recoveries of Overpayments ...
+-1880 ... ...    जॊड़ - अिधक भुगतान की वसूिलयां घटाएं ... Total - Deduct-Recoveries of Overpayments ...
+-1880 ... ...    जॊड़ मु  शीष 3451 Total Major Head 3451 ...
+
+   उ ोग (मु  शीष)  2852 Industries(Major Head)
+   दूरसंचार और इलैक् टॉिनक उ ोग  07 Telecommunication and Electronic Industries
+   अिधभुगतान की वसूली घटाएं (लघु शीष)   07.911 Deduct Recovery of Overpayments (Minor Head)
+
+-1374329 ... ...  घटाइय ेवसूिलयां  00.00.70 Deduct Recoveries ...
+-1374329 ... ...    जॊड़ - अिधभुगतान की वसूली घटाएं ... Total - Deduct Recovery of Overpayments ...
+-1374329 ... ...    जॊड़ मु  शीष 2852 ... Total Major Head 2852 ...
+-1376209 ... ...    जॊड़ - राज  भाग ... Total - Revenue Section ...
+-1376209 ... ...    कुल जोड़ - वसूिलयां ... Grand Total - Recoveries ...
+
+
+
+16
+
+DETAILED DEMANDS FOR GRANTS 2023-2024 
+
+Demand No. 27
+
+APPENDIX- XXV
+ESTIMATED STRENGTH OF ESTABLISHMENT AND PROVISION THEREFOR
+
+Strength as on 1st March 2022 (in thousands of Rupees)
+Pay Band/ Grade Pay Status of Post Group Total No. No. of 2023 2024   Actual   BUDGET REVISED  BUDGET 
+
+of Post of Post Emp in Estimated Estimated 2021-22 2022-23 2022-23 2023-24
+G/NG Reg/ (A/B/C) Position Sanctioned Sanctioned 1 Salary 5364278 5839200 6160200 6616500
+
+Temp/ Strength Strength 2 Allowances (other 3576185 3892800 4106800 3924000
+Adhoc than OTA & travel 
+
+expenses)
+
+80000 (Fixed) G Reg A 2 1 2 2 3 Wages 231 550 550 500
+67000-79000 G Reg A 4 4 4 4 4 Over Time 256 1150 1250 0
+
+Allowances
+37400-67000/12000 G Reg A 0 0 0 0 5 Domestic Travel 34506 77500 79000 189500
+
+Expenses
+37400-67000/10000 G Reg A 112 109 182 242 6 Foreign Travel 10657 74500 36000 84000
+37400-67000/8900 G Reg A 812 802 941 902 expenses
+37400-67000/8700 G Reg A 906 896 756 741 Total 8986113 9885700 10383800 10814500
+15600-39100/7600 G Reg A 324 300 431 451
+15600-39100/6600 G Reg A 897 701 825 799
+15600-39100/5400 G Reg A 862 506 780 780
+9300-34800/5400 G Reg A 40 39 40 40
+9300-34800/4800 G Reg B 99 74 100 100
+9300-34800/4600 G Reg B 220 104 224 224
+9300-34800/4200 G Reg B 0 0 0 0
+15600-39100/6600 NG Reg B 1 1 1 1
+15600-39100/5400 NG Reg B 0 0 0 0
+9300-34800/4800 NG Reg B 2 2 2 2
+9300-34800/4600 NG Reg B 321 226 366 416
+9300-34800/4200 NG Reg B 819 549 768 718
+9300-34800/4200 NG Reg C 0 0 0 0
+5200-20200/2800 NG Reg C 39 24 39 39
+5200-20200/2400 NG Reg C 385 216 385 385
+5200-20200/2000 NG Reg C 4 1 4 4
+5200-20200/1900 NG Reg C 291 162 291 291
+5200-20200/1800 NG Reg C 371 237 371 371
+TOTAL 6511 4954 6512 6512
+G = Gazetted Reg = Regular
+NG=Non Gazetted Temp=Temporary
+
+
+
+17 
+ 
+
+ 
+अनदुान  क  यौरेवर मागँे 2023-24 
+
+DETAILED DEMANDS FOR GRANTS 2023-24 
+प रिश - XXVI 
+
+APPENDIX - XXVI 
+बा  सहायता ा  प रयोजना  के िलए प रयोजना वार ावधान/ य 
+
+ PROJECT-WISE PROVISION FOR EXPENDITUREON EXTERNALLY-AIDED PROJECTS 
+ 
+
+(हज़ार पय ेम) 
+(In thousands of Rupees) 
+
+मु य शीष प रयोजना वा तिवक 2021-22 सशंोिधत अनुमान 2022-2023 बजट अनुमान 2023-2024 
+Major का नाम Actual 2021-2022 Revised Estimates 2022-2023 Budget Estimates 2023-2024 
+Head Name of बजटीय िजसम बजट के बजटीय सहायता िजसम बजट के बजटीय सहायता िजसम बजट के 
+
+the सहायता ज़ रए बा ा Budget ज़ रए बा ा Budget Support ज़ रए बा ा 
+Project Budget सहायता Support सहायता सहायता 
+
+Support Of which external Of which external Of which 
+aid through budget aid through external aid 
+
+budget through budget 
+1 2 3 4 5 6 7 8 
+
+2852 E-delivery 26,66,30 26,66,30 25,00,00 25,00,00 25,00,00 25,00,00 
+of public 
+Services 
+
+Developm
+ent Policy 
+Loan from 
+
+World 
+Bank (e-
+Bharat) 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+18 
+ 
+
+अनुदान  क  यौरेवर मागँे 2023-24 
+DETAILED DEMANDS FOR GRANTS 2023-2024 
+
+प रिश /APPENDIX – XXVII 
+25 लाख पए क  तथा उसस ेअिधक लागत वाली योजना  के िलए ावधान पर य 2023-24 का प  यौरा दशाने वाली अनसुचूी 
+
+ 
+STATEMENT SHOWING BROAD DETAILS OF EXPENDITURE (OTHER THAN  CENTRALLY SPONSORED AND CENTRAL SECTOR SCHEMES) 
+
+PROVISIONS COSTING RS.25 LAKH AND ABOVE IN BE 2023-2024 
+ 
+
+(हज़ार पय ेम) (In thousands of Rupees) 
+ सं या अनदुान सं या तथा सब-हडे बजट अनमुान योजना के सं पे म यौरे बजट अनमुान 2023-
+
+S. No. Demand No. and Sub-head Brief particulars of the scheme 24 म ावधान 
+Provision in 
+B.E. 2023-24 
+
+1 Demand 3451.00.090.15 1 Secretariat 112,40,00 
+2 No.27 3451.00.091.13 2 National Informatics Centre (NIC) 1339,13,00 
+3 2852.07.103.01 3 STQC Directorate 123,60,00 
+4 2852.07.103.02 4 Cyber Security CERT-In 84,50,00 
+5 2852.07.103.03 5 Controller of Certifying Authorities (CCA) 12,45,00 
+6 2852.07.188.01 6 Centre for Development of Advanced Computing (C-DAC) 270,00,00 
+7 2852.07.188.02 7 Society for Applied Microwave Electronics Engineering 160,00,00 
+
+and Research (SAMEER) 
+8 2852.07.188.03 8 Central for Materials for Electronics Technology (C-MET) 110,00,00 
+9 2852.07.188.04 9 Digital India Corporation (DIC) 11,00,00 
+
+10 2852.07.188.05 10 Bhaskaracharya National Institute for Space Applications 44,00,00 
+and Geo Information (BISAG- N)  
+
+11 2852.07.188.06 11 Semi-Conductor Laboratory (SCL) 533,00,00 
+12 3454.02.206.01 12 Unique Identification Authority of India (UIDAI) 940,00,00 
+13 4859.02.004.16.10 13 STQC Directorate 5,15,00 
+14 4859.02.004.17.13 14 STQC Directorate 6,75,00 
+15  4859.02.004.17.17 15 Cyber Security  NCCC 140,50,00 
+16  4859.02.004.17.18 16 Controller of Certifying Authorities (CCA) 55,00 
+17  5475.00.001.01 17 Secretariat 27,60,00 
+18  5475.00.052.07 18 National Informatics Centre (NIC) 188,13,00 
+
+ योग/TOTAL 4108,76,00 
+ 
+
+
+
+19 
+ 
+
+अनदुान  क  यौरेवर माँगे 2023-2024 
+DETAILED DEMANDS FOR GRANTS 2023-2024 
+
+प रिश  – XXVIII 
+APPENDIX – XXVIII 
+
+ गरै सरकारी िनकाय  क  सहायक अनदुान  क  अदायगी के िलए कएगय े ावधान  का यौरा 2023-24 
+DETAILS OF PROVISIONS IN BE 2023-24 FOR PAYMENTS OF GRANT-IN-AID TO NON-GOVERNMENT BODIES 
+
+ 
+(हज़ार पय ेम) / (in thousands of Rupees) 
+
+अनदुान सं या म सं या सहयता ा  करने वाल े सहयता का मु य उ े य आवत /योजनागत अनावत / बजटअनुमान ट पणी/बकाया 
+Grant No Sl. No. सगंठन Broad purpose of Whether recurring/ योजना िभ  Provision in यसूी  
+
+Organisation receiving assistance non-recurring Whether Budget Remarks/ 
+Assistance Plan/ Non- Estimate Outstanding UC 
+
+Plan 2023-24 
+गैरयोजनाएं / Non- Schemes 
+
+27 1 सी-डकॅ/C-DAC   recurring - 270,00,00  - 
+  2 समीर /SAMEER  recurring - 160,00,00 - 
+  For salary expenses, 
+  3 सी-मेट/C-MET execution of projects, recurring - 110,00,00 - 
+  4 िडिजटल इंिडया कॉप रेशन/ publications, etc   recurring - 11,00,00 - 
+  Digital India Corporation   
+  
+  
+  5 बीआईएसएजी-एन /  recurring - 44,00,00 - 
+  BISAG –N 
+  6 Semi-Conductor  recurring - 533,00,00 - 
+  Laboratory (SCL) 
+  जोड़ ( गैरयोजनाएं) Total (Non-Schemes) 1128,00,00 - 
+  योजनाए ं/ Schemes 
+
+1 अ य /Others For implementation of Non-recurring -  - 
+schemes / programme 
+
+जोड़  (योजनाए)ं Total (Schemes) 2732,52,00 - 
+जोड़/  GRAND TOTAL 3860,52,00 - 
+
+             
+
+
+
+20 
+अनदुान  क  यौरेवर मागेँ 2023-24 
+
+DETAILED DEMANDS FOR GRANTS 2023-24 
+प रिश - XXIX 
+
+APPENDIX- XXIX 
+ 
+
+WORKS ANNEXURE – DETAILS OF INDIVIDUAL WORKS COSTING₹5 CRORE OR ABOVE 
+िनमाण काय – 5 करोड़ पये अथवा उस से अिधक लागत के अलग अलग काय  का यौरा 
+
+ 
+(हज़ार पय ेम)/ (in thousands of Rupees) 
+
+िनमाण काय का िववरण काय क  वष 2021-22 के वष 2022-23 के  कॉलम 3  तथा 4 वष 2023-24 
+Particulars of work अनमुािनत लागत अतं तक वा तिवक दौरान सभंािवत य का योग का बजट 
+
+Estimated cost  य Probable Total of ावधान 
+of work Actual Expenditure Columns 3 & 4 Provision in 
+
+Expenditure to during 2022-23 Budget 2023-
+the end of         24 
+2021-22 
+
+1 2 3 4 5 6 
+
+Refurbishing and upgradation of INOC and 10,75,73 8,486 39,513 4,79,99 5,95,74 
+supply and installation of 1010 KVA DG set at 
+NIC HQ, New Delhi 
+ 
+
+
+
+  
+ 
+
+21 
+अनदुान  क  यौरेवर मागँे 2023-24 
+
+DETAILED DEMANDS FOR GRANTS 2023-24 
+प रिश  – XXX 
+
+APPENDIX – XXX 
+ 
+
+सावजिनक े  के उधयम  तथा िवभागीय उप म  क  प रयोजना  क  सशंोिधत लागत के अनमुान दशानवेाला िववरणप  
+ 
+
+STATEMENT SHOWING REVISED COST ESTIMATES OF PROJECTS OF PUBLIC SECTOR UNDERTAKINGS AND                 
+ 
+
+DEPARTMENTAL UNDERTAKINGS 
+ 
+
+(A) PUBLIC SECTOR UNDERTAKINGS 
+(कॉलम 3 तथा 5 के आँकड़ ेकरोड़ पये म) 
+
+(Figures in columns (3) and (5) in crore of Rupees) 
+उप म प रयोजना वीकृत सशंोिधत  कारण 
+
+Undertaking Project Sanctioned  Revised Reason 
+लागत वष लागत वष    
+Cost Year Cost Year 
+
+1 2 3 4 5 6 7 
+ 
+
+शू य 
+NIL  
+
+(ख)िवभागीयउप म 
+(B) DEPARTMENTAL UNDERTAKINGS 
+
+(कॉलम 3 तथा 5 के आँकड़ ेकरोड़ पये म) 
+(Figures in columns (3) and (5) in crore of Rupees) 
+
+उप म प रयोजना वीकृत सशंोिधत कारण 
+Undertaking Project Sanctioned  Revised Reason 
+
+लागत वष लागत वष   
+Cost Year Cost Year 
+
+1 2 3 4 5 6 7 
+शू य 
+NIL 
+
+
+
+ 
+ 
+ 
+ 
+
+22 
+ 
+
+अनदुान  क  यौरेवर मागँे 2023-24 
+DETAILED DEMANDS FOR GRANTS 2023-24 
+
+प रिश  – XXXI 
+APPENDIX – XXXI 
+
+ 
+ 
+
+वष 2023-24 म गरै-सरकारी िनकाय  को पाचँ लाख स ेअिधक मू यवाली सरकारी सपंि  के अतंरण अथवा उपहार के जानकारी दने ेवाला िववरण प  
+PARTICULARS OF GOVERNMENT PROPERTY OF VALUE EXCEEDING RUPEES FIVE LAKHS PROPOSED  
+
+TO BE TRANSFERRED / GIFTED TO NON-GOVT. BODIES IN  2023-24 
+(हज़ार पय ेम) 
+
+  (in thousands of Rupees) 
+ सं या अतं रत कए जाने अथवा उपहार    ख़ाता मू य कसे अतं रत जाने  अथवा उपहार व प दने े अंत रत जाने अथवा ट पणी 
+
+Sl. No. व प दी जाने वाली तािवत  का योजन उपहार व प दने ेका Remarks 
+सपंि  का िववरण Book Value To whom proposed to be transferred योजन 
+Details of property proposed  or gifted Purpose of 
+
+to be transferred or gifted transfer /gift 
+1 2 3 4 5 6 
+
+  
+  
+
+शू य 
+NIL  
+
+  
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+
+
+23 
+अनदुान  क  यौरेवार मागँ 2023-24 
+
+DETAILED DEMANDS FOR GRANTS 2023-24 
+प रिश  – XXXII 
+
+APPENDIX – XXXII 
+वष 2023-24 के बजट अनमुान म अ तरा ीय िनकाय  को योगदान दने ेके िलए कए गए ावधान को दशाने वाला िववरण-प  
+
+STATEMENT SHOWING CONTRIBUTIONS TO INTERNATIONAL BODIES PROVIDED FOR IN THE BUDGET ESTIMATES 
+2023-24 
+
+(हजार पय  म)(In thousands of Rupees) 
+ 
+
+संगठन का नाम योगदान की कृित और योजन वा िवक बजट अनुमान संशोधन अनुमान बजट अनुमान 
+Name of Organisation Nature and purpose of contribution 2021-22 2022-2023 2022-2023 2023-2024 
+
+Actual  Budget Revised Budget 
+2021-22 Estimates  Estimates Estimates 
+
+2022-2023 2022-2023 2023-2024 
+Unicode Consortium Full Voting Member [Computer Storage Encoding 1,58 10,00 2,45,00 145,00 
+
+for Indian Languages] 
+World-Wide Web Consortium Full Voting Member 
+
+[Web Technologies in Indian Languages] 
+European Language Resource Full Voting Member [Language  Resources and 
+Association Tools] 
+Globalization and Localization Full Member 
+Association (Previously Localization 
+Industry Standards Association) 
+OASIS (Organization for the Institutional Member [Information Technology 
+Advancement of Structured Information Standards] 
+Standards) 
+Linguistic Data Consortium Institutional Member 
+
+[Language  Resources and Tools] 
+Telecommunications Standard Institutional Member (Indian Languages 
+Development Society, India (TSDSI) requirement in tele-communication standards) 
+RISK-V Membership 
+Organisation for Economic Cooperation Annual Membership Fee paid to the OECD for 
+and Development (OECD) Global Partnership on Artificial Intelligence 
+
+(GPAI) Secretariat 
+Forum of Incident Response and Full membership 0 5,00 5,00 0 
+Security Team 
+Forrester Research Inc Annual subscription 
+Cylab CMU Membership  
+APCIT-ESCAP Membership 0 15,00 15,00 0 
+Asia-PKI /India PKI Membership 0 0 0 5,00 
+TOTAL  1,58 30,00 2,65,00 1,50,00 
+
+
+
+24 
+ 
+
+अनदुान  क  यौरेवर मागँे 2023-24 
+DETAILED DEMANDS FOR GRANTS 2023-24 
+
+प रिश  – XXXIII 
+APPENDIX - XXXIII 
+
+ 31.3.2022 क  ि थित के अनसुार क ीय सरकार ारा दी गयी गारंटी और बकाया क  जानकारी दने ेवाला िववरण प  
+STATEMENT SHOWING THE GUARANTEES GIVEN BY THE CENTRAL GOVERNMENT AND OUTSTANDING  
+
+AS ON 31ST MARCH 2022 
+(लाख पये म) 
+
+(in lakhs of Rupees) 
+ सं या उस सं थान गारंटी का याज eक   गारंटी के गारंटी क  रािश या गारंटी के याज म गारंटी के अनसुरण ट पणी         
+
+Sl. No. का नाम िजस व प तथा दर य द अिधकतम रािश और 31.03.2022 के सरकार के पास समंचन म सरकार ारा क  Remarks 
+के िलए गारंटी उसक  सीमा कोई हो िजसके िलए सरकार ि थित के अनसुार के िलए कोई ितभिूतयाँ गई अदायगी य द 
+दी गई ह ै (नय ेमद  के तो ( ितशत स ेकरार कया ह ै बड़ाई रािश िगरवी रखी ह कोई हो तो 
+Name of मामल ेम ितवष) Max. amount of Sums of Whether any Payment, if any, 
+
+the वीकृित स. Rate of guarantees for guarantee& securities are made by Govt. in 
+Institution तथा तरिहख Interest which Govt. outstanding as pledged to Govt. as pursuance of the 
+for whom involved, 
+guarantee सिहत) have entered on 31.03.2022 a set off against the guarantees 
+
+into agreement guarantee 
+has been Nature and if any 
+
+(per cent 
+given extent of 
+
+per 
+guarantees 
+
+annum) 
+(with No. & 
+date of the 
+sanction in 
+the case of 
+new items) 
+
+  
+शू य 
+NIL 
+
+ 
+  
+
+
+
+ 
+ 
+ 
+
+25 
+अनदुान  क  यौरेवार मागँ 2023-24 
+
+DETAILED DEMANDS FOR GRANTS 2023-24 
+ 
+
+प रिश  - XXXIV 
+APPENDIX - XXXIV 
+
+ 
+वष 2021-22 म गरै-सरकारी सं थान /सगंठन / ि य  को दए गए 5 लाख पए (आवत ) अथवा 10 लाख पए (अनावत ) से अिधक सहायक 
+
+अनुदान  को दशाने वाला िववरण-प  
+STATEMENT SHOWING GRANT-IN-AID EXCEEDING ₹ 5 LAKH (RECURRING) OR ₹ 10 LAKH (NON-RECURRING) SANCTIONED TO 
+
+PRIVATE INSTITUTIONS/ORGANISATIONS/INDIVIDUALS DURING THE YEAR 2021-2022 
+(हज़ार पय ेम) 
+
+      (Rupees in thousands) 
+सगंठन का नाम मं ालय / िवभाग अनदुान द ेरही आवत  अनावत  अनदुान का उ े य ट पणी/ बकाया यसूी 
+
+Name of Institution/ ह ै Recurring Non- Purpose of the Grant Remarks/ 
+Organisation/ Individual Ministry/ recurring Outstanding UC 
+
+Department giving the 
+grant 
+
+1 2 3 4 5 6 
+ 
+
+शू य 
+NIL 
+
+ 
+ 
+  
+
+
+
+ 
+ 
+ 
+
+26 
+अनदुान  क  यौरेवर मागँे 2023-24 
+
+DETAILED DEMANDS FOR GRANTS 2023-24 
+ 
+
+प रिश  –XXXV 
+APPENDIX –XXXV 
+
+ 
+भारत के समे कत िनिध (सीएफआइ) स े10 लाख पय ेस ेअिधक ितवष का अनुदान ा  करनवेले अनुदान ाही िनकाय  के िलए िनिध के 
+
+ोत दशाने वाला िववरण-प  
+ 
+
+Statement showing the source of funds for Grantee Bodies receiving Grants of over ₹10 lakh per year from  
+Consolidated Fund of India (CFI) 
+
+(हज़ार पये म) 
+(in thousands of Rupees) 
+
+म स.  सं थान/सगंठन/ ि  अनदुान दनेे वाला भारत के समेिकत बजटअनुमान बजट अ य ोत  स ेअनदुान ट पणी/ बकाया 
+Sl. का नाम मं ालय/िवभाग िनिध से वष 2021- 2022-23 के अनुमान 2021-22 यसूी 
+No. Name of the Ministry/Department 22 के दौरान जारी अनुसार 2021-22 Grants received from Remarks/ 
+
+Institution / giving the grant की गयी रािश के सीएफआई से के अनुसार other sources Outstanding 
+Organisation / वा िवक आँकड़े अनुदान सीएफआई 2021-22 UC 
+
+Individual सावजिनक िनजी Actual of Grants from से अनुदान ‘घरेलू बा / िवदशेी 
+Public Private releases during CFI as per Grants Domestic External / 
+
+2021-22 from BE 2022-23 from CFI Foreign 
+Consolidated as per BE 
+Fund of India 2021-22 
+
+1 2 3 4 5 6 7 8 9 10 
+
+NIL 
+
+ 
+ 
+ 
+
+                    
+  
+
+
+
+ 
+ 
+ 
+
+27 
+ 
+
+ अनदुान क यौरेवरमागँे2023-24 
+DETAILED DEMANDS FOR GRANTS 2023-24 
+
+ 
+प रिश  – XXXVI  
+
+APPENDIX - XXXVI 
+ 
+
+बजट अनमुान 2023-24 म“ यू सवेा िवशषे / सवेा का नया साधन  के िलए ावधान 
+Particular of “New Service/ New Instrument of Service” for which provision is made in the Budget Estimates 2023-24 
+
+ 
+(हज़ार पये म) 
+
+(in thousands of Rupees) 
+ 
+
+ 
+म सं या अनदुान सं या तथा सब -हडे वष 2023-24 का बजट ावधान ट पणी 
+
+Serial No. Demand Number and Major Head/sub- Provision in Budget Estimates 2023-24 Remarks 
+head  
+
+1 2 3 4 
+ 
+
+ 
+शू य 
+
+ 
+NIL 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+  
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+28
+
+CASH MANAGEMENT SYSTEM 2023-24
+
+DEMAND NO: 27
+
+Ministry/Department: Ministry of Electronics and Information Technology 
+
+MONTHLY/QUARTERLY EXPENDITURE PROJECTION 2023-24 
+
+(Rupees in crore)
+
+1st Quarter 2nd Quarter 3rd Quarter 4th Quarter Total 
+
+Apr May June 1st Qtr July Aug Sept 2nd Qtr Oct Nov Dec 3rd Qtr Jan Feb March 4th Qtr 
+Total Total Total Total
+
+Scheme 608.25 855.70 1410.25 2874.20 794.20 1063.00 1334.25 3191.45 919.20 973.00 1627.00 3519.20 920.15 1314.24 621.04 2855.43 12440.28
+
+Non-Scheme 167.33 579.33 353.64 1100.30 192.83 604.33 324.64 1121.80 194.33 448.33 419.21 1061.87 143.33 534.33 147.13 824.79 4108.76
+
+TOTAL 775.58 1435.03 1763.89 3974.50 987.03 1667.33 1658.89 4313.25 1113.53 1421.33 2046.21 4581.07 1063.48 1848.57 768.17 3680.22 16549.04
+
+
+
+29
+OBJECT HEAD-WISE DETAILS
+
+(हज़ार पयो ंम)  (In Thousands of Rupees)
+वा िवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Description Budget Estimates
+
+2021-22 2022-23 2022-23 2023-24
+1 2 3 4 5 6 7
+
+   राज  भाग Revenue Section
+8940463 9732000 10267000    वेतन 01 Salaries 6616500
+
+231 550 550    मजदूरी 02 Wages 500
+256 1150 1250    समयोप र भ ा 03 Overtime Allowance (OTA) ...
+... 500 500    पुर ार 05 Rewards 4000
+
+83943 87500 100000    िचिक ा उपचार 06 Medical Treatment 86500
+... ... ...   भ ा 07 Allowances 3826300
+... ... ...   छु ी या ा रयायत 08 Leave Travel Concession 97700
+... ... ...   िश ण य 09 Training Expenses 196200
+
+34506 77500 79000    देशीय या ा य 11 Domestic Travel Expenses 189500
+10657 74500 36000    िवदेश या ा य 12 Foreign Travel Expenses 84000
+
+1404413 1462700 1409400    कायालय य 13 Office Expenses 1395100
+119467 146000 147500    िकराया, महसूल और कर 14 Rents, Rates and Taxes 116000
+
+1444 3000 3000    मु ण और काशन 16 Printing and Publication 4500
+... ... ...   अ  के िलए िकराया 18 Rent for Others 98300
+... ... ...   िडिजटल उपकरण 19 Digital Equipment 220000
+
+43325 42400 49800    अ  शासिनक य 20 Other Administrative Expenses ...
+151927 145200 206700   साम ी और आपूित 21 Materials and Supplies 13000
+
+... ... ...   ईंधन और ेहक 24 Fuels and Lubricants 18500
+2332 209800 60400    िव ापन और चार 26 Advertising and Publicity 36500
+
+369357 601000 606500   लघु िसिवल तथा िबजली के काय 27 Minor Civil and Electric Works 179000
+2911805 2964400 3446100     ावसाियक सेवाएं 28 Professional Services 3342300
+
+... ... ...    मर त और रखरखाव 29 Repair and Maintenance 364500
+193648 154600 177500    अ  संिवदा क सेवाएं 30 Other Contractual Services ...
+
+37431587 43262055 31762000    सहायता अनुदान-सामा 31 Grants-In-Aid General 37565200
+158 3000 26500    अंशदान 32 Contributions 15000
+
+1386 3300 3300    छा ुि //वजीफा 34 Scholarships/Stipend 100
+7101261 8963500 6067100    पंूजी आ यो ंके सृजन हेतू अनुदान 35 Grants for Creation of Capital Assets 4699000
+3074998 3780000 4434900    सहायता अनुदान-वेतन 36 Grants-In-Aid Salaries 5770000
+
+... ... ...   बक और एजसी शु 39 Bank and Agency charges 1000
+
+... ... ...   पुर ार और पुर ार 40 Awards and Prizes 50700
+
+... ... ...   अ  राज  य 49 Other Revenue Expenditure 96813700
+17167849 67405245 55549900    अ  भार 50 Other Charges ...
+
+79045013 139119900 114434900    जॊड़ - राज  भाग ... Total - Revenue Section 161803600
+   पंूजी भाग Capital Section
+
+... ... ...   मोटर यान 51 Motor Vehicles 10100
+3367104 3630000 2614600    मशीनरी और उपकरण 52 Machinery and Equipment 111800
+150585 250000 150000    मु  िनमाण काय 53 Major Works ...
+
+... 100 ...    िनवेश 54 Investment ...
+
+... ... ...   सूचना, कं ूटर और दूरसंचार (आईसीडी) उपकरण 71 Information, Computer, Telecommunications (ICT) Equipment 3149400
+
+... ... ...   भवन  और संरचनाएं 72 Buildings and Structures 349000
+
+... ... ...   अवसंरचना क आसितया 73 Infrastructural Assets 1000
+
+... ... ...   फन चर व िफ चर 74 Furniture and Fixtures 64500
+
+... ... ...   अ  िनयत आसितया 77 Other Fixed Assests 1000
+3517689 3880100 2764600    जॊड़ - पंूजी भाग ... Total - Capital Section 3686800
+
+82562702 143000000 117199500    कुल जोड़ ... Grand Total 165490400
+   य की कमी म लेखा म समायोिजत बरामदगीः  का िववरण Details of Recoveries adjusted in Accounts in reduction of expenditure
+   राज  भाग Revenue Section
+
+-1376209 ... ...    घटाइये वसूिलयां 70 Deduct Recoveries ...
+-1376209 ... ...    जॊड़ - राज  भाग ... Total - Revenue Section ...

@@ -1,0 +1,175 @@
+﻿CONTENTS 
+ 
+S. NO. CHAPTER PROGRAMMES PAGE NO.
+
+1.  EXECUTIVE SUMMARY 1-6
+   
+
+2. I Introduction, Organisational set-up and Programmes/Schemes 7-17
+  A. Objectives 7
+  B. Allocation of Business to DIT 7-8
+  C. Schemes/Programmes being implemented by DIT 8
+  D. Organizational Set up 8-9
+    
+  1. Attached Offices 9-10
+   1.1 National Informatics Centre (NIC) 9
+   1.2 Standardisation, Testing & Quality Certification (STQC) 10
+     
+  2. Statutory Organisations 10-12
+   2.1 Controller of Certifying Authorities (CCA) 10
+   2.2 Cyber Appellate Tribunal (CAT) 11
+   2.3 Semiconductor Integrated Circuit Layout Design Registry(SICLDR) 11
+   2.4 Indian Computer Emergency Response Team(CERT-In) 11-12
+     
+  3. Societies/Autonomous Bodies 12-16
+   3.1 Society for Applied Microwave Electronics Engg. & Research (SAMEER) 12-13
+   3.2 Centre for Development of Advanced Computing (C-DAC) 13
+   3.3 Software Technology Parks of India (STPI) 13-14
+   3.4 Department of Electronics Accreditation of Computer Courses (DOEACC) 14-15
+   3.5 Centre for Materials for Electronics Technology (C-MET) 15
+   3.6 Education & Research Network (ERNET) India 15
+
+ i
+
+
+
+S. NO. CHAPTER PROGRAMMES PAGE NO.
+
+   3.7 Electronics and Computer Software Export Promotion Council (ESC) 15-16
+     
+  4. Other Organisations 16-17
+   4.1 Media Lab Asia (MLA) 16
+   4.2 National Informatics Centre Services Incorporated (NICSI) 17
+   4.3 National Internet Exchange of India (NIXI) 17
+     
+
+3. II Financial Outlays and Projected Physical Outputs / Outcomes 2010-11 18-125
+  1 Society for Applied Microwave Electronics Engineering & Research (SAMEER) 18-24
+  2 Micro-electronics and Nano-technology Development Programme 25
+  3 Technology Development Council (Incl. ITRA) 26-42
+  4 Convergence, Communication Broadband and Strategic Electronics 42
+  5 Components & Material Development Programme 43-48
+  6 Centre for Development of Advanced Computing (C-DAC) 49-61
+  7 Electronics in Health & Tele-medicine 61
+  8 Technology Development for Indian Languages 62-68
+  9 IT for Masses (Gender, SC/ST) 68
+  10 Media Lab Asia 69
+  11 STQC  69-71
+  12 STPI & EHTP 71
+  13 Electronic Governance 72-92
+  14 Cyber Security (incl. CERT-In, IT Act) 93-98
+  15 Controller of Certifying Authorities (CCA) 99
+  16 ERNET India 99-101
+  17 Promotion of Electronics / IT Hardware Manufacturing  101-102
+  18 DOEACC 102-106
+  19 Manpower Development Programme (including Skill Development in IT) 106-112
+  20 Facilitation of Setting up of Integrated Township 113-116
+
+ ii
+
+
+
+S. NO. CHAPTER PROGRAMMES PAGE NO.
+
+  21 Headquarter (Secretariat and Building) 116
+  22 National Informatics Centre (NIC) 117-123
+  23 National Knowledge Network (NKN) 124-125
+     
+
+4. III Reforms Measures and Policy Initiatives 126-129
+     
+
+5. IV Review of Past Performance  130-314
+   
+  4.1 Review of Past Performance 2009-10 130-216
+  1 Micro-electronics and Nano-technology Development Programme 130-132
+  2 Technology Development Council 132-139
+  3 Convergence Communication & Strategic Electronics 140-141
+  4 Components & Material Development Programme 141-147
+  5 Electronics in Health & Tele-medicine 147-148
+  6 Technology Development for Indian Languages 148-151
+  7 IT for Masses (Gender, SC/ST) 152
+  8 Media Lab Asia 152-157
+  9 STQC  158-159
+  10 Digital DNA Park 159
+  11 e-Governance 160-182
+  12 Cyber Security (incl. CERT-in, IT Act, CCA & CAT) 182-188
+  13 Promotion of Electronics/IT H/W Manufacturing  189-190
+  14 Manpower Development 191-208
+  15 Headquarter  208-209
+  16 National Knowledge Network 209-210
+  17 National Informatics Centre(NIC) 210-216
+  18 Facilitation of Setting up of Integrated Township 216
+
+    
+
+ iii
+
+
+
+S. NO. CHAPTER PROGRAMMES PAGE NO.
+
+  4.2 Review of Past Performance 2010-11 (Up to December, 2010) 217-314
+  1 Micro-electronics and Nano-technology Development Programme 217-218
+  2 Technology Development Council 219-233
+  3 Convergence Communication & Strategic Electronics 234-235
+  4 Components & Material Development Programme 235-243
+  5 Electronics in Health & Tele-medicine 244
+  6 Technology Development for Indian Languages 245-249
+  7 IT for Masses (Gender, SC/ST) 250
+  8 Media Lab Asia 250-256
+  9 STQC  256-258
+  10 e-Governance 259-283
+  11 Cyber Security (incl. CERT-in, IT Act, CCA & CAT) 283-290
+  12 Promotion of Electronics/IT H/W Manufacturing  290-292
+  13 Manpower Development 292-306
+  14 Facilitation of Setting up of Integrated Township 306-307
+  15 Headquarter  307
+  16 National Informatics Centre(NIC) 307-312
+  17 National Knowledge Network 312-314
+    
+
+6. V Financial Review 315-321
+  5.1 Activity-wise Classification – Actual 2009-10, BE 2010-11 & RE 2010-11 315-317
+   I Research and Development Programmes 315
+   II Infrastructure Development Programmes 316
+   III Human Resource Development Programmes 316
+   IV Other Programmes 317
+  5.2 Scheme wise Statement of Actual Expenditure for the year 2010-11 (As on 31.12.2010) 318
+  5.3 Summary of Actual Expenditure 2009-10, Budget Estimate 2010-11, Revised Estimate 319
+
+2010-11 and Budget Estimate 2011-12 
+
+ iv
+
+
+
+S. NO. CHAPTER PROGRAMMES PAGE NO.
+
+  5.4 Budget Provisions for the Financial Year 2011-12 (Plan and Non-Plan) 320
+  5.5 Position of Outstanding UCs and Unspent Balances with States & Implementing 
+
+Agencies as on 31-12-2010 321
+     
+
+7. VI Review of Performance of Statutory and Autonomous Bodies 322-341
+     
+  6.1 Statutory Organisations 322-326
+   6.1.1 Controller of Certifying Authority (CCA) 322-323
+   6.1.2 Cyber Appellate Tribunal (CAT) 324
+   6.1.3 Semiconductor Integrated Circuit Layout Design Registry (SICLDR) 325
+   6.1.4 Indian Computer Emergency Response Team(CERT-In) 326
+  6.2 Societies/Autonomous Bodies 327-341
+   6.2.1 Society for Applied Microwave Electronics Engineering & Research (SAMEER) 327-328
+   6.2.2 Centre for Development of Advanced Computing (C-DAC) 329-332
+   6.2.3 Department of Electronics Accreditation of Computer Courses (DOEACC) 333-334
+   6.2.4 Software Technology Parks of India (STPI) 335
+   6.2.5 Centre for Materials for Electronics Technology (C-MET) 336-337
+   6.2.6 Education & Research Network (ERNET) India 338-339
+   6.2.7 Electronics and Computer Software Export Promotion Council (ESC) 340-341
+     
+
+8.  Abbreviations 342-343
+ 
+
+ v

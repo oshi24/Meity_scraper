@@ -1,0 +1,6782 @@
+﻿CHAPTER - II 
+
+ 
+
+Statement of Budget Estimates 2015-16 
+ 
+
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+Quantifiable 
+
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+Deliverables / 
+
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+Physical Outputs 
+
+Plan Budget IEBR 
+I II II III IV V VI VII VIII IX 
+
+1. National Provide wide - 700.00 - Cyber Security    
+Informatics range of E-  Enhanced security of NICNET and March, 2016 
+
+Network and 
+Centre Governance services. 
+
+application security 
+(NIC) infrastructure and 
+
+audit and hardening  Enhancement of security solutions for 
+services in the 
+
+systems and Securing  Data Centres. 
+country at 
+
+Data Centres; 
+various levels 
+
+Enhancement of 
+right from 
+
+security at NIC State 
+Central 
+
+Centres; 
+Government, 
+State 
+Governments to 
+district 
+administrations 
+in their initiatives 
+towards 
+providing good 
+Governance to 
+the people. 
+
+        
+Last-Mile Solutions   
+VPN services   
+Provided VPN Expansion of VPN system to support new  March, 2016 
+services to Central   eGov projects such as Ebiz, Cloud , CBI,  
+
+ and State Government Mygov  
+Ministries and   
+Departments, NIC   
+employees for data   
+and content updation   
+and management of   
+
+33 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+their servers located in   
+NDC, SDC and DR   
+centres.   
+ Existing AAA infrastructure needs to be  
+AAA System upgraded  to support latest network devices March, 2016 
+ and technology  
+AAA infrastructure 
+used for management 
+of network devices of 
+NKN/NICNET 
+ 
+
+     Videoconferencing    
+infrastructure    
+development    
+ Expansion of To provide High definition software based Jan,  
+Cloud based Video- videoconferencing solution to work over 2016 
+conferencing services NICNET and internet to various state and  
+over NICNET Central Government Departments and  
+ augmentation of infrastructure at various  
+ locations for cloud based solution.  
+   
+ Additional infrastructure for High  
+
+  Definition Multipoint Video-conferencing  
+ services infrastructure deployment in  
+
+ States.  
+   
+ Augmentation of Providing High Definition VC systems for March, 
+Multipoint VC VC Services from various NIC 2016 
+infrastructure State/District Centres.  
+   
+ To provide IP communication connectivity  
+ to all NIC locations across NICNET.  
+ Replacement of March, 
+old VC equipment at 2016 
+
+34 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+100 Districts /  
+locations.  
+  
+
+ March, 
+ Augmentation of 2016 
+IP Phone 
+infrastructure over 
+NICNET. 
+
+         
+Remote Sensing &   Remote 
+GIS   Sensing & GIS 
+ Service Oriented National GIS Framework March,  
+Multi Layer GIS with Web Services/APIs to service various 2016 Multi_Layer 
+Platform & E-governance & planning users  GIS Platform & 
+
+ Infrastructure, Image  Infrastructure, 
+as well as vector GIS Image as well 
+services, priority as vector GIS 
+sector applications & services, 
+training. priority sector 
+
+applications & 
+training 
+
+     Data Centre    
+   
+Expansion of Cloud NIC National Cloud Services would March, 
+Computing Services provision additional 3000 Virtual Servers 2016 
+from NDC, Shastri in this period for use various e-Governance  
+Park. Applications. Augmentation and 
+
+  upgradation of ICT infrastructure and 
+ software for expansion of Cloud Services. 
+  
+ Augmentation and upgradation of Servers, 
+ Racks, SAN/LAN Switching and Load 
+ balancer infrastructure for energizing of 
+ remaining 50 racks. 
+
+35 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+  
+Upgradation of Augmentation of Servers, SAN & LAN 
+National Data Centre, Switch and Storage infrastructure to set up 
+Pune. Cloud Services. 
+ 
+ 
+ 
+ 
+ 
+ 
+Upgradation of 
+National Data Centre, 
+Hyderabad. 
+ 
+
+     NICNET    
+International Enhanced and efficient availability of March, 
+Gateway project Internet Services with enough redundancy 2016 
+
+ 
+Gateway Bandwidth to run critical services such as Data centers  
+will be upgraded. and Internet access for various Government 
+
+Departments. 
+2. Autonomous Societies/Bodies under DeitY 
+(i) Centre for Enhance R&D 3.00 75.00 270.00  Enhancement of HPC  Deployment/ March 2016  
+
+Development of capabilities in systems and Upgradation of HPC Systems  
+Advanced strategic and applications   
+Computing           cutting edge capabilities  Porting/Development of HPC March 2016 
+(C-DAC) ICTE  applications on deployed/ upgraded  
+ technologies  systems  
+    
+   Initiation of new projects and  
+
+ completion of ongoing projects March 2016 
+   
+
+ Initiation /Execution   
+of projects in strategic  Number of Research Papers published March 2016 
+areas and cutting edge   
+
+36 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+areas  Number of Patents filed March 2016 
+   
+
+ Generation of IPR and  Operationalization/  
+dissemination of Upgradation/Deployment of Cloud March 2016 
+research results Infrastructure  
+   
+  Porting/Developing/ Enhancing of  
+
+ Development of Applications on deployed/ upgraded March 2016 
+Cloud Computing Cloud infrastructure 
+Framework 
+
+  Human Resource     Conducting  Students trained through various March 2016  
+Development in specialized courses programs run by   C-DAC  
+core competency and finishing school   
+areas programmes  Persons Trained  
+
+  March 2016 
+ Conducting training   
+
+activities for Skill   
+Development  Number of Ph.D.s produced with C-  
+ DAC‟s support March 2016 
+
+ Enhancement of    
+Intellectual Property  Number of C-DAC members who have  
+Creation in India undergone training/certification  
+ March 2016 
+
+ Enhanced capabilities 
+(ii) NIELIT  To create 1.70 8.00 224.24 To produce quality   To boost skill 
+
+ Human professionals   development 
+Resources in through Long Term   and 
+the area of & Short Term   employability 
+Information Courses in the   
+Electronics & Formal & Non-   
+Communication Formal Sector.   
+Technology  2200 candidates Annual 
+(IECT) through (a) To conduct  Exams 
+formal & non- training for long   
+
+37 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+formal courses. term formal   
+ courses (M.Tech/   
+ B.Tech/MCA/   
+
+BCA etc). 10500  
+ candidates July, 2015 & 
+
+(b) To conduct  January, 2016 
+training for non-  Semester wise 
+formal courses  exams 
+with duration of 1   
+year and above by   
+NIELIT Centres   
+(viz; O/A/B/C   
+level course, Bio-   
+informatics O/A   
+level courses,   
+Hardware courses   
+O/A level,   
+Multimedia O/A 41500 candidates  
+level etc.)   July, 2015 & 
+  January, 2016 
+  Semester wise 
+
+(c) To conduct  exams 
+training for non-   
+formal courses   
+with duration of 1 41000 candidates Batch-wise 
+year and above by  exams 
+NIELIT   
+Accredited   
+Institutes   
+   
+
+(d) To conduct   
+training for non- 424500 candidates Batch-wise 
+formal courses exams 
+with duration of  
+
+38 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+less than 1 year 
+(other than CCC 
+& BCC) 
+
+ 
+(e) To conduct 
+
+training for course 
+on Computer 
+Concepts (CCC) 
+and Basic 
+Computer Course 
+(BCC) 
+
+      Expansions through    
+Capacity  Building    
+Activities    
+   New courses 
+(a) To create 05 number of courses On-going and new 
+
+standardized  process Centres/Institut
+courses   es will help in 
+   proliferation of 
+
+(b) Setting up of 2 Centres Subject to new 
+NIELIT Centres/  approval by technologies 
+Extension  DeitY across the 
+Centres in the   country and in 
+country including   remote 
+North Eastern   locations 
+Region   
+   
+  On-going 
+
+(c) Grant/ renewal of 55 Institutes process 
+Accreditation for     
+conduct of IT    
+courses    
+   
+
+(d) Grant/ renewal of 25 Institutes On-going 
+
+39 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Accreditation for  process 
+conduct of   
+Hardware/   
+Electronic   
+courses   
+
+  On-going 
+(e) Facilitation to 07 number  process 
+
+Agencies for   
+conduct of   
+Examination/   
+Evaluation/ 
+Assessment 
+
+      Online Services for    
+other Agencies   
+   
+(a) Online 2200 candidates On-going 
+
+Assessment of  process 
+candidates   
+   
+
+(b) Recruitment/ 7 examination cycles 
+Departmental 
+examination 
+through online 
+services 
+
+      Internal & External    
+Budgetary Resources  
+(IEBR)  
+  
+(a) To generate Rs. 16767.04 lakh 
+
+Internal Revenue  
+  
+
+(b) To maximize Rs. 5657.06 lakh 
+External 
+Budgetary 
+
+40 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Resources 
+(iii SAMEER (1) Research & 3.00 20.00 48.00 R&D in Core Areas Research leading to expertise in   
+)  Development   
+
+activities in the  
+areas of its  
+expertise 
+
+       Development of Optical Frequency Comb Technology  
+generator. development 
+
+for Optical 
+Frequency 
+Comb 
+generation 
+ 
+New Project 
+April 2015- 
+March 2017 
+
+       Development of MIL STD 461 E/F Power   
+Supply Module and signal Interface. Technology 
+
+development 
+ 
+New Project 
+April 2015- 
+September 
+2016 
+
+       Design and development of oxide coated  Technology  
+cathode for S-band pulsed magnetron  development 
+
+ 
+New Project 
+April 2015- 
+March 2017 
+
+       Design and development of high Power S-   
+band three port circulator and RF load Technology 
+
+development 
+New Project 
+
+41 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+April 2015- 
+March 2017 
+
+       Design and development of S-band pulsed Technology  
+magnetron  development 
+
+New Project 
+April 2015- 
+March 2017 
+
+       Development of Microwave Imaging   
+system for screening of breast cancer Technology 
+tumors (E biopsy) development 
+
+ 
+New Project 
+April 2015- 
+March 2017 
+
+       Ku-band MMIC based down converter Technology  
+development 
+New Project 
+April 2015- 
+March 2017 
+
+       Design and development of 5-8 watt X Technology  
+band MMIC Power amplifier development 
+
+New Project 
+April 2015- 
+March 2017 
+
+       HF Sea-Sonde Radar capable of remotely Technology  
+sensing sea state development 
+  
+
+New Project 
+April 2015- 
+March 2017 
+
+       Customization of developed MLC for   
+LINAC (Variable Leaf sized MLC) &  
+Stand alone EPID System Technology 
+
+development 
+
+42 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+New Project 
+April 2015- 
+March 2017 
+
+       Compact Digital Communication System Technology  
+development 
+ 
+New Project 
+April 2015- 
+March 2017 
+
+       SAR digital image processor SAR digital  
+ image 
+
+processing 
+technology 
+development 
+ 
+Continuing 
+April 2014- 
+March 2016 
+
+       Marx technology based 200 KV UWB Technology  
+Impulse generators for HPEM testing development 
+ for Impulse 
+ generators for 
+
+HPEM testing 
+ 
+Continuing 
+April 2014- 
+March 2016 
+
+       Two axis stabilization system Technology  
+ development 
+
+for Two axis 
+stabilization 
+system 
+ 
+Continuing 
+
+43 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+April 2014- 
+March 2016 
+
+       47 GHz MMIC based frequency multiplier Technology  
+ development 
+
+for 47 GHz 
+MMIC based 
+frequency 
+multiplier 
+Continuing 
+April 2014- 
+March 2016 
+
+       Millimeter-wave radiometer System  
+development 
+Continuing  
+April 2013-
+March 2016 
+
+       Development of GaAs based Quantum Technology  
+infrared Detectors in the transmission development 
+window of 8-12 microns  for QW 
+ infrared 
+
+detector 
+ 
+Continuing 
+August 2011-
+Dec 2015 
+
+       Growth of III-V Multi-Junctions by Multi-  
+Molecular Beam Epitaxy  junctions 
+ material 
+
+growth  
+ 
+Continuing 
+August 2011-
+Dec 2015 
+
+       Development of high power Solid State High power  
+
+44 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Amplifiers  Solid State 
+ Amplifiers 
+
+technology 
+development 
+ 
+Continuing 
+April 2012-
+March 2016 
+
+       Development of THz  technology for Technology  
+imaging and spectroscopy for THz 
+ imaging and 
+
+spectroscopy 
+ 
+Continuing 
+April 2012-
+March 2016 
+
+       Development of high resolution imaging OCT for bio-  
+system using spectral domain-optical imaging 
+coherence tomography(SD-OCT) application 
+  
+
+Continuing 
+April 2012-
+March 2016 
+
+       Development of gyrotron subsystems Subsystem  
+design and 
+development 
+Continuing 
+April 2012-
+March 2016 
+
+       Development of Direct phase modulators Direct phase  
+and PLDRO modulators 
+
+and PLDRO 
+Continuing 
+April 2013-
+
+45 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+March 2016 
+       Algorithm development for broadband data Development  
+
+link of algorithm 
+for broadband 
+data link 
+Continuing 
+April 2013-
+March 2016 
+
+       Development of lightning detection network Lightning  
+for NE  detection 
+
+network for 
+NE in 
+association 
+with IMD 
+ 
+New Project 
+April 2014-
+March 2017 
+
+       Digital Inosonde Radar with Inospheric data Digital  
+analysis, software and collection and Inosonde 
+analysis of Inospheric data  Radar for 
+
+Dibrugarh 
+University 
+ 
+Continuing 
+April 2013-
+March 2016 
+
+       Application of Innovative Dielectric Dielectric  
+property based technology for processing property 
+and           quality measurement of based 
+agro products technology for 
+
+processing 
+and          
+quality 
+
+46 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+measurement 
+of agro 
+products 
+ 
+New Project 
+April 2014-
+March 2017 
+
+       Development and commissioning of  Development  
+SODAR and  study of the lower of  SODAR 
+atmospheric boundary layer in the Silchar and 
+region, Assam by Assam University, commissionin
+Silchar g at Assam 
+
+University, 
+Silchar 
+ 
+Continuing 
+April 2013-
+March 2016 
+
+  (2)To engage in   37.00 Research and High Energy Linear Accelerator Anticipated  
+product  (EB Development of High Technology development for generation  
+development R) Energy Linear medical Isotopes 
+driven by  Accelerator 
+technology and Technology for 
+user requirement generation medical 
+
+Isotopes 
+      SCAN-ERA   MRI technology development Approved  
+
+(Indigenous 
+development 
+Magnetic Resonance 
+Imaging system) 
+
+      Electromagnetic and Development of crop inspection system Anticipated  
+Electronics based 
+Inward Crop 
+Inspection system for 
+
+47 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Smart warehouse 
+      Brix measurement Development of Brix measurement using Approved  
+
+using dielectric dielectric properties 
+properties of solution 
+
+      Secured Micro Data Development of Secured Micro Data Link Anticipated  
+Link 
+
+      Establishment of To establish microwave tubes and Anticipated  
+SAMEER Centre of components technology at IIT Guwahati 
+high power 
+microwave tubes and 
+components 
+technology at IIT 
+Guwahati, Assam 
+
+      Feasibility study of Feasibility study  Approved  
+Strap down Seeker 
+ 
+
+      Development of Making transmitter for telemetry Anticipated  
+transmitter for applications 
+telemetry applications 
+
+      OFDM based point to Making OFDM based point to point Anticipated  
+point communication communication system 
+system 
+
+      Development of Development of modules for FCS system Anticipated  
+assorted modules for 
+FCS systems  for 
+MTPF 
+
+      Development of Control Modules development for FCS Approved  
+Control Modules for System 
+FCS System  
+
+      Arming control unit Development of arming control unit Anticipated  
+      RF based High Technology development for RF based Anticipated  
+
+Altitude proximity High Altitude proximity sensors 
+sensors in airborne 
+platform 
+
+48 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+      Implementation of Development of Shared Aperture antennas Anticipated  
+Shared Aperture  
+(SHAPE) antennas  
+
+      Development of Phased array SODARs technology Anticipated  
+Phased array development 
+SODARs,  
+
+      High Power Development of High Power Transmitters Anticipated  
+Transmitters  
+
+      Laser absorption Development of Laser absorption based gas Anticipated  
+based gas sensor for sensor 
+pollution control.  
+
+      Development of Pilot Technology development for Pilot Balloon Anticipated  
+Balloon Observation Observation system 
+Automation system  
+
+      Development of Hand Making Hand held Data Logger (HHDL) Anticipated  
+held Data Logger for Agro-met application 
+(HHDL) for Agro-met 
+observation 
+processing  
+
+      Development of UHF UHF Wind Profiler technology Anticipated  
+Wind Profiler development 
+
+      Stratospheric State-of the art atmospheric radar for Continuing  
+Tropospheric (ST) getting wind profiles up to 16-20 kms Nov, 2010- 
+Radar Oct 2015 
+ 
+ 
+
+      Broadband wireless Technology development for wireless Continuing  
+communication using communication using THz radiation July 2013- 
+THz technology June 2016 
+
+      S band TT & C S-band Transponders Continuing  
+Transponders  March 2007-
+ December 
+
+2015 
+      Ka-band Polarimetric Ka-band Doppler Radar for Cloud Profiling  Continuing  
+
+49 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Doppler Radar for March 2013-
+Cloud Profiling for February 2016 
+MOES 
+
+      Development of Product development and delivery Continuing  
+transmitter and wrap- July 2013- 
+around June 2015 
+multifunctional 
+antennas 
+
+      S/Ka Band Tracking Product development and delivery. Continuing  
+Antenna PDC 
+
+January, 
+2016 
+
+      S/Ka band telemetry Product development and delivery. Continuing  
+receiver PDC 
+
+February, 
+2016 
+
+      Two RF channel Product development and delivery. Continuing  
+CDMA receivers October-2013-  
+
+September 
+2015 
+
+      Spread spectrum Product development and delivery. Continuing  
+transmitter Ocobert-2013- 
+
+ September 
+2015 
+
+      IR laser absorption Product development and delivery. Continuing   
+based compact sensor July 2013- 
+to detect toxic June 2016 
+chemical agents 
+
+      Development of FCS Product development and delivery. December,  
+system for Fincanteire 2015 
+II  
+
+      Altimeter  Product development and delivery. Continuing   
+March 2014- 
+September 
+
+50 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+2015 
+  (3)To provide   14.0 Test, measurement Test assignments for EMI/EMC, Antennas Analyze the  
+
+test and (IR) and Design and thermal design and analysis. product 
+measurement consultancy services  design for its 
+services and to Calibration and  EMC and 
+undertake reference to support  make test plan 
+training and EMI test  for its 
+consultancy in instrumentation Training of manpower compliance to 
+areas of core  international 
+competence. Conduct training and standard. In 
+
+consultancy and case of non- 
+guiding students to Compliance, 
+carry out projects for Offer EMC 
+their engineering design 
+degrees. assistance. 
+
+Timeline: 
+Continuous 
+activity 
+
+  (4)Strengthening    Construction of Execution and creating infrastructure Timeline :  
+institutional Residential quarters  20-24 
+infrastructure to for Scientists and months 
+support ongoing utility building at Navi  
+programmes. Mumbai.  
+
+  
+Construction of  
+Scientist Hostel 
+building at SAMEER, 
+Powai campus 
+through HSCL. 
+
+  (5)To keep pace    Deputation of staff in Interaction with national and international Timeline:  
+with rapidly India/Abroad to attend experts and exchange of  ideas  
+changing workshop, conference Continuous 
+technology by and seminars. To activity. 
+continuous invite experts to 
+
+51 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+training of its deliver talks/seminars 
+manpower at SAMEER Centres. 
+
+(iv Education To implement - 0.10 70.00 Setting up of Campus Designed Campus Wide Area Network, VC 3 years  
+) and  turnkey ICT  Network & IT & Networking facilities for the NIFTEM. ongoing 
+
+Research projects/ VC for  Infrastructure at Passive work has been completed. activity 
+Network targeted user  NIFTEM, Haryana Installation of active equipments is to be extendable 
+(ERNET) India domains.  done.   based on MoU 
+
+  (2013-2016) 
+   
+   
+Setting up of ICT a. ERNET India has signed a Memorandum 5 years 
+infrastructure in Govt. of Understanding (MoU) in June‟2014 ongoing 
+schools under DoE, with Directorate of Education, Daman & activity 
+Daman & Diu Diu to set up state-of-the-art ICT extendable 
+ infrastructure in their 25 Computer labs. based on MoU 
+ in 25 schools  
+   
+ b. ICT Infrastructure is to be set up in the  
+ Govt. schools under DoE, Daman & Diu  
+ c. The scheme will promote computer  
+ literacy program & use of IT in the  
+ schools encouraging students and  
+ teachers to use computer as a medium of  
+ teaching and learning.   
+ d. The ICT centers enhance the learning  
+ capabilities of students using latest IT  
+ technologies and applications.    
+ e. Teachers training will be conducted for  
+ 50 school teachers of Education  
+ department of Daman & Diu.  
+   
+   
+ a. ERNET India has signed a Memorandum  
+ of Understanding (MoU) in June‟ 2014  
+
+52 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+ with Directorate of Education, Dadra  
+ Nagar Haveli to set up state-of-the-art  
+ ICT infrastructure in their 39 Computer  
+ labs in 27 schools.   
+   
+   
+Setting up of ICT b. ICT Infrastructure is to be set up in the 5 years 
+infrastructure in Govt. Govt. schools under DoE, Dadra Nagar ongoing 
+schools under DoE, Haveli  activity 
+Dadra Nagar Haveli. c. The scheme will promote computer extendable 
+ literacy program & use of IT in the based on MoU 
+ schools encouraging students and  
+ teachers to use computer as a medium of  
+ teaching and learning.  
+ d. The ICT centers enhance the learning  
+ capabilities of students using latest IT  
+ technologies and applications.   
+ e. Teachers training will be conducted for  
+ 78 school teachers of Education  
+ Department of Dadra Nagar Haveli  
+
+   
+Setting up of e- The e-Learning ICT centres are being 3 Years 
+Learning ICT Centres established in 204 schools of remote & (Aug‟13 to 
+in 204 schools of tribal areas of Srikakulam District of AP. July‟16) 
+Srikakulam, District The internet connectivity will also be  
+of Andhra Pradesh provisioned.  
+ One ICT centre was already established 
+ and inaugurated by Honourable Minister 
+ of State for Communications & 
+ Information Technology on 27.02.2014 
+  
+
+The ICT equipment & material is delivered 
+in 152 schools and commissioning is in 
+progress. 
+
+53 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+  Operations of    Upgradation of To provide better internet access to ERNET Ongoing  
+National ERNET Delhi PoP users by enhancing the technology and Activity  
+Academic and including capacity of ERNET network. Facilitate   
+Research commissioning and collaboration with other research networks   
+Network: installation of high through TEIN3.   
+Providing a end Firewalls and    
+world class Intrusion Detection    
+reliable, robust Protection System    
+and state of the (IPS).    
+art Network     
+services to     
+academic and     
+research     
+institutions of the     
+country.     
+
+Upgradation of the The‟ Islanding project‟ is operational on On going  
+„Islanding project‟ the radio link network for Delhi Transco activity   
+infrastructure for Limited.   
+Delhi Transco    
+Limited, which    
+isolates the Grid for    
+power supply for    
+Delhi region in case of    
+the failure of the    
+National Grid    
+connected to Delhi    
+    
+E-linkage of 200 Operational dedicated captive CUG ongoing  
+KVKs/ZPDs of ICAR VSAT Network of ICAR with its Hub activity  
+ and NOC at Delhi and VSAT extendable  
+ connectivity at 200 KVKs/ZPDs based on  
+ facilitating access and dissemination of MoU.  
+ information on agriculture to the farming   
+ community of the country.   
+
+54 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+    
+Continuation of To impact ICT based education & On going  
+connectivity at Vidya- training in the schools   
+Vahini Community    
+Informatics Centres in    
+the Schools of    
+Andaman & Nicobar    
+(40 CICs) and    
+Lakshadweep Islands    
+(30 CICs).    
+    
+To setup two high promoting e-Governance and bridging the 6 months Require 
+capacity SCPC VSAT gap between the mainland and the islands  approval from 
+links at Kavaratti and Dot and 
+Port Blair for NKN transponder 
+project space segment 
+ from DoS. 
+ Delay in above 
+ may affect the 
+
+project. 
+  Research and   10.00      V   S  E  S S: Phase II proposal to connect more 2015-2017  
+
+Development in  (propo ExtendingEducation number of schools.   
+the area of Data  sed)  al cloud services for    
+Communications   more schools    
+and its       
+applications   IoT: To setup a To build a distributed IoT test bed at  Working group 
+
+  distributed IoT test ERNET in collaboration with IIT- -- has 
+  bed to support Bombay, IIT-Madras and IIT-Guwahati  recommended 
+  experimentation.   the project. 
+     Financial 
+     approval is 
+     awaited. 
+      
+  WQMS:IoT based To deploy sensors, beacons in the -- -do- 
+
+55 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+  sustainable water network and integrate with crowd-   
+  quality management source data to perform realtime and   
+  for institutional offline analytics in the cloud.   
+
+ campus.    
+     
+ Capacity Building Creating Training Infrastructure available   
+ Creating Training  across the country over Internet- Physical   
+ Infrastructure infrastructure being setup at Delhi,   
+ available across the Chennai & Bangalore   
+ country    
+     
+10.00    I o T    i ncubation centre The project would provide hands-on  Working group 
+(propo with NASSCOM ( training on IPv6 to Govt. staff to enable  has 
+sed) subject to IoT Policy them to help their organisations move on  recommended 
+ approval)  to IPv6. ERNET will train nearly 200  the project. 
+
+ govt officials.  Financial 
+   approval is 
+   awaited. 
+    
+    
+Basic level and The project enables academicians and  The project has  
+Network administrator researchers to use free wi-fi services in  been approved 
+level training on IPv6 partnering institutions in 60 plus countries  by DeitY 
+to staff of Govt. worldwide covering more than 10000 
+organisations across institutions worldwide and 80plus in India 
+India    
+ 
+Value Added 
+Services for 
+Education & 
+Research 
+ 
+eduroam – the free 
+global wi-fi services 
+
+56 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+for education and 
+research in India 
+
+  Human Resource     IT for Masses:  Under this project, 400 graduates will be   
+Development in Advanced ICT trained in ICT topics like, Advanced 
+the area of Training for Computer Networking, Embedded OS, 
+Networking. graduates belongs to WSN &loT, Cloud Computing, 
+
+SC/ST community Advanced Data Structures & Algorithm 
+at ERNET Chennai Analysis, Multimedia and Android 
+in- collaboration Programming over the period of 2 years. 
+with Anna 
+university 
+
+  Digital India   10.00  Setting up  of Wi-Fi  Wi-Fi enabled Area of ASI  enabling   The Proposal 
+Programme (prop facility at at two Wi-Fi  Internet access by the visitors/ has been 
+under early osed)  tourist /religious Guests.  submitted and 
+Harvest Pillar   places/monuments  is  under 
+
+ under ASI.    consideration at 
+   DeitY  . 
+    
+    
+15.00  Setting up Model Enable Wi-Fi Intranet/Internet access  
+(prop Wi-Fi enabled through Wi-Fi enabled devices of  
+osed) Campus Network at doctors, faculty, students, staff,   -do- 
+ AIIMS, New Delhi  patients/visitors etc.  Improvement in  
+  productivity, decision making and  
+  efficient     availability of services on any  
+  time- anywhere basis.  
+    
+    
+60.00 
+
+ Setting up Model Enable Wi-Fi Intranet/Internet access DeitY directed 
+(prop
+
+Wi-Fi enabled through Wi-Fi enabled devices of faculty, to submit the 
+osed) 
+
+Campus Network at students, staff, etc.  Improvement in proposal with 
+ 
+
+five universities  i.e. productivity, decision making and budgetary for 
+ 
+
+Allahabad efficient     availability of services on any their 
+ 
+
+University, Pune time- anywhere basis. consideration.  
+
+57 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+ University, NEHU,   
+ Shillong, Osmania   
+ University,   
+ Hyderabad, Utkal   
+ University,   
+ Bhubaneswar.   
+    
+    
+2.00  Research and PoC in Research and exploring new advance Request for 
+(prop the advance economical wireless connectivity   provision to be 
+osed) connectivity areas Technologies enabling Internet access to made by DeitY.  
+
+(TV White space, citizens/communities in  underserved, rural, 
+Drones, Baloons).   unserved and unreachable areas in India 
+ with lower cost broadband wireless access.   
+
+  R&D Hardware/   23.00 construct building for With the approval of Governing Council in   
+Infrastructure (propo ERNET Regional Nov‟11, ERNET India has purchased 5 
+
+sed)  Centre, Bangalore  and acres of land from Karnataka Industrial 
+set up hardware/ Area Development Board at a total cost of 
+infrastructure Rs.9.05 crores to setup ERNET‟s centre at 
+
+Bangalore (R&D Lab, office space, 
+Network Point of Presence).  It is proposed 
+to construct building for ERNET Regional 
+Centre, Bangalore and set up hardware/ 
+infrastructure for which Grant-in-aid of 
+Rs.23.00 crores is budgeted.  
+
+ 
+(v) Component & To support 0.60 20.00 17.50 To initiate new Technology for energy storage, EMI March 2016  
+
+Materials infrastructure projects in the area of shielding, substrate for antenna  
+Development development and energy harvesting, applications, sensors for marine  
+Programme  R&D and magneto dielectric applications. Improvement in bandwidth of  
+
+(including technology substrate, photonics optical communication   
+EMDC) development research and   
+
+projects for the electromagnetic   
+development of materials. sensors for   
+
+58 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Electronic oceanography,   
+Materials at C- multiplexed   
+MET communication   
+ system etc.   
+    
+To support To complete the on- To fabricate solar cell based on organic and March 2016 
+development and going projects on solar CBD techniques and develop RoHS lab,  
+initiatives to cell based on CBD FBG sensors for Railway applications,  
+eradicate the techniques, organic thulium doped All-fiber MOPA for medical  
+issues related to based photovoltaic application etc.  
+electronics solar cells, solar Cell   
+products based on quantum   
+affecting the dots, development of   
+environment photoconducting   
+ paste, sustainability &   
+To nurture upgradation of   
+photonic (RoHS) lab,    
+technologies MWCNT filled   
+relevant in IT nanocomposites,   
+and optical  FBG sensor for   
+communication railway pantograph,   
+as well as Thulium doped Laser    
+develop for Medical use,   
+technologies in Polymer Nano-   
+the broader composites based PV   
+application areas devices   
+of Photonics    
+through To monitor the   
+sponsored R & D progress of on-going To develop E-waste recycling technology March 2016 
+projects projects on graphene for PCB, green energy generation,  
+ supercapacitors for Thermistors and Laser technology for  
+ power electronics, medical application etc, 
+ Lithium-ion 
+ cell/Battery, fuel cell 
+
+59 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+using nano functional 
+materials, fiber laser 
+modules, pilot scale 
+production of 
+supercapacitors, 
+demonstration of 
+metal recovery from 
+PCBs 
+
+  To support  - - - Integrated  Compatibility test of in-house tapes and   
+C-MET R & D projects Electronics silver based pastes March, 2016 
+
+for the Packaging  preparation of lab infrastructure and 
+development of  Development of installation of Tape caster 
+Electronic LTCC materials and  Fabrication of specific thin film sensor 
+Materials packages packages as per specifications 
+
+ Delivery of specific  Fabrication of Mark-1 batches of 
+thin film LTCC Magnetic sensor and testing at User lab 
+packages 
+
+ Delivery of Mark-1 
+LTCC magnetic 
+sensors 
+
+      Nano Scale Materials  Procurement and installation of OES   
+and Composites    Functional operation of OES during the March, 2016 
+ In-situ diagnosis of synthesis of Nano-powders of metals 
+
+thermal plasma  Gram scale synthesis of Q-dot of TiO2, 
+during the synthesis ZnO, SnO2, CdS & CdSe using MW 
+of nano-powders by reaction technique. 
+optical emission  Preparation of noble metal nano particles 
+spectroscopy (OES)   for fuel cells 
+
+ Preparation of   Synthesis and characterization of Cathode 
+quantum dots  material (LiCoO2) and Anode material 
+  Development of (Li4 Ti5O12)  
+
+fuel cells using  Purchase and installation of process 
+nano materials equipment for battery fabrication 
+
+ Development of  Preparation nano chalcogenides for 
+60 
+
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+active materials photocatalytic applications 
+(cathode and anode)  Preparation and characterization of Pb 
+Li-ion battery and and Bi Telluride materials for 
+fabrication of thermoelectric applications 
+prototype cells  
+
+  Nano materials 
+development for 
+photocatalyst 
+applications 
+
+  Development of 
+nano materials for 
+thermoelectric 
+applications 
+
+      Ultra high purity  Procurement of equipment and setting up   
+materials the lab for preparation of high purity Ga March, 2016 
+ Delivery of  high and Ge  
+
+purity Ga and Ge  Realization of the project for higher 
+(6N and 13N quantity SiC single crystal preparation, 
+purity from DRDO 
+respectively) to  
+DMRL, DRDO 
+
+ 6H and 4H SiC 
+single crystals of 
+2” dia for DRDO 
+
+      E-Waste  Procurement of process equipment for  E-Waste 
+management recovery of precious metals from e-waste March, 2016 management 
+
+ Environmentally  Environment
+sound methods for ally sound 
+recovery of metals methods for 
+
+recovery of 
+metals 
+
+      NABL accredited  Implementation of MOU with CPCB    
+
+61 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+facilities March, 2016 
+
+ Services to 
+industrial sector 
+
+      Materials for  Nano structured metal oxides/sulphides   
+Renewable Energy for Hybrid as well as SDSSC.  
+ Nanocomposites for  Development of visible light active  
+
+solar cells catalyst for H2 generation via water March, 2016 
+ Nanostructured  splitting in mMole range. 
+
+materials as a  Preparation of graphene super capacitors 
+Photocatalyst for  Development of infrastructure for super 
+hydrogen generation capacitors (pilot plant) 
+
+ Dev. of graphene 
+super capacitors for 
+power electronics 
+
+ Dev. & Setting-up 
+of pilot scale 
+production of 
+Aerogel Super 
+capacitor for 
+electronic 
+applications 
+
+      Materials for sensors  Preparation of NTC compositions for   
+and Actuators   radiosonde  applications March, 2016 
+ Dev of NTC  Preparation and testing of thermal sensor 
+
+Thermistors for probes for breast cancer detection 
+radiosonde and  Development materials for „green‟ 
+Meteorological thermal as well as pressure sensor 
+Balloon application  Development of Cu doped CdS 
+
+ Dev. of   thermal nanostructured materials for 
+sensor based Photoimageable thick film based 
+monitoring system photosensor. 
+for the early 
+
+62 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+detection and 
+screening of Breast 
+Cancer 
+
+ Development of 
+thermal/pressure/ph
+oto sensor 
+
+(vi  Media Lab Asia To undertake and - 0.10 -     
+) (MLA) facilitate  6 projects will be  Development and Deployment of ICT 2 projects will 
+
+Research, initiated  in the based models in thrust areas of Media Lab be  initiated  
+st nd
+
+Development and following areas:  Asia viz. Livelihood enhancement, during 1 /2  
+deployment  Empowerment of the Differently abled, quarter 
+activities ICT – Empowerment Healthcare and education  
+
+of Differently abled 4 projects will 
+ICT – Healthcare be  initiated  
+
+rd th
+ICT – Livelihood during 3 /4  
+
+enhancement  quarter 
+ICT – Education  
+  
+4 projects will be  
+
+completed The projects 
+will be 
+
+completed as 
+per schedule 
+
+3. Standardization  Establishment of 7.00 100.00 - (i) Up gradation of Allocated budget will be utilized for up March, 2016  
+Testing and Quality   Test and Calibration gradation of test and calibration facility to  
+Quality Assurance facilities to cater to meet the demand industry.    
+Certification Infrastructure in state-of-the-art   
+Directorate the country to products with Revenue of Rs. 56 crore approx. likely to March, 2016 
+(STQC) facilitate quality emerging be generated.  
+
+products & technologies.   
+services at par  More than 50 eGov projects will be March, 2016 
+with global (ii) Revenue target evaluated.  
+standards and realization.     
+practices    
+
+63 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+ Facilitating Regulatory requirements for March, 2016 
+(iii) Maintenance and Compulsory Registration Scheme.  
+upgrade of IT test   
+tools and Increase in number of testing & auditing March, 2016 
+infrastructure. job to more than 150.  
+   
+(iv)  Providing Test   
+Services by BIS   
+approved STQC labs Infrastructure support for quality assurance  
+for safety and EMC. of SPV products to meet requirements of March, 2016 
+ National Solar Mission.   
+(v) Upgrade testing   
+and Auditing facilities More than 300 training programs to be March, 2016 
+for security of conducted across India  
+Network, systems,   
+applications and   
+websites.   
+   
+(vi) Strengthening of Construction activity of first phase to be March, 2016 
+SPV panels and completed through CPWD.  
+products testing at two   
+STQC labs.   
+   
+(vii) National SC/ST/OBC/women / weaker section of March, 2016 
+Capacity Building in society and unemployed youth of NE 
+Quality management region will be benefited in Computer field. 
+System,  
+Information Security 
+and    
+Practice Oriented skill 
+based trainings. 
+ 
+(viii) Progress of 
+construction activity 
+
+64 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+of STQC Building at 
+Noida.  
+ 
+(ix) Human Resource 
+Development    by 
+conducting DOEACC 
+„O‟ & „A‟ level 
+courses in NE region. 
+ 
+
+4. Digital India Programme - 1586.80 268.90     
+(i) Digital India „Visvesvaraya - 714.80 - Target for 5 years: To enhance the number of PhDs in the March 2023  
+
+Programme PhD Scheme for  ESDM and IT/ITES Sectors in order to 
+and Manpower Electronics and 1500 PhDs for promote innovation and development of 
+Development IT‟  Electronic System new products in these sectors  
+Programme for Design and  
+skill in IT Manufacturing Young Faculty Research Fellowships 
+
+(ESDM) Sector (500 would increase the attractiveness of faculty 
+Full-time +1000 Part- positions & future enrolment of PhDs 
+Time) 
+ 
+1500 PhDs for 
+Information 
+Technology/ 
+Information 
+Technology Enabled 
+Services (IT/ITeS) 
+Sector (500 Full-time 
++1000 Part-Time) 
+ 
+200 Young Faculty 
+Research Fellowship  
+
+  “Special    Target for 5 years: Broaden the VLSI Design base in the  December “Special 
+Manpower country by covering more institutions, 2019 Manpower 
+
+Development of 10 
+Development generating special manpower at B.Tech,  Development 
+
+65 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Programme for working prototypes of M.Tech and PhD level and bring in a  Programme for 
+Chips to System Systems / Sub-system culture of System-on-Chip / System  Chips to 
+Design” / SoCs Designing in the country  System 
+
+  Design” 
+70 ASICs 
+development 
+30 FPGA based board 
+level circuits design 
+ 
+More than 50,000 
+specialised manpower 
+in VLSI / SoC / 
+System / Sub-System 
+Designing 
+ 
+25-30 IP core 
+development 
+ 
+15 Instruction 
+Enhancement Program 
+ 
+Prototyping and 
+Siliconization under 
+India Chip Program/ 
+Chip Centre  
+ 
+Setup /upgrade VLSI 
+Design Laboratories at 
+60 institutions 
+ 
+ 
+
+  IT Mass    52.5 lakh e-literate Enable beneficiaries to use IT and related December  
+Literacy/ Digital persons  applications for their livelihood earning and 2018 
+Saksharta employability 
+Abhiyan 
+
+66 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+(DISHA) 
+  Scheme for    4.18 lakh skilled Improvement in employability of the December  
+
+Financial persons in ESDM students/ unemployed youth 2018 
+Assistance to sector  
+States/UTs for 
+Skill 
+Development in 
+Electronics 
+System Design 
+and 
+Manufacturing 
+(ESDM) Sector/ 
+Skill 
+Development in 
+ESDM for 
+Digital India 
+
+  Scheme for    Set up seven (07) Improvement in employability of the November  
+setting up of Electronics and ICT students (graduates/diploma holders in 2019 
+Electronics and Academies as a unit in various streams) 
+ICT Academies IITs, IIITs, NITs, etc., 
+in the States/ for faculty/mentor 
+UTs for faculty development/up 
+development gradation (92,800 
+
+nos.) 
+  Development of     Upgradation of six The project would result in enhanced May 2017  
+
+North - Eastern existing centres of capacity in terms of training/education in 
+Region by National Institute of IECT sector for the youth of North-Eastern 
+enhancing   the Electronics and Region.   
+Training/ Information  
+Education Technology (NIELIT) Availability of trained professionals in the 
+capacity in the located at Imphal IECT area 
+IECT Area  (Manipur), Aizawl 
+ (Mizoram), Guwahati 
+
+(Assam), Shillong 
+
+67 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+(Meghalaya), Gangtok 
+(Sikkim), Itanagar 
+(Arunachal Pradesh);  
+ 
+Upgradation of two 
+existing Extension 
+Centres of NIELIT 
+located at 
+Chuchuyimlang 
+(Nagaland) and 
+Tezpur (Assam);  
+ 
+Setting up of ten new 
+Extension Centres of 
+NIELIT at Senapati 
+(Manipur), 
+Churachandpur 
+(Manipur),  Dibrugarh 
+(Assam), Silchar 
+(Assam), Jorhat 
+(Assam), Kokrajhar 
+(Assam), Lunglei 
+(Mizoram), Tura 
+(Meghalaya), Tezu 
+(Arunachal Pradesh) 
+and Pasighat 
+(Arunachal Pradesh); 
+and 
+ 
+To increase the 
+training capacity from 
+existing 3080 per year 
+to 14400 per year. 
+
+  Setting up of     New NIELIT Centres Create skilled manpower in the area of Agartala (July  
+
+68 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+new Centres of at Agartala (Tripura),  IECT 2015), Ajmer 
+National Institute Ajmer (Rajasthan),  (March 2016), 
+of Electronics Patna (Bihar), Ropar Patna ( 
+and Information (Punjab),  Srikakulam, October 
+Technology (Andhra Pradesh),  2017), Ropar 
+(NIELIT) (January 
+
+2019),   
+Srikakulam 
+(March 2018),  
+
+  Information    Target for five years: Capacity building in the area of March 2019  
+Security  Information security to address the human 
+Education & 3.5 lakh resource requirement in the country 
+Awareness students(formal, non-  
+(ISEA) Project – formal), faculty Training of Government personnel and 
+Phase II  professionals from banking and financial 
+ 25,000 Govt. officials sectors. 
+
+  
+Awareness to cover Creation of mass information security 
+50% Internet users awareness 
+ 
+
+  Capacity    Launching various To develop human resource at various April 2017  
+building in the formal and non-formal levels including Certificate, Diploma, Post 
+areas of courses Graduate, and Research Professionals with 
+Electronic  adequate competence levels  
+Product Design Train 11,515  
+and Production candidates in five Upgrade the competence of working 
+Technology years. professional in Indian Industries and 
+
+knowledge/ skills of faculty of technical 
+institutions. 
+
+  Skill    To conduct one-year Generation of skilled manpower to September  
+Development in Diploma course at 50 assemble LED based lighting products and 2016 
+Electronics select Computer in Repair and Maintenance of Electronics 
+Hardware Applications, Home Appliances 
+(NCPUL) Business Accounting To encourage the usage of LED lighting 
+
+69 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+and Multilingual DTP solution especially in rural markets 
+(CABA-MDTP) Promote affordable Electronics Design & 
+Centres of National Technology targeted towards rural / 
+Council for Promotion underdeveloped areas 
+of Urdu Language Self employment/ entrepreneurship in 
+(NCPUL) for 10,000 Electronics hardware 
+candidates over a  
+period of 3 years 
+
+  IT for Masses    To conceive and Capacity building of Women, SC, ST March, 2016  
+Programme: formulate  new through ICT – training / capacity building  
+Empowerment of projects for projects implemented across different 
+Women and empowerment of States / UTs 
+Development of Women and 
+SC / ST using development of SC / 
+ICT ST   
+
+  National Policy  5  R&D proposals on New R&D project proposals will result in New R&D The projected 
+on Universal assistive technology developing assistive technology. proposals will outcomes will 
+Electronic will be supported.  be considered depend on 
+Accessibility  by the receipt of 
+  Working proposal from 
+
+ Group on implementing 
+Accessibility. agencies. 
+ 
+ 
+ 
+ 
+
+  Setting up the  0.571  To set up It is proposed to deploy EDUROAM   
+Eduroam  Education Roaming services in around 150 institutes in the April 2015  
+services in India (EDUROAM) country.  
+ services  in India in 
+ academic and research 
+
+institutions. 
+ 
+
+  VSAT  22.57  VSAT connectivity to 60 institutes will be provided 1 Mbps  Subject to  
+
+70 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Connectivity for remote institutes in bandwidth for Internet/Intranet access. approval 
+Internet/Intranet North Eastern States 
+access in the of the country. 
+North-Eastern 
+States of the 
+country. 
+
+  IPv6 Training  1.22  Training on use and 3000 Government staff will be trained on July 2017  
+Program for deployment of IPv6 to use and deployment of IPv6. 
+Government staff government staff. 
+
+  Establishment of    SIEP had developed Development of a metadata management  Subject to 
+Knowledge Web framework for system using free and open source software procurement of 
+Repository at repository and six tools like DSpace, setting up of a content servers for 
+State Institute of volumes of Sarva was registry which can provide persistent hosting the 
+Encyclopaedic digitized. The portal identifiers for Malayalam content, the content at State 
+Publications for the repository was framework to be a distributed one where Data Centre. 
+(SIEP), developed and tested. other content providers like State institute 
+Thiruvananthapu for archives, universities can join in and 
+ram. make the system easier to manage. 
+ 
+
+ Digital India Setting up model    DeitY shall provide Wi-Fi hotspots would enable students,  Proposals for 
+Wi-Fi in 5 secure Wi-Fi access in faculty & staff on campus to access setting up Wi-
+universities 5 universities, namely, Internet, information & knowledge Fi in these 
+
+Allahabad University, resources on any-time-anywhere basis at universities are 
+NEHU, Osmania most economical cost. awaited. 
+University, University 
+of Pune  and Utkal 
+University. 
+
+  Wi-Fi at All  26.32  Setting up Wi-Fi Setting up Wi-Fi at All India Institute of  The proposal 
+India Institute of enabled campus Medical Sciences (AIIMS) as Proof-of- shall be put up 
+Medical network at All India Concept which can be replicated at other for approval. 
+Sciences(AIIMS) Institute of Medical medical institutes. 
+New Delhi Sciences(AIIMS) New 
+
+Delhi. 
+ E-learning     Fresh project   Subject to 
+
+71 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+  proposals for e- receiving the 
+Learning in project 
+development of tools proposals in 
+& technologies will be these areas 
+invited in the 
+following areas: 
+ 
+ Development of a 
+
+framework for 
+qualitative online 
+testing; 
+
+ Development of a 
+framework/standar
+d for quality 
+assessment of e-
+Learning content; 
+
+ Hosting of 
+educational content 
+on National 
+Knowledge 
+Network; 
+
+ Development of 
+Simulations, 
+Interactive 
+Experiments, Plug-
+in into 
+experimental 
+hardware and 
+Measuring Devices 
+(a mix of hardware 
+and software); 
+
+ New tools and 
+applications to 
+provide seamless 
+
+72 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+access to education 
+using low cost 
+smart phones and 
+tablet PCs; and 
+
+ Learning 
+Analytics i.e. 
+measurement, 
+collection, analysis 
+and reporting of 
+data about learners 
+and their contexts. 
+
+ 
+      Afterwards, these 
+
+projects will be 
+placed before 
+Working Group for 
+deliberations/ 
+recommendations 
+in order to get 
+approval by the 
+competent 
+authority.   
+
+      Fresh new Proposals   To create the infrastructural and To initiate  
+support framework for making Olabs new projects  
+
+(Recommended by 
+(online labs for schools) accessible and during 2015-  
+
+Working Group) 
+usable by students and teachers across 16 (if  
+
+ India. This includes level 1 and 2 approved)  
+support, toll free numbers, etc.   
+
+Rollout of OLabs in 
+ To train approximately 30000 teachers   
+
+CBSE Schools across 
+across India in effective use of Olabs   
+
+the country. 
+resources to enhance the teaching   
+
+ learning experience.   
+
+    
+   
+
+73 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+    
+   
+
+ 
+   
+
+    
+   
+
+ 
+   
+
+Fresh new Proposals     
+
+(To be placed before    
+
+Working Group)    
+ To design and develop P2P framework. To initiate Subject to 
+
+Design and  To generate the specification new project recommendatio
+development of document, and at least one during 2015- n of Working 
+generic open source implementation of framework in JAVA, 16 (if Group 
+P2P framework for which can be used by application approved) 
+potential use in P2P developers for making P2P applications.  
+academic and e-  To implement Brihaspati-4 p2p LMS 
+learning management system using this framework. 
+systems. 
+
+      Ongoing projects  Framework to create augmented reality   
+based e-learning applications for students May 2015 
+
+Design and 
+including design and develop following 3  
+
+Development of 
+pilot applications based on the  
+
+Context Aware 
+framework: -   
+
+Mobile assisted 
+  
+
+Augmented Reality 
+a. Augmented Reality based Board.   
+
+Framework for 
+b. Augmented Reality based book.   
+
+Learning Environment  
+c. Augmented Reality based game.    
+
+ 
+   
+
+ 
+ To conduct knowledge dissemination  
+
+ program through trainings and  
+workshops.  
+
+ 
+  
+
+   
+ Enhancing OLabs phase 1 experiments for Likely to be 
+
+74 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Online Labs (OLabs) deployment on Android. To be extended extended up to 
+for school experiments for other subject of class 9 and 10. Physics, Sep. 2015 
+- Phase 2  Chemistry, Biology, Maths for class 11 and  
+
+12 will also be covered. Enhancement of  
+the framework for multi-lingual support.  
+M-Learning enhancements to framework to  
+support OLabs on Android tablets.  
+
+ 
+ 
+
+      Online Assessment Initiation and development of tool for June 2015  
+and Evaluation OAES together with pilot deployment.  
+System  (OAES) for   
+National Level   
+Certification   
+Examinations   
+ To build Medical elearning platform Likely to be 
+MedSim – eLearning (Medsim) that supports Medical extended up to 
+platform for Medical Simulations in two broad areas. Pilot study Sep. 2015 
+Simulation will be done at two Government Hospitals.    
+  
+   
+  
+Development of To Estimate the online learners' February 2016 
+Personalised and proficiency. To improve search engine  
+Performance based E- performance in order to increase user  
+Learning tool for (online learners) satisfaction. This will be  
+existing E-resources integrated with Brihaspati LMS, an open  
+ source LMS   
+   
+Setting up ICT E- To set up e-Learning ICT centres in 204 July 2016 
+Learning Centres in high schools in rural and tribal area of  
+204 schools in district Srikakulam to integrate ICT for  
+Srikakulam district of learning and teaching to improve learning  
+Andhra Pradesh. outcomes of rural and tribal children. 
+
+75 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+ 
+
+ 
+
+ 
+
+      Deployment and To make installations on the servers February 2017  
+Management of deployed in NKN network and to maintain  
+Brihaspati-3 services and upgrade them in order to provide  
+over NKN for Indian services of Brihaspati-3 and its upgraded  
+Academia  versions to the academic institutes who are  
+
+subscribing to NKN connectivity. All other  
+ 
+
+services developed in open source which  
+ are being integrated with Brihaspati-3 will  
+
+also be deployed and managed  
+ 
+
+  
+   
+
+Enhancing the To develop low cost educational kits and April 2016 
+
+outreach of provide the training in the following areas:  
+
+Electronics System -    
+
+Design and training  Embedded System Design (ESD)  
+
+through e-Learning  Designing using FPGA.  
+ Digital Signal Processing  
+
+   
+
+   
+Development of framework and interface August, 2016 
+
+ICT based Framework for the following: -  
+to enhance the 
+
+ to deliver the lecture on the diverse 
+teaching and learning portable computing devices carried by 
+experience in large the students.  
+Classroom  
+
+ for interaction between the teacher and 
+the students both in the class and 
+outside the class for examination 
+management (conduct and evaluate 
+short exams/ quizzes/ home 
+
+76 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+assignments) 
+ Internet Awareness on     Facilitate Internet To enhance the knowledge on Internet March 2016  
+
+Governance Internet Governance Governance in respect of Technology, 
+under manpower Governance  Outreach to public policies and its potential. 
+development student 
+scheme community. 
+  Enable basic 
+
+Internet 
+Governance 
+Capacity Building 
+
+ Help to identify 
+and encourage 
+candidates for 
+fellowships in 
+area of Internet 
+Governance. 
+
+  Encouraging     Create and foster  Scholarship and fellowships for students March 2016  
+greater focus groups to to encourage participation in IETF 
+participation in work on specific activities 
+Internet technical issues of  Strengthen and have regular engagement 
+Engineering Task Internet concerning with ISOC Chapters to promote the open 
+Force (IETF) Internet Standards development evolution and use of 
+Working groups  to create greater Internet for benefit of all people 
+and Engagement awareness and throughout the world. 
+with Internet participation 
+Society (ISOC) including 
+
+academia, 
+Industries, 
+Governments, 
+students and 
+youths for 
+encouraging them 
+to participate in 
+
+77 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+different chapter of 
+ISOC related to 
+standards, public 
+policy, and 
+education. 
+
+  DNS centre of    The centre will create - To build March 2016  
+excellence- capacity in the area of internal capacity and competency in DNS 
+CDAC, IISC DNS security, an and related areas of Internet Security and 
+Bangalore expertise which is not Carry out research in areas related to the 
+
+currently present in security, stability and resiliency of the 
+the country. The DNS. 
+Centre of Excellence 
+will build competent 
+
+ 
+manpower pool in 
+Centre of Excellence; 
+develop curriculum, 
+content and conduct 
+training of various 
+durations for different 
+stakeholders to 
+increase awareness 
+and knowledge 
+dissemination. 
+
+  Formulating    Formulating To easily delegate GOV.IN to March 2016  
+Guidelines for Guidelines for Governmental institutions. 
+allocation of allocation of GOV.IN 
+GOV.IN by NIC to various 
+
+Governmental 
+institution which 
+cover Categories of 
+institutions, 
+Authentication 
+process, Fee, 
+Application process, 
+
+78 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+safeguards and 
+Security issues  etc. 
+
+  Restructuring    To create a suitable To bring out a framework for an March 2016  
+and model by which arrangement for content providers to get 
+Strengthening  of Content providers connected to NIXI.  
+NIXI gets connected to 
+
+NIXI, which will be 
+an alternate model for 
+wider participation of 
+ISPs, Telcos and 
+content providers. 
+
+(ii) Electronic National e- - 450.00 - Centre of Excellence    
+Governance  Governance Plan for eGov Standards    
+ approved in 2006 and Open    
+
+has made a Technology • Policy on OSS notified  31.03.2016 Approval by 
+steady progress • Preparation and   the Cabinet 
+through Mission notification of OSS •  IFEG document 31.03.2016  
+Mode Policy    
+Projects(MMPs) • Publishing of    
+and Core ICT Interoperability    
+Infrastructure but Framework for e- • Domain MDDS documents for these 31.03.2016 Lack of interest 
+a lot more thrust Governance (IFEG) domains  by domain 
+is required to • Completion of   owners  
+ensure effective domain MDDS for    
+progress in Education, Urban    
+electronics Development, • 25 more technical standards notified  Non readiness 
+manufacturing Agriculture,  31.03.2016 of industry for 
+and e- Panchayati Raj,   new standards. 
+Governance in Health and Drinking    
+the country to water & sanitation  • Additional standards for date & age for   
+promote • Develop & notify Demographic MDDS   
+inclusive growth more Technology  31.03.2016  
+that covers Standards in   • Document on Keyboard layout Standards.   
+electronic Interoperability    
+
+79 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+services, Framework for e-   Resistance by 
+products, Governance ( IFEG)  • Updated eSAFE document 31.03.2016 industry   
+devices, • Develop  & notify    
+manufacturing few additional • Centre of Excellence for eGov Standards   
+and job standards for    
+opportunities. Demographic MDDS •  5 workshops to be organized 31.03.2016  
+India in 21st     
+Century must • Develop & notify •  Policy on Open API notified 31.03.2016  
+strive to meet the Keyboard layout    
+aspirations of its Standards. •  Standards to be mandatory    
+citizens where  31.03.2016  
+government and • Revision of eSAFE   
+its services reach document.  Approval by 
+the doorsteps of • Set up Centre of 31.03.2016 the Cabinet 
+citizens and Excellence for eGov   
+contribute Standards  
+towards a long- • Organize 5 31.03.2016 
+lasting positive workshops on MDDS/  
+impact. To OSS/ IFEG/ Standards 
+transform India • Preparation and 
+into a digitally notification of Open 
+empowered API policy 
+society and •  Approval of Cabinet 
+knowledge for mandating 
+economy, Standards 
+Government of    State Data Centres    
+India has (SDC)  Implementatio The factors at 
+approved the  Operationalization of SDCs n of SDCs in 4 the State level 
+
+ State Data Centre 
+Digital India States/UTs which may lead 
+
+(SDC), a scheme 
+programme.   Utilization of more than 50% of the SDC 
+
+(Himachal to delay in the 
+approved by the 
+
+ Infrastructure 
+Pradesh, execution of 
+
+Government in 
+Digital India is  Make SDCs cloud enabled Punjab, Dadra the project are:   
+
+January 2008 to set up 
+an umbrella Nagar Haveli • Delay 
+
+Data Centres in all 
+programme to  and Daman & in identifying, 
+
+80 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+prepare India for States/UTs. DPRs for Diu) is or change in 
+a knowledge 33 States/UTs have expected to the site, and 
+based been approved and 2 complete by handing over 
+transformation. It UTs (Delhi and March 2016.  the site to the 
+weaves together Chandigarh) opted out  selected 
+a large number of of the Central SDC  2 more Bidder. 
+ideas and Scheme.  States (J&K • Delay 
+thoughts into a and Mizoram) in provisioning 
+
+ 23 SDCs have been 
+single, are expected of raw power 
+
+declared operational 
+comprehensive to utilize more for the SDC. 
+
+(Tamil Nadu, 
+vision so that than 50% of • Delay 
+
+Puducherry, West 
+each of them is the SDC in awarding 
+
+Bengal, Andhra 
+seen as part of a Infrastructure. Letter of 
+
+Pradesh, Meghalaya, 
+larger goal. The Indent  and 
+
+Karnataka, Manipur,  
+focus of Digital Contract to the 
+
+Orissa, Sikkim,  
+India programme selected 
+
+Haryana, Kerala,  7 more 
+is on being Bidder. 
+
+Maharashtra, Gujarat, (States/UTs) 
+transformative to • Delay 
+
+Tripura, Rajasthan, are expected 
+realize - IT in the 
+
+Nagaland, Uttar to be cloud 
+(Indian Talent) + completion of 
+
+Pradesh, Andaman & enabled by 
+IT (Information the Final 
+
+Nicobar, Madhya March 2016. 
+Technology) = Acceptance 
+
+Pradesh, 
+IT (India  Test. 
+
+Lakshadweep, 
+Tomorrow) and 
+
+Chhattisgarh, Jammu 
+on making 
+
+& Kashmir and 
+technology 
+
+Mizoram). 
+central to 
+enabling change.  The implementation 
+This programme of SDC is in progress 
+will pull together in 4 States/UTs 
+many existing (Bihar, Himachal 
+schemes. These Pradesh, Dadra & 
+schemes will be Nagar Haveli and 
+
+81 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+restructured and Daman & Diu) 
+re-focused and 
+
+ 1 State (Assam) is in 
+will be 
+
+the stage of contract 
+implemented in a 
+
+sign-off with the 
+synchronized 
+
+DCO. 
+manner. The 
+programme has  3 States (Punjab, 
+been envisaged Jharkhand and Goa) 
+to be coordinated are undergoing Bid 
+by the process management 
+Department of for selection of a 
+Electronics and DCO. 
+Information 
+
+  2 States 
+Technology 
+(DeitY) and (Uttarakhand, 
+
+implemented by Arunachal Pradesh) 
+
+the entire are in the process of 
+
+Government. finalizing their SDC 
+
+The vision of RFPs to initiate a 
+competitive bid 
+
+Digital India is 
+centred on three process. 
+
+key areas, viz.,       20 States are 
+(i) Infrastructure utilizing more than 
+as a Utility to 50% of the SDC 
+Every Citizen   Infrastructure.  
+(ii) Governance 
+and Services on  3 States 
+
+Demand   and     (Maharashtra, 
+
+(iii) Digital Haryana, Madhya 
+
+Empowerment of Pradesh) are Cloud 
+
+Citizens.  Digital enabled. 
+
+India aims to  Implementation of 
+provide the much Cloud is in progress in 
+needed thrust to 4 States/UTs (Kerala, 
+
+82 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+the nine pillars of Meghalaya, 
+growth areas, Lakshadweep, 
+viz., (i) Chhattisgarh). 
+Broadband 
+
+ 3 States ( Gujarat, 
+Highways (ii) 
+
+Rajasthan, West 
+Universal Access 
+
+Bengal) are in the bid 
+to Mobile 
+
+process and remaining 
+Connectivity (iii) 
+
+States/UTs are 
+Public Internet 
+
+finalizing their Cloud 
+Access 
+
+RFPs. 
+Programme (iv) 
+
+  e-Governance –    Common Services    
+Reforming Centres (CSCs)    
+Government  Rollout of CSCs in  Operationalised 100% CSCs in 36 The projected CSCs roll out 
+through all 36 States as per the States/UTs. deliverables has been 
+Technology  (v) mandate of CSC  70% transacting CSCs at least in 26 would be delayed due to 
+e-Kranti - Scheme. States/UTs (consolidated).  achieved by non-availability 
+Electronic  To achieve 70%  Advises/guidelines would be issued in March 2015. of broadband 
+Delivery of transacting CSC at line as mid-course correction. connectivity 
+Services (vi) least in 26 States/UTs  and power, and 
+Information for (consolidated).   left wing 
+All   (vii)   Conduct study and  extremism. 
+Electronics analyze values of  Further, 
+Manufacturing – stakeholder, mid-term  termination of 
+Target NET correction, funding  contracts with 
+ZERO Imports  guidelines for future  Online Monitoring Tools (OMT) to Private Service 
+(viii)  IT for Jobs   CSC and monitor and analyse CSC activities, Centre 
+and   (ix) Early standardization of connecting various service portal, single Agencies, due 
+Harvest services. sign on. to non-
+Programmes.  Enhancing the Achieve transaction on eTaal through CSC performance 
+
+Online Monitoring has also 
+
+Tools (OMT). impacted the 
+
+ operationalizati
+
+ on of CSCs. 
+
+83 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+ Finally, lack of 
+ e-services has 
+ impacted the 
+
+ Adding bouquet of sustainability 
+services.  of CSCs. 
+ 
+ 
+
+      e-District    
+• State Project  Completion of selection of SI in By March The e-District 
+
+Management Unit remaining States/UTs 2016, e- MMP is to be 
+(SPMU) District implemented at 
+deployment in all  Launch of e-District Services in project will be the State level. 
+36 States / UTs. remaining non-pilot districts. implemented The State 
+
+• 100% District e- in remaining Governments 
+Governance  non-pilot will need to 
+Societies (DeGS) districts. identify 
+
+ 
+to be formed in all services to be 
+36 State / UTs.  delivered under 
+
+• 100% hiring of e- the e-District 
+District project MMP, 
+managers in all 36 undertake  
+States /UTs. BPR and 
+
+• Selection of computerizatio
+Implementing n and thereafter 
+Agencies in all 36 ensure delivery 
+States/ UTs. of these 
+
+• Approval of services to the 
+revised DPRs of citizens. 
+Andhra Pradesh 
+and Telangana. 
+
+      Establishment of    
+SWAN The current status is as under:  State 
+ SWAN proposals  All SWANs Government 
+from 34 States/UTs • Andaman & Nicobar Islands has issued are expected would leverage 
+
+84 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+have been approved Letter of Intent to the Network to be the SWAN as a 
+and SWANs have Operator. operational by core network 
+been made • In J&K, re-bid process is under way. September infrastructure 
+operational in 34  2016. progressively 
+States. The States are to provide G2G 
+utilizing the core services and 
+infrastructure of later G2C 
+SWAN for providing services (even 
+the closed user below Block 
+connectivity to Hqrs level. 
+various Government Then, last mile 
+offices in the State. connectivity 
+These offices access would be made 
+their applications available, 
+through SWAN in which is 
+secured environment presently 
+hosted at State Data confined to the 
+Centres (SDCs).  location of the 
+ offices,  
+SWAN integration providing these 
+with NKN services any 
+ SWAN has been where anytime  
+integrated with NKN in the entire 
+in 29 States/UTs, State/UT. 
+namely Andhra 
+Pradesh, Arunachal 
+Pradesh, Assam, 
+Bihar, Chandigarh, 
+Chhattisgarh, Delhi, 
+Goa, Gujarat, 
+Haryana, Himachal 
+Pradesh, Jharkhand, 
+Karnataka, Kerala, 
+Madhya Pradesh, 
+
+85 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Maharashtra, 
+Meghalaya, Odisha, 
+Puducherry, Punjab, 
+Rajasthan, Sikkim, 
+Tamil Nadu, Tripura, 
+Uttar Pradesh 
+Uttarakhand, 
+Mizoram, Nagaland  
+and West Bengal. 
+ NKN integration 
+with SWAN at 
+district level has also 
+been initiated and at 
+present 125 districts 
+in eight States, 
+namely Chhattisgarh, 
+Kerala, Madhya 
+Pradesh Assam, 
+Manipur, Puducherry, 
+Jharkhand and 
+Rajasthan  have been 
+integrated with NKN.  
+
+ 
+Bandwidth 
+Utilisation 
+• 27 States/UTs are 
+utilizing more than 
+60% of bandwidth of 
+the existing link 
+capacity. These are 
+Andhra Pradesh, 
+Bihar, Chandigarh, 
+Chhattisgarh, Delhi, 
+Goa, Gujarat, 
+
+86 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Haryana, Himachal 
+Pradesh, Jharkhand, 
+Karnataka, Kerala, 
+Lakshadweep, 
+Madhya Pradesh, 
+Maharashtra, 
+Manipur, Meghalaya, 
+Nagaland, 
+Puducherry, Punjab, 
+Sikkim, Tamil Nadu, 
+Telangana, Tripura, 
+Uttarakhand, Uttar 
+Pradesh, and West 
+Bengal. 
+ 
+Monitoring of 
+SWAN by TPA 
+• To monitor the 
+performance of 
+SWANs, the 
+Department has 
+mandated positioning 
+of Third Party 
+Auditors (TPAs) in 
+the States/UTs. As on 
+date, 29 States, i.e. 
+Andhra Pradesh, 
+Arunachal Pradesh, 
+Assam, Bihar, 
+Chhattisgarh,  Dadar 
+& Nagar Heveili, 
+Daman & Dui, 
+Gujarat, Haryana, 
+Himachal Pradesh, 
+
+87 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Jharkhand, Karnataka, 
+Kerala, Lakshadweep, 
+Madhya Pradesh, 
+Maharashtra, 
+Manipur, Meghalaya, 
+Mizoram, Nagaland, 
+Odisha, Puducherry, 
+Punjab, Rajasthan, 
+Tamil Nadu, Tripura, 
+Uttarakhand, Uttar 
+Pradesh and West 
+Bengal  have 
+empanelled the TPAs 
+for monitoring the 
+performance of the 
+SWANs in the 
+respective States/UTs. 
+Remaining States/UTs 
+are in the process of 
+empanelment of TPA. 
+
+      State Portal (SP),    
+State Service    
+Delivery Gateway    
+(SSDG) & Electronic    
+Forms   Provide easy, anywhere and anytime 31.03.2017 Delay at the 
+ Facilitating access to Government services (both  State/UT level 
+Services through informational & transactional).  in finalization 
+CSC/Online by  of Contract, 
+enabling   Agreement, 
+Implementation of  Enable integrated service delivery by  and various 
+State Portal, SSDG, e- Online/Offline filing of application at  deliverables of 
+Form Application and CSCs/self through State Portals. 31.03.2017 the project. 
+Gap Infrastructure.    
+  Intelligent routing of forms to the  
+
+88 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+ The scheme destination field office by SSDG.  
+forensuring delivery  
+of services through   
+CSC/Online by 31.03.2017 
+
+ Enable assured electronic delivery, 
+enabling the SP,  
+
+acknowledgement and status tracking of 
+SSDG, e-Form  
+
+application. 
+Application  
+implementation and  
+
+ 
+gap infrastructure  
+under NeGP has been  31.03.2017 
+approved with a total  
+outlay of Rs. 300   
+crore. It is envisaged  
+that SP along with   
+SSDG will be  
+
+ 
+developed and  
+implemented so that  
+
+ Reducing number of visits of citizens for 
+citizens are provided  
+
+availing the services. 
+with outlets where  
+they can access the  Reducing administrative burden and  
+services under a service fulfillment time & costs for the  
+single interface Government, Citizens & Businesses.  
+mechanism in the 31.03.2017 
+form of the Portal.   Reducing direct interaction of citizen  
+ with the Government and encourage „e‟-  
+ Proposal approved interaction and more efficient  
+for 33 States/UTs. communication through portal. 31.03.2017 
+  
+ 31 States/UTs have  e-Repository of Government Information  
+floated the RFP for and services with a standard-based  
+the selection of the messaging switch and provide seamless  
+Implementing Agency interoperability and exchange of data  
+
+for the project. across departments. 31.03.2017 
+  
+
+89 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+ 2 States/UTs are in MIS reporting at the State level.  
+process signing  
+Contract with the  
+selected Agency.  
+  
+ 10 States/UTs are  
+in the implementation 31.03.2017 
+phase.  
+  
+ 23 States have  
+
+gone live with 459  
+services.  
+  
+
+ 
+  
+
+      GI Cloud (MeghRaj)     
+    
+1. NIC National    
+
+cloud a. Guidelines for easy onboarding of    
+a. Streamlining the Departments   
+
+process of cloud    
+registration and    
+onboarding of b. To bring on board approx. 100-120   
+departments. departments 31.03.2016  
+
+b. Setup a monitoring    
+and reporting    
+mechanism    
+
+c. Define tariffs and    
+payment models for    
+services consumed    
+by departments    
+
+d. Define SLAs and    
+setup operational    
+guidelines   Unforeseen 
+
+90 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+   delays in 
+2. Cloud   evaluation and  
+
+Management   selection 
+Office (CMO):   process of 
+responsible for   agency/agencie
+preparation of   s for CMO 
+process documents,   
+policies, guidelines,   
+templates,   
+identification of   
+relevant standards   
+for GI cloud,   
+empanelment and a. Approval of proposal by NISG,  
+accreditation of Preparation, Approval of RFP by DeitY  
+cloud service and Publishing RFP for CMO.  31.07.2015 
+providers, trainings, b. Onboarding of selected  
+workshops and agency/agencies as CMO.  
+handholding support   
+for user departments   
+adopting cloud.  31.03.2016 
+
+a. Approval of   
+proposal submitted   
+by NISG for RFP   
+preparation.   
+
+b. Preparation of RFP   
+for selection of   
+CMO   
+Agency/Agencies.   
+
+c. Review and   
+Approval of RFP.   
+
+d. Bid Evaluation and   
+selection of   
+agency/agencies.   
+   
+
+91 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+3. eLocker: Envisaged   
+as a part of Digital   
+India vision,   
+eLocker is an   
+ecosystem with a. eLocker system launch and Pilot rollout  
+collection of b. National rollout  
+repositories and   
+gateways  for  
+issuers to upload the  
+documents in the 30.06.2015 
+digital repositories,  
+requesters to access 31.03.2016 
+the documents and a  
+digital locker space  
+for each resident to  
+access his/her  
+documents from the  
+repositories or  
+upload legacy  
+documents.  
+
+a. Planning and  
+implementation for  
+launch of eLocker  
+system. 
+
+b. Pilot 
+implementation. 
+
+c. National rollout 
+(based on proposal 
+submission by 
+CDAC or 
+evaluation and 
+selection of 
+implementation 
+agency through 
+
+92 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+RFP). 
+      Rapid Replication of    
+
+Applications    
+• Proposals on rapid Implementation of Rapid replication for 20 31.03.2016 The factors at 
+replication of 5 applications.   the State level 
+applications have been   which may lead 
+approved by DeitY.    to delay in the 
+The Applications are   execution of 
+e-Pass of CGG   the project are: 
+Andhra Pradesh, XLN   • Delay in 
+from NIC Gujarat, e-   Data 
+Hospital from NIC   Digitization by 
+Tripura, Meeseva   Jharkhand.  
+from DIT Andhra  • Delay in 
+Pradesh, and HRMS  Data 
+from NIC, Himachal  Digitization by 
+Pradesh.   Jharkhand  
+• 3 applications,   
+namely, XLN, HRMS • Frequent 
+and e Hospital have changes of 
+been productized and requirements 
+work is in full swing by seeker 
+for customisation and States may 
+productisation of delay 
+remaining applications implementatio
+by the owner States as n 
+per the requirements • Delay may 
+of the seeker States.  happen due to 
+• In order to provide the readiness 
+efficient delivery of of the seeker  
+services, the States in 
+applications are integration of 
+envisaged to be hosted components. 
+on Cloud at a later 
+
+93 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+stage. 
+       Awareness &    
+
+Communications    
+1. Rural Outreach To spread awareness at grassroot level 31.03.2016 
+Programme for 3000 covering population of approx 2 lakh  
+CSCs. citizens.   
+   
+   
+   
+ To spread mass awareness through  
+2. Mass media Electronic Media 31.03.2016 
+
+campaign   
+(TVC/Radio   
+Sponsored   
+programme/TV   
+Series) for brand   
+building.   
+
+ TV Series to be on   
+air on DD National,   
+DD Bharati & DD   
+Urdu.    
+
+ TVC translation   
+and broadcast.   
+
+ Radio Sponsored  31.01.2015 
+Program being   
+produced by NFDC.    
+
+   
+3. National   
+Conference on e-Gov  31.03.2016 
+
+in partnership with   
+DARP&G.   
+   
+4. University level   
+workshops-   
+
+94 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+University of   
+Hyderabad, Calcutta   
+University, Himachal  31.03.2016 
+Pradesh University  
+and Central  
+University of Jammu.  
+ 
+5. 
+Exhibitions/Seminars 
+by external agencies  
+(a) DeitY/ NeGD 
+supported & 
+participated in 3 
+exhibitions 
+(b)Institutional/Logo/ 
+Financial  support 
+given to 9 agencies 
+for  organization of 
+national & 
+international 
+conference/seminars/ 
+workshops. 
+
+      e-Pramaan    
+   
+For Level 3& 4 For Citizens:   
+ Development and  Single Window Access.  
+
+Implementation of  Secure Communication.  
+Service / Module  Strong Authentication.  
+for Integration.  Mutual Authentication for websites.  
+
+ Testing and  Digital Signing of documents on Aadhaar  
+deployment based e-KYC.   
+(including STQC   
+Certification). For Departments:  
+
+ Guidelines for e-  Saving cost, time and other resources.  
+
+95 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Pramaan integration   Obviates the need of departments being  
+ Fraud AUA  
+
+Management for        P  r o  vide ASA services.  
+e-Pramaan and  Centralized AUA/ASA service – so  
+ASA. implementation issues, reporting, fraud  
+
+ Awareness monitoring etc will be handled at one  
+programmes for place.  
+Government  Authentication as a Service.  
+Agencies &  Based on well accepted industry  
+Citizens. standards and protocols.  
+
+ Integration of e-  Service can go for customized  
+Pramaan and ASA authentication chaining.  
+services with  
+Government  
+Departments.  
+
+ Data Centre and  
+
+Disaster Recovery  
+
+set up for e-  
+
+Pramaan. 31.03.2016 
+
+ Development of e-
+Sign Service. 
+
+ Operation and 
+Maintenance of e-
+Pramaan and ASA 
+services. 
+
+ 
+Deliverables: 
+• Launch of Level 3 
+and 4 Authentications 
+as a Service. 
+• Development of 
+API's for Level 3 and 
+4 for integration of 
+the authentication 
+
+96 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+components with 
+Government 
+applications. 
+• Web interface for 
+departments and users 
+to enlist and register 
+respectively on e-
+Pramaan for Level 3 
+and 4. 
+• On Boarding of 5 
+departments to avail 
+C-DAC's ASA 
+services. 
+• Integration with 2 
+Departments to avail 
+e-Pramaan Services.  
+• 2 Awareness 
+Programmes for 
+Government agencies. 
+• PoC on Fraud 
+Management. 
+• National Rollout of 
+e-Sign service. 
+
+      Capacity Building    
+Scheme  The Capacity Building Scheme Phase II 31.03.2015 • Difficulty in 
+• The CBMC will be implemented after completion of  recruiting 
+facilitated the existing scheme in January 2015.   persons with 
+deployment of 261  requisite skill 
+professionals in 36  Approval of Project for setting up of for                     sets due to 
+States & UTs and 8 e-Governance Academy.  limited 
+orientation training 31.03.2015 capacities in 
+programmes for them.   Existing trainings to be continued, to  market and in 
+• Various training cover officers at all levels and new  Government. 
+programs, workshops    
+
+97 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+and meets have been programmes to be introduced. 31.03.2016 • Recruitment 
+regularly conducted  & Training 
+under Capacity  Training programmes through e-learning  Programmes 
+Building scheme e.g.  mode to be carried forward on a larger  require active 
+(a) 32 Leadership scale.  participation 
+Meets for 31.03.2016 from the 
+Ministers/MLAs and  Train the Ttrainer programs to be  States/UTs.  
+senior government conducted.    
+officials have been  • Identification 
+
+ Localization & Customization of 
+conducted covering  of the right 
+
+trainings content to be done. 
+1787 political and 31.01.2016 persons by the 
+policy level officials • A learning management system to be  State/UT and 
+(b) Specialized developed and deployed.  relieving them 
+Training for e-  31.01.2016 for e-
+Governance • A Knowledge Management System to be  Governance 
+Programme (STeP) of developed and deployed.   trainings. 
+courses in e-  
+Governance 31.03.2016 
+specifically in the  
+areas like government  
+process reengineering,  
+business models & 31.03.2016 
+PPP, project  
+management,  
+regulatory framework  
+for e-Governance, 
+technology 
+management etc. Till 
+date 287 training 
+programs have been 
+conducted covering 
+8254 participants 
+across 36 States/UTs 
+c. Thematic 
+
+98 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Workshops to share 
+best practices and to 
+create a platform for 
+cross-learning. NeGD 
+has also conducted 5 
+domain specific 
+thematic workshops 
+namely capacity 
+building & change 
+management, 
+technology 
+management, RFP 
+toolkit, Detailed 
+Project Report (DPR) 
+preparation & 
+evaluation and Cyber 
+Security.  
+d. Chief Information 
+Officers (CIO) 
+program for Chief 
+Information Officers 
+from central line 
+ministries and States. 
+Eight training 
+programmes were 
+approved by DeitY. In 
+FY 2014-15, 4 
+programs have been 
+conducted covering 81 
+participants from 
+central line ministries 
+and States.  
+• A Knowledge 
+Management 
+
+99 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+collaboration portal 
+with an active 
+community of more 
+than 1100 members is 
+currently being 
+managed at 
+www.mynegp.com. It 
+is an active forum for 
+discussions, 
+information sharing 
+and announcements 
+and is engaging the 
+community of SeMTs, 
+e-Governance 
+practitioners 
+(government officers) 
+and NeGD employees.  
+• CB scheme phase-II 
+is under approval. 
+
+      World Bank assisted    
+“India: e-Delivery of  DeitY proposes to use this support for   
+Public Services” funding various e-governance initiatives of   
+Project  GoI and States/UTs in the broad areas of  Rs. 100 
+• A total of 44 projects policies, human resources, technology, crore may be Following risks  
+with a total outlay of project development and projects.  released for have been 
+Rs. 706.38 crore have some of the envisaged:  
+been considered under  6 more Performance Review Steering approved 
+e-Bharat scheme for Groups (PRSGs) for 44 approved projects. projects by (a) Delayed 
+funding assistance.  end of March response of 
+• A total of 39 projects  Facilitating approval of 5 projects.  2015. State on 
+amounting to Rs.  
+484.37 crore have  queries/ 
+
+Release of funds for 11 projects. 
+ document sent 
+
+been approved till 
+  
+
+Monitoring of approved projects. by DeitY. 
+date. Funds for 33 31.03.2016 
+
+100 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+projects have been   (b) Delay in 
+released to the  approval 
+implementing  process at 
+agencies in various    DeitY. 
+States/UTs till date.  31.03.2016 
+  (c) Delay in 
+In addition to above,  getting NoC 
+• DeitY has identified 31.03.2016 from concerned 
+some projects which  Ministry. 
+may be considered as   
+national initiatives as 31.03.2016 (d) Delay in 
+they are cross cutting  Utilization 
+in nature such as Certificates for 
+Project for Election approved 
+Commission of India, projects. 
+Integrated Dairy 
+Management System 
+of Tamil Nadu and e-
+Legislature project for 
+Andhra Pradesh & 
+Himachal Pradesh. 
+• DeitY has also 
+identified projects 
+tjhat may be 
+considered as pilot 
+projects for national 
+Mission Mode 
+Projects in the 
+respective domains, 
+namely, e-HMS & 
+Supply Chain 
+Management for Drug 
+warehouse, Andhra 
+Pradesh and e-Gov 
+
+101 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+initiatives for 
+Education 
+Department, Himachal 
+Pradesh. 
+• DeitY has approved 
+6 projects under rapid 
+replication initiative, 
+namely, two for 
+ePASS, XLN, 
+eHospital, eHRMS, 
+Mee Seva. 
+• Some projects have 
+been identified to be 
+developed as products 
+that will be made 
+available on the e-Gov 
+Appstore for 
+implementation in 
+other States. These 
+projects are: 
+  (a) Integrated 
+Weavers Management 
+System (IWMS), 
+Tamil Nadu. 
+  (b)Mobile-Based 
+Services for 
+Department of 
+Tourism, Goa. 
+  (c) Integrated Dairy 
+Management System 
+of Tamil Nadu. 
+  (d) e-Legislature 
+project for Andhra 
+Pradesh & Himachal 
+
+102 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Pradesh. 
+                    eSangam (Formerly    
+
+National Service   
+Delivery Gateway   
+(NSDG)) 1. Integration with various e-Governance Readiness of 
+eSangam is a applications in order to bring more the 
+middleware services onboard eSangam. Departments 
+infrastructure acting 2. eSangam II : Technical infrastructure for the 
+as a standards based and functionality enhancement is interoperability 
+routing and message proposed .  and data 
+switch, de-linking sharing is a 
+backend departments likely risk 
+from front-end service factor. 
+access providers. It 
+facilitates standards 
+based interoperability 
+and integration to 
+existing and new e-
+governance 
+applications.  
+
+      Mobile Seva  (Mobile    
+Governance)   
+Initiative  To integrate Government departments and Delays could 
+Mobile Seva has been agencies at central, state and local levels occur in 
+developed by DeitY as with the Mobile Seva platform. identification 
+the core infrastructure of mobile 
+for all Government  Enhancement in number of services based public 
+Departments and available to citizens and businesses over services by the 
+agencies in the Pull SMS. Central and 
+country for enabling State 
+the availability of  Increase in number of live m-apps on Government 
+public services Mobile Seva AppStore. departments 
+through mobile and agencies, 
+devices. Mobile Seva  To ensure seamless interoperability of in developing 
+
+103 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+enables the integration services and implementation of short and suitable 
+of the mobile platform long codes for public services across applications for 
+with the common e- multiple service providers.  them, and in 
+Governance integrating 
+infrastructure  them with the 
+consisting of State MSDG. 
+Data Centres (SDCs), 
+State Wide Area 
+Networks (SWANs) 
+and State and National 
+Service Delivery 
+Gateways 
+(SSDG/NSDG). It 
+enables a Government 
+department to 
+integrate both web and 
+mobile based services 
+seamlessly and 
+enhances the access to 
+electronic services 
+tremendously due to 
+the very high 
+penetration of mobile 
+phones, especially in 
+rural areas. It provides 
+all possible mobile 
+based channels for 
+delivering services, 
+such as SMS, USSD, 
+IVRS and mobile 
+applications (apps). 
+Availability of 
+government-wide 
+shared infrastructure 
+
+104 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+and services enable 
+rapid development 
+and reduced costs for 
+the departments in 
+rolling out electronic 
+services. 
+
+      Localization Projects    
+Management   
+Framework  28.02.2015  Extent of 
+ Surface localization of 12 URLs of 8  translation 
+
+st
+ To provide surface different MMPs was completed till 31   using surface 
+localization to MMPs December, 2014 in 6 languages (Hindi,  localization 
+- Surface localization Bangla, Gujarati, Malayalam, Marathi and  plug-across 
+plug-in for end-user Punjabi.)   different 
+as well as a The remaining 3 URLS out of the 15 are to  websites do 
+translator‟s plug-in be completed.  not have a 
+for improving   uniform 
+translation by the   pattern. 
+MMP completed and   
+made available on the    Various 
+LPMF portal  challenges 
+
+ 
+(www.localization.go  faced during 
+v.in)   translating pdf 
+
+ Development of an  documents, 
+
+online framework for   such as 
+
+localization of  scanned pdfs, 
+
+websites and   retention of 
+
+applications under  format of 
+
+MMPs.   original pdf 
+
+ Gap analysis to  after 
+ 
+
+evolve localization  translation, etc. 
+
+best practices &   
+guidelines.  
+
+ Development of  
+
+105 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+standard interfaces for   
+localization tools,  
+transliteration and   
+machine aided  
+
+ 
+translation, etc. - The  
+translator‟s plug-in To conduct 2 more workshops.  
+uses TDIL‟s Machine  
+Translation systems  
+for spewing out 31.03.2015 
+suggestions for 
+translation of the 
+given word/sentence. 
+ To leverage TDIL 
+research outcomes. 
+Assist MMPs in 
+designing RFPs to 
+include specifications 
+related to localization 
+standards & best 
+practices - Seven RFP 
+documents received 
+for vetting were 
+audited with respect to  
+localization 
+specifications & 
+standards. 
+  Training to system 
+integrators & 
+application 
+developers on 
+localization of MMP 
+web portals & 
+applications - 8 
+training and 
+
+106 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+workshops have been 
+conducted for MMPs, 
+system integrators and 
+developers till 
+31.12.2014. 
+
+      Electronic    
+Transactions    
+Aggregation and    
+Analysis Layer (e-    
+Taal)  Approval of e-Taal 2.0 31.03.2015 Efforts have 
+   been made by 
+e-Taal is a web portal   DeitY to build 
+developed by NIC for   web services 
+aggregation and Development of e-Taal 2.0 31.03.2016 of States for 
+analysis of e-   various 
+Transaction statistics  applications 
+of Central and State with e-Taal. 
+level e-governance  
+projects, including 
+Mission Mode 
+Projects. It receives e-
+transaction statistics 
+from web based 
+applications 
+periodically on near 
+real time basis and 
+presents status on 
+actual utilization of 
+various applications 
+running at various 
+locations. It also 
+presents a quick 
+analysis of 
+transactions counts in 
+
+107 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+a tabular form as well 
+as a graphical form to 
+give a quick view of 
+the category and 
+number of 
+transactions done 
+through e-governance 
+projects. e-Taal 
+provides visibility for 
+the national / state 
+level e-governance  
+services. 
+ 
+
+      Programme on    
+enabling all schools   
+with virtual   
+classrooms   
+ Implementation of virtual classrooms in 31.03.2016 
+Government has 3500 schools and 50 DIETs.  
+undertaken a new  
+initiative on “Enabling  
+all schools with  
+Virtual Classrooms”  
+as learning support  
+services including  
+information and  
+communication 
+technology (ICT) 
+enabled training, 
+teaching and 
+assessment services. 
+The funds earmarked 
+for the FY 2014-15 is 
+Rs. 100 crore for 
+
+108 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+implementation for 
+the pilot States of 
+Himachal Pradesh, 
+Gujarat, Rajasthan, 
+Tamil Nadu and 
+Tripura. 
+
+      Digital India    
+Programme   
+ (i) e-Kranti: Based on the experience with  
+Digital India is an National e-Governance Plan (NeGP), a Approval of e-
+umbrella programme new program, namely,  e-Kranti has been Kranti by 
+to prepare India for a conceptualized, designed and initiated 31.03.2015 
+knowledge based which is qualitatively different from  
+transformation. This NeGP but builds on experiences gained  
+programme will pull over the last seven years and logically  
+together many founded on SWOT analysis of NeGP  
+existing schemes. program. Various institutions &  
+These schemes will be instruments of e-Kranti are National e-  
+restructured and re- Governance Academy, e-Governance  
+focused and will be Knowledge Portal, create an e-  
+implemented in a Governance Impact Index and effective  
+synchronized manner. use of social media. The project  
+The programme has envisages providing new portfolio of  
+been envisaged to be services, fast-track approval procedures  
+coordinated by the and GPR to be made mandatory in each  
+DeitY and MMP for above success.  
+implemented by the   
+entire Government. (ii) CSC 2.0: CSC 2.0 project aims to  
+Digital India aims to operationalize CSC Network to 2.5 lakh  
+provide the much Gram Panchayats. The project ensures  
+needed thrust to the universal digital inclusion:  non-  
+nine pillars of growth discriminatory and equitable access to rural  
+areas, viz., (i) citizens of India.  
+Broadband Highways   
+
+109 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+(ii) Universal Access (iii) NII: National Information  
+to Mobile Infrastructure (NII) has been envisaged to  
+Connectivity (iii) create a unified e-Governance  
+Public Internet Access infrastructure by integrating existing ICT Approval of 
+Programme (iv) e- infrastructure like SWAN, SDC, NICNET, CSC 2.0 by 
+Governance – NSDG, SSDG, MSDG, infrastructure 31.03.2015 
+Reforming under MMPs/States and to leverage NKN,  
+Government through NOFN/GUN and SWAN.   
+Technology  (v) e-  
+Kranti - Electronic  
+Delivery of Services  
+(vi) Information for  
+All   (vii)  Electronics  
+Manufacturing –  
+Target NET ZERO  
+Imports  (viii)  IT for Approval of 
+Jobs   and   (ix) Early NII by 
+Harvest Programmes. 31.03.2015 
+
+ 
+ 
+ 
+
+      Good Governance    
+and Best Practices   
+Scheme   
+ Approval of proposals sent by various 31.03.2016 
+A number of eGov Central /State Government Departments.  
+applications have been   
+developed and are Providing technical and financial assistance  
+delivering government for the project. 31.03.2016 
+services to citizens in  
+their localities but  
+these applications are   
+not replicated across 
+the States /UTs. The 
+
+110 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Good Governance and 
+Best Practices scheme 
+aims to replicate the 
+best practices of e-
+Governance and 
+successful eGov 
+applications. Also, the 
+Departments have 
+been encouraged to 
+come up with new 
+applications in 
+uncovered domains 
+under this scheme. 
+The States/UTs have 
+been requested to 
+formulate suitable 
+project proposals for 
+development of new 
+applications and 
+replication of 
+successful e-
+Governance 
+applications in various 
+domains. DeitY 
+provides technical and 
+financial assistance 
+for this initiative. 
+ 
+
+(iii Cyber Security   Security - 85.00 - Enabling Enablement and Verification of security  Ongoing.    
+) Policy,  improvement of the posture,   compliance and preparedness of Number of   
+
+(including 
+compliance & security posture of Government and critical sector cyber security 
+
+CERT-In, IT 
+assurance  organisations and organisations mock drills 
+
+Act) 
+ cyber space and  conducted at 
+ enhancement in the  national level 
+
+111 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+ability of IT systems  (1) and 
+ to resist cyber attacks   participation 
+
+  at 
+   international/ 
+
+  overseas level 
+   (1) 
+
+  
+ Number of 
+
+  
+organisations 
+
+  
+ enabled for  
+
+  
+security best 
+
+  
+ practices 
+
+  
+compliance 
+
+   
+and assurance 
+
+   
+(9) 
+
+   
+
+    
+
+   
+Completion of  
+
+ Cyber Security infrastructure / mechanisms 
+ Stage I 
+
+ for security threat early warning and 
+ implementatio
+
+ response to security threats 
+ n of  
+
+  
+ establishment 
+
+  
+ of (i) National 
+
+  
+Cyber Security Cyber Co-
+
+Initiatives for   
+Eco-system ordination 
+
+Implementation of  
+ Centre 
+
+National Cyber  
+ (NCCC) 
+
+Security Policy  
+ including site 
+
+  
+ preparation, 
+
+  
+ procurement 
+
+  
+ and creation 
+
+  
+ of manpower 
+
+  
+ resource  
+
+  
+    
+
+112 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+  Cyber Security infrastructure / mechanisms Completion of 
+  for detection of malware infected systems setting up  of 
+  and enabling users for disinfecting and Botnet 
+  securing systems Cleaning and 
+   Malware 
+   Analysis 
+   Centre and 
+   pilot 
+   operations  
+   
+
+ 
+   
+   Awareness and training programmes to  Ongoing 
+  facilitate information sharing to deal 
+
+Number of 
+  with crisis situations. 
+
+persons 
+   
+
+trained on 
+   
+
+specific topics 
+ Security  Trained  
+
+of cyber 
+awareness, skill manpower to  
+
+security (850 
+development and implement  
+
+persons) 
+training  techniques to  
+ secure IT   
+ infrastructure.      
+   
+    
+  Trained   
+ manpower to  
+ collect, analyse   
+
+ and process digital   
+ evidence.    
+    
+
+ Pre trained manpower Research and development of indigenous  Ongoing. 
+ will help in securing cyber security solutions, proof of concepts 
+ cyber space and check and prototypes and skilled manpower in Formulati
+
+ cyber crimes. areas of cyber security including   on  of 
+
+113 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+   proposals 
+   Crypto Analysis & Research with 
+ Security R&D  Development  Network & System  special 
+for indigenous /enhancement of Security focus on 
+skills and skills and - Mobile cryptanaly
+capabilities    expertise in areas  Monitoring & Forensics sis, 
+ of cyber security   Vulnerability assessment and  malware 
+  remediation through sponsored projects research, 
+  at recognized R&D organisations.   mobile 
+   security, 
+   cloud 
+   security,  
+   advanced 
+   cyber  
+   forensics 
+   and 
+   evaluation 
+   of 
+   proposals 
+   by 
+   Working 
+   Group  
+   and 
+   initiation 
+   of the 
+   projects 
+   (10) 
+    
+   Rapid response, resolution and Average time 
+  recovery taken to 
+   register, 
+   initiate action 
+   and provide 
+   initial 
+
+114 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+ Security  Enhancing the  response to a 
+incident – early security of  reported  
+warning and communications  security 
+response (CERT- and information  incident  (5 
+In) infrastructure in  hrs) 
+
+the country   
+% of incidents 
+
+  
+successfully 
+
+  
+handled out of 
+
+  
+total number 
+
+  
+of incidents 
+
+ 
+reported 
+
+ 
+(75%) 
+
+ 
+(iv Technology To undertake and - 30.00 - (i) Initiation of new Availability of  (i) Enhanced trained March 2017  
+) Development Support R&D Application Oriented manpower, (for i. to v) 
+
+Council projects for and Basic R&D (ii)Strengthening of R&D and Innovation  
+(including development of : Projects (30 ) ecosystem in the country, and 
+ITRA) (a) High (ii) Creation of Patents (iii) Indigenous technologies and product 
+ Performance based IPRs  development facilitation 
+
+computing (iii) R&D in the various thrust areas of IT 
+(HPC) Translations/ ToTs   
+ (iv) Launch of 
+(b)  IT in National 
+emerging areas Supercomputing 
+which includes Mission 
+Green IT, Digital (v) Continued support 
+Preservation, to ongoing projects 
+Perception towards further 
+Engineering, progress and 
+FOSS, completion. 
+Bioinformatics  
+ 
+(c)  Information 
+ Technology 
+
+115 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Research 
+Academy (ITRA) 
+ 
+
+  IT for     -  36 crore         National Mission on Enhancement of R&D infrastructure and July, 2015 NaMPET-II 
+ Industrial of - Power Electronics design capability in the area of power  has been 
+
+Applications ESDA Technology Phase II  Electronics Technology contributing to  initiated on 
+ Sub- (NaMPET II) design led Electronics hardware  2.1.2012 with 
+To strengthen Head of  Initiation of one new manufacturing in the country.  outlay of Rs. 
+local base for TDC exploratory/advance   49.89 crore for 
+R&D/application Budget d technology/   60 months 
+in Electronics & head demonstration/deplo  duration 
+IT in the field of proposed yment/ product   
+Industrial development sub   
+Electronics, projects   
+Agriculture and    
+related areas  Distribution of  
+ student awards for November, 
+ best projects in 2015 
+ power  
+ electronics/power  
+ system at  
+ B.Tech/M.Tech  
+ level  
+   
+  Holding of 3 Short-  
+ term Courses in April, 2015 
+
+different areas of July, 2015 
+Power Electronics October, 2015 
+
+  
+
+ Organization of  
+
+Third National  
+
+Workshop/Conferen November, 
+
+ce 2015 
+
+  
+
+116 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+ Completion of 7 sub  
+projects 1 sub project 
+
+May, 2015 
+1 sub project 
+
+July, 2015 
+2 sub projects 
+
+September, 
+2015 
+
+3 sub projects 
+October, 2015 
+
+      Transfer of Four technology transfers expected from December, All these 
+Technology in three projects. 2015 projects have 
+Automation System   been 
+Technology Centre completed. 
+(ASTeC), Intelligent  
+Transportation 
+ System (ITS) & 
+Application of 
+Electronics for 
+Agriculture & 
+Environment (e-
+AGREIN) 
+
+      Electronic Personal Maintenance and warranty support of the July, 2015 Completed. 
+Safety System (ePSS) ePSS system at Jaipur Police Control room.  Provided 
+
+Enhancement of Mobile Display Terminals warranty 
+in PCR vans at Jaipur. support for one 
+
+year 
+ 
+
+      Design & A dedicated user controlled prototype August, 2015 Project was 
+Development of system, with remote access, to control and  initiated on 
+continuous Flow monitor Ph, Electrical Conductivity and  31.7.2014 with 
+Hydrophonic System Temperature of Nutrient solution  outlay of Rs. 
+ Designing of control  91.15 Lakh for 
+
+System  24 months 
+
+117 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+  duration 
+ Initiation of January, 2016 
+
+experiments in Poly  
+House 
+
+      Design, Development Building of R&D capabilities in Robotics May, 2015 Project was 
+& Engineering of 28 field at an academic institution and  initiated on 
+DOF Autonomous demonstration of Autonomous Humanoid 29.3.2012 with 
+Humanoid Robot Robot in industrial applications outlay of Rs. 
+ Completion of 45.00 Lakhs 
+
+Humanoid project for 36 months 
+duration 
+
+      Advanced Demonstration of State-of-the-art June, 2015 Project was 
+Automation and automation technology in cement plant  initiated on 
+Process Optimization   28.10.2014 
+System for 1200 TPD   with outlay of 
+Malabar Cements   Rs. 145.18 
+Factory at Walayar,  Lakh for 18 
+Palakkad  months 
+
+ Development of  duration 
+Fuzzy Logic Decision  
+System for rotary kiln  
+and Cement Mill and  
+Mounting of field  
+equipments  
+  
+
+ System Configuration  
+ September, 
+
+ Field Trial of the 2015 
+optimized system at  
+Rotary Kiln January, 2016 
+
+ 
+      Design and Proto-model of Brix meter based on July, 2015 Project was 
+
+Development of a Boiling Point Elevation and microwave  initiated on 
+Compact Cost technology for conducting POC 8.7.2014 with 
+
+118 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+effective Brix Meter  outlay of Rs. 
+for Sugar Industry 49.08 Lakhs 
+
+ Completion of Brix for 12 months 
+Meter Project duration 
+
+      Development of Affordable indigenous technology for milk May, 2015 Project was 
+Electronic Milk analyser using Green technology having  initiated on 
+Analyser using potential for technology transfer to  8.10.2014 with 
+Green technology industry.  outlay of Rs. 
+
+ Preparation of first   65.232 Lakhs 
+prototype and field  for 18 months 
+trial  duration 
+  
+
+ Preparation of second October, 2015 
+prototype and field  
+trial  
+  
+
+ Dev. of engineered January, 2016 
+prototype & field trial  
+
+      Modelling, Signal Basic Research in the area of 2D Magnetic January, 2016 Project was 
+Processing and Recording with possibility of a patent.  initiated on 
+Coding for Two-  11.11.2014 
+Dimensional with outlay of 
+Magnetic Recording Rs. 47.3595 
+
+ Analysis report of 2-D Lakhs for 36 
+error correction codes months 
+with soft input duration 
+decoders   minimum  
+distance error events 
+of 2-D detector and  
+computation of power 
+spectrum of 2-D 
+modulation codes 
+
+      Design and Indigenous contemporary General Purpose August,  2015 Project was 
+Development of controller  with I/O modules which has  initiated on 
+
+119 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Universal Analog very vast connectivity and find application  19.6.2014 with 
+Input Module and in process industry like sugar, textile,  outlay of Rs. 
+HART Compatible cement, glass, steel etc  97.11 Lakh for 
+Input-Output  20 months 
+Modules  duration 
+
+ Design and   
+Development. of  
+Universal Analog I/P  
+module  
+  
+
+ Design and  
+Development. of 4-20 October, 2015 
+mA AI module with  
+HART  
+  
+
+ Design and  
+Development of 4-20 December, 
+mA AO module with 2015 
+HART  
+
+      Automation System Demonstration of Automation System July, 2015 Project was 
+for Kovur Sugar using indigenously developed ASTeC  initiated on 
+Factory, Nellore products for Sugar industry 17.6.2014 with 
+
+ Enhancement of outlay of Rs. 
+Controller 631.00 Lakh 
+
+for 24 months 
+duration 
+
+      Initiation of new Promote R&D for indigenous systems/ December, Working 
+projects in areas of technologies for industrial applications 2015 Group meeting 
+industrial is scheduled in 
+applications July, 2015 
+
+120 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+ R&D in Promotion of    i. Initiation of new Fostering Innovation &  IPR ecosystem in March 2016  
+Electronics  Innovation, IPR R&D Projects based ICT sector by way of providing facilitation  
+TDC and on Applied research   services, awareness   
+
+entrepreneurship   and Product creation , supporting incubation centres and  
+by nurturing development  nurturing startup companies  
+technology ii. IPR facilitation  
+startups and support to DeitY  
+protection of Societies and  
+Intellectual Grantee Institutions  
+Property Rights through filing of 10   
+
+Patents  
+  
+
+iii. SIPEIT-II to Twenty Five 
+support International 
+International Patent Patent will be 
+Protection in E&IT supported till  
+for MSMEs and March 2016 
+Technology 
+startups units. 
+
+ 
+
+iv. Creation of IPR Ten  IP 
+Awareness in awareness  
+
+E&IT sector workshops to 
+
+through IPR be supported 
+
+clinics/Seminar by March 
+ 
+
+2016 
+ 
+
+v. Continued Support  
+to ongoing projects 
+towards further 
+progress and 
+completion 
+
+      IPR facilitation Fostering IPR ecosystem in ICT sector by March 2016  
+support to DeitY way of providing facilitation services, 
+
+121 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Societies and Grantee awareness creation and development of 
+Institutions through requisite tools and databases. 
+filing of 125 IPRs  
+
+      SIPEIT-II to support  Twenty Five  
+International Patent International 
+Protection in E&IT Patent will be 
+for MSMEs and supported till  
+Technology startups March 2016 
+units. 
+
+      Creation of IPR  Ten  IP  
+Awareness in E&IT awareness  
+sector through workshops to 
+IPR clinics/Seminar. be supported 
+
+by March 
+2016. 
+
+(v) Convergence, To undertake  - 15.00 - Besides continuation The R&D will lead to establishing On an average  
+Communication, and support R&D of ongoing projects,  indigenous capability in emerging 6 to 7 projects 
+Broadband & projects for the initiation of around 30 technologies. in quarter are 
+Strategic development of projects in the  proposed to be 
+Electronics Convergence, following area: initiated. The 
+(CC&BT) Communications  projects are 
+
+and Broadband Next Generation generally of 1 
+Technologies Communication & to 3 years 
+
+Convergent duration. 
+technologies, SDN,  
+Cloud 
+Computing/Communi
+cation over Cellular 
+Network, Advanced 
+Networks and Mobile 
+Adhoc Network, LTE, 
+beyond 4G/5G, Big 
+Data analytics for 
+societal applications 
+
+122 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+& disaster 
+management, Green 
+Communication , 
+Internet of Things, 
+Cyber Physical 
+System ,Wireless 
+Sensor Networks,  
+Multilingual broadcast 
+applications, SoC 
+Technology,  
+Strategic Electronics, 
+Microwave and 
+Millimeter wave 
+sensor, THz wireless 
+System & EMI/EMC 
+application.  
+
+(vi Micro - To establish - 35.00 - Up to two It would enable enhancement of the March 2016 The outcome 
+) electronics & nanoelectronics  Nanoelectronics domain knowledge and research base in  and output 
+
+Nano- &  projects will be the area  projected are 
+technology microelectronic  initiated with  subject to 
+Development s base in the specific targets.  availability of 
+Programme country through   Plan 
+
+setting up of Up to two March 2016 Allocation. 
+centres of microelectronics 
+excellence, projects will be 
+technology initiated with 
+development & specific targets. 
+capacity 
+building 
+through 
+sponsored R&D 
+projects. 
+
+123 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+  To protect the - 1.0 Crore -  Registration of  Provide protection mechanism to the Continuous  Projected 
+Intellectual layout-design of a layout designs of semiconductor Process outcome 
+Property (IP) Semiconductor integrated circuits against infringement depends on 
+i.e. layout- Integrated Circuit. of IP of the same. the 
+design of a  Publication of e- application
+Semiconductor journal on s received. 
+Integrated monthly basis  The ability 
+Circuit to process 
+ the above 
+
+depends on 
+the 
+recruitment 
+of 
+permanent 
+manpower 
+
+(vii Technology The major - 20.00  New Projects    
+) Development objectives of the includes  Initiation of e-Bhasha To permeate localization in all possible e- Dec 2015 Project 
+
+for Indian programme are:  MMP Programme Gov services and also to connect the  Initiation  
+Languages    citizens to ICT through new and substantial   
+
+(1)  To develop  models of implementation and service   
+ 
+
+information  delivery.    
+processing tools     
+to facilitate     
+human machine     
+interaction in     
+Indian languages Development of Machine Translation System for Indian June 2015 Initiation of the 
+and to create and Indian Language to Language to English  for Judicial Domain   Project 
+access to English Machine    
+multilingual Translation System    
+knowledge for Judicial Domain    
+resources/content     
+. Development of Automatic development of Ontology for Dec 2015 Initiation of 
+(2) To promote ontology for Agricultural Domain  Project 
+
+124 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+collaborative Agriculture domain in    
+development of Indian languages for    
+futuristic E-Gov application    
+technologies     
+leading to     
+innovative Indian Languages Speech Corpora of 1000 speakers in 3 Dec 2015 Initiation of the 
+products and speech resources Indian Languages   Project 
+services. development for    
+ Speech Applications    
+     
+
+Multilingual Automatic Text summarization for Hindi Jan 2016 Project  being 
+automatic Text and Punjabi  finalized 
+Summarization    
+System for Hindi and    
+Punjabi Text using     
+Machine Learning    
+    
+E-IL Machine Development of Eng-Indian Language Dec 2015 Initiation of the 
+translation using Hindi Machine Translation in new approach  project 
+
+as interlingua    
+   
+
+ 
+   
+
+Conceptualization of 
+Focused area-wise suggestions & formulate March 2016 Conceptualizati
+
+next phase of 
+next steps  on of new 
+
+consortia projects for 
+  projects 
+
+development of next 
+   
+
+generation 
+   
+
+multilingual 
+   
+
+technologies and re-
+   
+
+engineering of 
+   
+
+systems 
+   
+
+ 
+   
+
+ 
+   
+
+ 
+   
+
+ 
+125 
+
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+    
+On-Going Projects    
+    
+Six Consortium Mode Enhancement of systems  Performance  of Sep 2015 Phase –II  
+projects –Phase –II in MT , OCR and OHWR and CLIA in Indian  consortia 
+the areas of Eng- Languages  projects are 
+Indian languages   being 
+Machine Translation ,   implemented 
+Indian Languages –    
+Indian Languages    
+Machine Translation ,    
+OCR , OHWR and    
+Cross-lingual    
+Information Access    
+(CLIA)  [ Systems    
+with enhanced    
+efficiency and more    
+languages pairs]    
+    
+    
+Text to Speech Enhancement of TTS System integrated Nov 2015 Project under 
+integrated with Screen with screen reader  in terms of System  implementation 
+reader for 12 Indian Performance and TTS for Mobile devices   
+Languages  and TTS    
+for 6 Indian    
+Languages for    
+Android based Mobile    
+System    
+    
+Dependency Indian Language Resources for NLP Dec  2015 Project under 
+Annotation for Indian Research  implementation 
+Languages    
+    
+      
+
+126 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Development of Alpha version of Virtual Keyboards for June 2015 Project under 
+Virtual Keyboard for Mobile and wireless devices in 14 Indian  implementation 
+
+Indian Languages Languages    
+   
+
+ 
+   
+
+Development of 
+Annotated  corpora of 100,000 sentences Sep 2015 Project under 
+
+annotated  corpora for 
+each for 17 Indian Languages  implementation 
+
+Indian Languages 
+   
+
+ 
+   
+
+Development of 
+Word-Net for 20,000 synsets each for 4 June 2015 Project under 
+
+Dravidian Word-Net 
+South Indian Languages   implementation 
+
+South Indian 
+   
+
+Languages  
+   
+
+ 
+   
+
+Development  of 
+Alpha version  of Prosodically guided Sep 2015 Project  under 
+
+Prosodically guided 
+Phonetic Engine and Phonetic search  implementation 
+
+Phonetic Engine and 
+engine in 11 Indian Languages   
+
+Phonetic search 
+   
+
+engine in Indian 
+   
+
+Languages 
+   
+
+ 
+   
+
+Development of 
+PLS Data of 200000 words for 5 Indian June 2015 Project under 
+
+Pronunciation Lexicon 
+Languages  implementation 
+
+Standards in 5 Indian 
+   
+
+Languages as per 
+   
+
+W3C Standards 
+   
+
+ 
+   
+
+ 
+   
+
+Stake holders 
+Web Internationalization , Standardization Aug 2015 Ongoing 
+
+consultation and 
+enable Web in 22 Indian Languages  Standardization 
+
+Validation of the 
+Activity. 
+
+following :  
+Consolidation of 
+inputs for 
+internationalization in 
+
+127 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+W3C standards 
+namely CSS, PLS, 
+SSML X-forms,  
+Mobile Web,  
+XHTML and E-Gov 
+Linked Data under 
+W3C India initiative 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+(viiR&D in Medical To promote - 6.00 - Completion of Indigenous Technology for high energy December Unforeseen 
+i) electronics & development of  development Dual Linac for cancer treatment 2015 delay due to 
+
+Health medical photon and Multiple   testing and 
+Informatics electronic electron energy Linear   reworking of 
+
+equipment, Accelerator (LINAC)   critical 
+rehabilitation machine at SAMEER,   components 
+devices and Mumbai.   like Linac tube 
+Health    beam bending 
+Informatics    system. 
+Systems.     
+
+Deployment of two Creation of facility for cancer treatment at December Commissioning 
+6MV Linear two hospitals 2015 of the LINAC 
+Accelerator machines   machine is 
+at hospitals for cancer   linked with site 
+treatment.   preparation at 
+   hospitals and 
+   approval by 
+   AERB. 
+    
+
+128 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Initiation of new R&D Launching of new projects in identified March 2016 ….. 
+projects in the area of thrust areas  
+Medical Electronics & 
+Health Informatics 
+areas 
+
+(ix Promotion of To promote - 5.00 268.19 This program is for  On Continual STPI is 
+ 
+
+)(a IT/ITeS exports of promotion of basis having 53 
+) Industry electronics and exports and provides  centers across 
+
+(Formally STPI IT facility to Indian the country 
+& EHTP) small and medium and as on 
+
+organizations in 31.12.2014, 
+export promotion over 3,300 
+events in the units are 
+software and operating 
+electronics sectors.  under STP 
+
+scheme and 
+over 80 units 
+are operating 
+under EHTP 
+scheme.   
+
+   STPI IR for financial year 2015-16 (projected)     – Rs. 245.76 crores  
+ STPI EBR for financial year 2015-16 (projected)  – Rs. 621.60 crores 
+
+(ix Promotion of Promotion of - 69.00 - (a) To take further Consortia have indicated that the FABs i.  April 2015  Cabinet has 
+) Electronics / IT Electronics action for Setting up may take between 24 and 36 months for  approved 
+
+Hardware Mfg. Hardware of semiconductor commencing commercial operations from ii.  July, 2015 setting up of 
+Manufacturing in wafar fabs, viz:- ground breaking.  two 
+the country.  The setting up of FAB facilities is a critical iii. August semiconductor 
+
+i. Engagement of pillar required to promote Electronics 2015 wafer 
+consulting firm System Design and Manufacturing in  fabrications 
+for third party  India. Once established, it will stimulate  iv. October facilities in 
+appraisal of the flow of capital and technology, create 2015 India with the 
+DPRs.  employment opportunities, help higher  combined 
+
+129 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+ value addition in the electronic products project outlay 
+ii. Appraisal of manufactured in India, reduce dependence of Rs. 65000/- 
+
+DPRs. on imports, and lead to innovation. crore.  The 
+  letters of Intent 
+
+iii. Issuance of have already 
+Letters of been issued and 
+Commitment consortia‟s  
+after  have been 
+ asked to submit 
+
+iv. Execution of DPR and take 
+final necessary 
+agreements action for 
+after exhibiting  
+Demonstration financial 
+of commitment to 
+Commitment the project.   
+by each  
+consortium. The deliverable 
+
+is subject to the 
+Consortia‟s 
+taking requisite 
+action and 
+compliance 
+thereof in 
+response to 
+Letters of 
+Intent and 
+further 
+discharge of 
+requisite 
+responsibilities/
+role at their 
+end.  
+
+130 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+      (b)   To take action These would encourage investment in March 2016  The 
+for review and electronics/ IT hardware manufacturing deliverable is 
+extension of Policy sector and also provide employment subject to 
+beyond July 2015; to opportunities in the Country. requisite 
+attract investment approval of 
+from appx. 25 units review and 
+or investment extension 
+proposals of Rs. beyond July 
+8000 crore  under 2016. Also, it 
+Modified Special is subject to the 
+Package Scheme ( response of 
+M-SIPS) on review Industry to the 
+& extension of Scheme and 
+policy and  global 
+disbursement of economic and 
+incentives to  the market 
+approved applicants. scenario. 
+
+Further, the 
+applicants are 
+required to 
+undertake 
+conforming 
+action as called 
+for. The 
+disbursement 
+of subsidy to 
+the applicants 
+will depend on 
+their attaining 
+financial 
+closure, the 
+NPV of 
+investment 
+exceeding the 
+
+131 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+threshold value 
+and other 
+conditions 
+including 
+furnishing of 
+requisite 
+information by 
+the applicants 
+and 
+recommendatio
+ns of Appraisal 
+Committee and 
+requisite 
+approvals. 
+
+      (c) The “Electronics This would lead to circulation of safe March 2016  The action 
+and Information electronics products in the country.  concerns a 
+Technology Goods  number of 
+(Requirements for Govt. 
+Compulsory Departments 
+Registration) Order, particularly 
+2012” had been Department of 
+notified through the Consumer 
+Gazette of India on Affairs; Bureau 
+03 Oct. 2012 under of Indian 
+the provision of Standards and 
+compulsory response of the 
+Registration Scheme Industry.   
+of BIS Act, 1986. Further, the 
+This order becomes activity needs 
+
+rd
+effective from 03  to be supported 
+July 2013. To take by a 
+action for mechanism by 
+conducting  creation of 
+awareness & posts, response 
+
+132 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+communication of the 
+campaign; Portal stakeholders 
+management; etc. Ministry of 
+Support for labs ; Finance is yet 
+Sampling  & to sanction the 
+collection Agency ; creation of 
+Governance regular post for 
+mechanism and Up- this activity, 
+gradation of which at 
+standards & present is being 
+participation in run with the 
+meetings. assistance of 
+
+Consultants. 
+      (d)   To take action These would encourage promotion of March 2016  The 
+
+for R&D/Innovation by inducing investment in implementation 
+operationalisation of electronics/ IT hardware manufacturing of the proposal 
+the policy of sector and also provide employment would depend 
+“Electronics opportunities in the Country.  upon the 
+Development            response of 
+Fund” (EDF) for stakeholders. 
+promotion of 
+Innovation, R&D, 
+Indian IPR ,which 
+was approved on 10-
+12-2014 by Cabinet  
+and notified on 6-1-
+2015.    Also   to 
+take action on the 
+individual proposals 
+for creation of funds 
+and to identify the 
+financial institution 
+to house the EDF.  
+
+133 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+      (e) To take further  These would encourage investment  in March 2016 The deliverable 
+action for electronics/ IT hardware manufacturing is subject to the 
+implementation of  sector and also provide employment response from 
+Electronics opportunities in the Country. stakeholders on 
+Manufacturing this 
+Clusters (EMC) promotional 
+Scheme, which has scheme and 
+been approved by also depending 
+the Cabinet and upon the 
+notified on requisite 
+22.10.2012  such approvals and 
+as:- clearances 
+ from   various 
+ To process initial authorities. 
+
+applications for 
+Greenfield 
+clusters and to 
+accord in-
+principle 
+approval to five 
+Greenfield 
+clusters.  
+ 
+
+ To release grant 
+in aid to final 
+approved EMCs 
+on fulfillments of 
+requisite 
+parameters.  
+
+      (f)  To take requisite It may lead to development of 50 March 2016   Depending 
+action on the entrepreneurs with various indigenous upon the views/ 
+implementation of ESDM products and IPs over the period of response  of 
+the project   of five years. concerned 
+Electropreneur Park Govt. 
+
+134 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+being implemented Departments 
+by STPI/DU along- and other 
+with IESA, by stakeholders  
+conducting the involved in the 
+PRSG meetings and process. The 
+release of grant in requisite action 
+aid. would be 
+
+taken. 
+      (g)  To take requisite It may lead to development of 40 March 2016   Depending 
+
+action on the entrepreneurs with various indigenous upon the views/ 
+implementation of products in the field of medical electronics response  of 
+the project regarding and IPs over the period of five years. concerned 
+Incubation Centre at Govt. 
+IIT-Patna by Departments 
+conducting the and other 
+PRSG meetings and stakeholders  
+release of grant-in- involved in the 
+aid. process. The 
+
+requisite action 
+would be 
+taken. 
+
+      (h)  To take It may lead to development of 50 March 2016   Depending 
+necessary action for entrepreneurs with various indigenous  upon the views/ 
+processing and ESDM products and IPs over the period of  response  of 
+obtaining  approval five years.  concerned 
+on the   Govt. 
+recommendation of   Departments 
+Working Group on   and other 
+Development of   stakeholders  
+Innovation and IP in   involved in the 
+ESDM sector   process. The 
+regarding setting up   requisite action 
+of Incubation Centre   would be 
+by IIITM-K at  taken. 
+
+135 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Kochi, Kerala and  
+implementation of 
+the project.  
+ 
+
+       (i)  To take further  Conditional Access systems (CAS) are November  Depending 
+action for highly proprietary and dominated by few 2015 upon the views/ 
+development  and global companies, which is a major response of 
+implementation of impediment in design and development of concerned 
+Indian CAS as it is domestic STBs.  authorities and 
+expected to be built,  other 
+tested and be ready Developed Indian CAS will be integrated stakeholders  
+for integration and for at least 5 operators for at least 250,000 involved in the 
+deployment by end users. Indian CAS would be made process. The 
+November, 2015. available to domestic vendor‟s @USD 0.5 requisite action 
+
+for a period of 3 years as against current would be 
+market value of nearly USD 2 or more per taken. 
+STB. Even after expiry of the agreement, 
+the developer will always make license 
+available to operators and domestic 
+manufacturers of Head-end and STBs at 
+commercial rate. 
+
+      (j)  To take further  These would encourage promotion of March 2016  Depending 
+action  for R&D/Innovation by inducing investment in upon the views/ 
+implementation of electronics/ IT hardware manufacturing response of 
+the  Project for sector and also provide employment concerned 
+funding and support opportunities in the Country.  authorities and 
+to Industry and  other 
+Academic stakeholders 
+Institutions for doing involved in the 
+collaborative process. The 
+research to be requisite action 
+implemented by would be 
+Global Innovation taken. 
+and Technology 
+
+136 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+Alliance (GITA), 
+which includes 
+obtaining approval 
+of Terms & 
+Conditions for 
+collaborative Grant-
+in-aid(as followed 
+by DST) etc. 
+
+      (k)  To take action These would encourage promotion of March 2016  Depending 
+for implementation R&D/Innovation by inducing investment in upon the views/ 
+of the Project electronics/ IT hardware manufacturing response of 
+on “Industry sector and also provide employment concerned 
+Innovation opportunities in the Country.  authorities and 
+Programme on  other 
+Medical Electronics stakeholders 
+[IIPME]” being involved in the 
+implemented by process. The 
+Biotechnology requisite action 
+Industry Research would be 
+Assistance Council taken. 
+(BIRAC). 
+ 
+
+      (l) To take action for These would provide encouragement and March 2016  Depending 
+implementation of motivation in electronics/ IT hardware upon the views/ 
+scheme for National manufacturing sector and also provide response of 
+Awards in ESDM employment opportunities in the Country. concerned 
+for  recognizing  the authorities and 
+achievements of other 
+successful industry stakeholders 
+in the ESDM sector ; involved in the 
+to motivate the process. The 
+entrepreneurs in the requisite action 
+sector and to would be 
+encourage new taken. 
+
+137 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+investment and 
+innovation in the 
+sector. 
+
+      (m) To take action to These would encourage investment in March 2016 This is 
+sort out tariff related electronics/ IT hardware manufacturing dependent 
+issues to promote sector and also provide employment upon the 
+ESDM. opportunities in the Country. response of 
+
+various Govt. 
+Departments 
+and authorities 
+particularly 
+Ministry of 
+Finance and 
+Ministry of 
+Commerce and 
+Industry.  
+
+      (n) To take further These would encourage promotion of March 2016  Depending 
+action for R&D/Innovation by inducing investment in upon the views/ 
+implementation and electronics/ IT hardware manufacturing response of 
+operationalisation  sector and also provide employment concerned 
+of the project for opportunities in the Country.  authorities 
+setting up of  particularly 
+National Centre for IIT-K and other 
+Large Area stakeholders 
+Electronics, which involved in the 
+has been approved process. The 
+
+st
+and 1  instalment of requisite action 
+grant-in-aid would be 
+released,   as Joint taken. 
+Industry/academic 
+effort at IIT K to 
+promote cutting 
+edge research in the 
+emerging area. The 
+
+138 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+steps involves 
+laboratory space 
+development; 
+recruitment; 
+progress review; 
+research 
+programme/collabor
+ative activity etc. 
+
+      (o)  To take action These would encourage promotion of March 2016 Depending 
+for setting up of  R&D/Innovation by inducing investment in upon the views/ 
+National Centre of electronics/ IT hardware manufacturing response of 
+Excellence  in sector and also provide employment concerned 
+Technology for opportunities in the Country.  authorities 
+Internal  particularly 
+Security(NCETIS) IIT-B and other 
+to  develop state-of- stakeholders 
+art-technologies, involved in the 
+vital to our security process. The 
+agencies at IIT requisite action 
+Bombay. The project would be 
+has been appraised taken. 
+and further action 
+would involve 
+obtaining requisite 
+approvals; execution 
+of MoU; release of 
+grants; initiation of 
+implementation of 
+project; review etc. 
+
+      (p)  To take action These would encourage investment in March 2016 This is 
+for formulation of electronics/ IT hardware manufacturing dependent 
+policy to promote sector and also provide employment upon the 
+the fabless chip opportunities in the Country. requisite 
+design, embedded approvals and 
+
+139 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+software and board response of 
+design industry in various Govt. 
+India by providing Departments. 
+benefits and 
+obtaining  the 
+approval after the  
+circulation of  DCN  
+etc. 
+
+      (q)  To take action It will enable  taking of  concrete action on May 2015 Depending 
+for preparation of Setting up of Centre of Excellence for upon the views/ 
+DPR in coordination Micro-Nano Systems response of 
+with IISC, concerned 
+Bangalore for authorities and 
+establishing Centre other 
+of Excellence for stakeholders 
+Micro-Nano involved in the 
+Systems at IISC, process. The 
+Bangalore. requisite action 
+
+would be 
+taken. 
+
+      (r) To take action for These would encourage investment in  This is 
+bringing out policy electronics/ IT hardware manufacturing dependent 
+for Mega Electronics sector and also provide employment upon the 
+System Design and opportunities in the Country. requisite 
+Manufacturing approvals and 
+(ESDM) Projects for response of 
+attracting large various Govt. 
+investments in the Departments. 
+sector to accelerate 
+domestic  
+
+          
+(x) National The objective of - 150.00 - The NKN is to inter- NKN would facilitate creation, acquisition End of 2015- Achievements 
+
+Knowledge the National  connect all knowledge and sharing of Knowledge resources among 16 against 
+Network (NKN) Knowledge  institutions across the the large participating Institutions; indicated 
+
+140 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+ Network is to country through high collaborative research; countrywide targets would 
+ bring together all speed data classrooms (CWCR) etc. and help the depend on 
+
+the stakeholders communication country to evolve as Knowledge Society. timely 
+in Science, network to encourage  allocation of 
+Technology, sharing of resources funds.   
+Higher and collaborative 
+Education, research. These would 
+Research & cover about 1500 
+Development, Institutions 
+and Governance comprising all 
+with speeds of Universities, 
+the order of Institutions of Higher 
+gigabits per Learning, and 
+second coupled Research. 
+with extremely  
+low latencies; Likely Targets for 
+through PoPs in 2015-16  
+the respective  200  Institutions 
+institutions/ would be 
+organisation. connected to NKN 
+
+ 300 Districts 
+would be 
+connected to 
+NKN. 
+
+(xi Controller of To promote use - 7.00 - Promotion of use of Enhanced use of electronic/digital Continuing  
+) Certifying of electronic/ Electronic/ Digital signatures for e-governance and e- process 
+
+Authority digital signatures signature certificates commerce, banking applications etc. 
+(CCA) for e-governance Training facilities, modules and content 
+
+and  e-commerce development and awareness generation.  
+applications 
+ 
+Awareness 
+generation and 
+Training 
+
+141 
+ 
+
+
+
+ 
+Sl. Name of Scheme/ Objective/ Outlay 2015-16 
+
+Quantifiable 
+No Programme Outcome (Rupees in crore) Projected Process/ Remarks/ 
+
+Deliverables / 
+. Non- Plan Comp Outcomes Time basis Risk Factors 
+
+Physical Outputs 
+Plan Budget IEBR 
+
+I II II III IV V VI VII VIII IX 
+
+programs in 
+Electronics 
+Signatures 
+
+          
+(xii Facilitation of Review of ITIR - - - As directed by CCEA, The revised ITIR policy shall be circulated April 2015  
+
+) Setting up of policy 2008. the Information to all Ministries, State and Governments. 
+Integrated Technology 
+Township  Investment Region 
+(E- Policy Resolution, 
+Infrastructure) 2008 should be 
+ITIR comprehensively re-
+
+examined in the light 
+of the experience 
+gained over time and 
+placed before the 
+Committee. 
+
+  To set up of    Post review of ITIR The notification for setting up of ITIR near June 2015  
+Information Policy 2008, approval Bhubaneshwar will be issued after approval 
+Technology of Cabinet Committee of CCEA. 
+Investment on Economic Affairs  
+Region in (CCEA) to set up 
+Bhubaneshwar. ITIR in 
+
+Bhubaneshwar . 
+  To set up of    Post review of ITIR The notification for setting up of ITIR near August 2015  
+
+Information Policy 2008, approval Visakhapatnam will be issued after 
+Technology of Cabinet Committee approval of CCEA. 
+Investment on Economic  
+Region in Affairs(CCEA) to 
+Visakhapatnam setup ITIR in 
+
+Visakhapatnam. 
+ 
+ 
+
+142

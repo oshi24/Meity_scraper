@@ -1,0 +1,4729 @@
+﻿Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+         
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+1. Society for Research & 3.00 42.94 39.00 R&D in Core Areas  Hardware March,  
+
+Applied Development Research leading to expertise in:- development for 2013 
+Microwave activities in the  test bench 
+Electronics areas of its Altimeter range measurement system  
+Engineering & expertise such  
+Research as Medical Synthetic aperture radar at C/X band System at C/X band March, 2013  
+(SAMEER) linear  as technology 
+ accelerators,  demonstrator 
+
+atmospheric and  
+radar based Development of THz technology for Technology for March, 2013  
+instrumentation, imaging and spectroscopy THz imaging and 
+Communication spectroscopy 
+s, RF,  
+Microwave and Development of high resolution OCT for bio- March, 2013  
+Millimeter wave imaging system using Optical imaging application 
+technology, Coherence Tomography (OCT).  
+Photonics,  
+antennas, Development of high power solid state Technology March, 2013  
+EMI/EMC and amplifier. development 
+allied areas  zxs  
+
+Development of Gyrotron subsystems  Subsystem design March, 2013  
+ and development 
+
+ 
+
+ 17
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Studies on control of intra-system Analysis of intra March, 2013  
+Electromagnetic Interference (EMI) for system EMI 
+System on Packaging (SOP). problems in mixed 
+ signal systems 
+
+ 
+Development of vacuum assisted RF Vacuum assisted March, 2013  
+dryer RF dryer system 
+  
+ 
+Development of secured Development of March, 2013  
+communication system Code Division 
+ Multiple Access 
+
+(CDMA) based 
+secured 
+communication 
+system qualified for 
+EMC and 
+environment 
+standards 
+
+Design of ultra wide band antennas UWB Antenna March, 2013  
+ design 
+
+Electronic portal imaging system Development of March, 2013  
+ Image processing 
+
+algorithms and 
+image processing 
+system 
+
+ 18
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Millimeter wave radiometer System March, 2013  
+ development 
+Indigenous digital ionosonde for System October,  
+ionospheric studies  development 2012 
+ (including, design, 
+
+development of 
+Hardware,-
+Software, 
+integration of the 
+system and testing) 
+
+Technology development by System Sept.,2012  
+implementation of active aperture in development and 
+mini Radar evaluation 
+ 
+Development of GaAs based quantum Technology March,  
+infrared detectors in the transmission development for 2013 
+window of 8-12 micron  QW infrared 
+ detector 
+Growth of III-V multi-junctions by Multi-junctions March, 2013  
+MBE material growth  
+ 
+ 
+Microwave moisture measurement Setting up of March, 2013  
+system for bulk materials measurement 
+ facility 
+
+ 19
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+W band components development Design fabrication March, 2013  
+ and testing of 
+
+switches, mixers, 
+LNA, TR module 
+components 
+
+Gain Characteristics of Antennas  Theoretical & March, 2013  
+ experimental 
+ investigation 
+Design and development of folded Folded reflect array March, 2013  
+reflect array antenna antenna 
+
+development 
+  To engage in    Development of ST radar at 200 MHz State-of the art March, 2013  
+ product  atmospheric radar 
+
+development for getting wind 
+driven by profiles up to 16-20 
+technology and kms 
+user  
+requirement High power transmitter High power CW Installation,  
+
+ system tuning of 
+high power 
+sources with 
+cavities, 
+system 
+maintenance 
+March, 2013 
+
+ 20
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Development of hand held data logger Hand held data Design and  
+for acquiring and processing surface logger development development 
+observations at synoptic intervals of 
+ embedded 
+
+software 
+ 
+March, 
+2013 
+
+Development of S-band TT&C TT&C transponder Fabrication  
+transponders  development and testing 
+ of 
+
+transponder
+s 
+March, 
+2013 
+
+Research on Left Hand Maxwell Fabrication of new January,  
+(LHM) system metamaterial 2013 
+
+structures and 
+experiments 
+
+Design and development of millimeter Engineering of March,  
+wave coherent transceiver  millimeter wave 2013 
+
+modules and 
+prototype system 
+demonstration 
+
+Development and supply of S/Ka band Antenna at S/Ka Design and  
+telemetry antenna system band  developmen
+ t June, 2012 
+
+ 21
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Modeling and simulation of MMW Simulation studies March,  
+transceiver  for imaging 2013 
+
+application 
+Development of mm wave antennas Fabrication and   
+ testing of March, 
+
+millimeter wave 2013 
+antennas 
+ 
+
+Development of Dual Photon and Advanced version Design,  
+multiple electron energy medical Linac of integrated development 
+ oncology system prototype, 
+  carryout 
+  user 
+  acceptance  
+  tests and 
+  make 
+  engineering 
+ model fit for 
+ transfer of 
+ technology 
+ for bulk 
+
+production 
+ 
+Feb., 2013 
+
+ 22
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Development and deployment of 6 MV Development and Installation  
+Medical linac under Jai Vigyan Project deployment of units and 
+(Phase II) at the identified commission
+ hospital TOT to ing in 
+
+industry & training hospitals  
+December, 
+2012 
+
+  To provide test    Test, measurement and Design 600 test Analyze the  
+and consultancy services assignments for product 
+measurement Calibration and reference to support EMI/EMC and 10 design for 
+services and to EMI test instrumentation test assignments for its EMC and 
+undertake  thermal design and make test 
+training and  analysis. plan for its 
+consultancy in   compliance 
+areas of core Conduct training and consultancy and Training of to 
+competence. guiding students to carry out projects manpower international 
+
+for their engineering degrees. standard. In 
+case of non- 
+Compliance,  
+Offer EMC 
+design 
+assistance. 
+Timeline: 
+Continuous  
+activity 
+
+ 23
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  Strengthening    Construction of  Residential quarters Creation of  March,  
+
+institutional for Scientists and utility building at supporting 2013 
+infrastructure to Navi Mumbai infrastructure for  
+support ongoing  R&D   
+programmes Construction of Scientist Hostel  Civil works 
+
+building at SAMEER , Powai campus for 
+Construction of Utility building at Quarters- 
+SAMEER, Kharghar Campus March, 
+And Site development. 2013 
+
+ 24
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  To keep pace    Deputation of staff in India/Abroad to Interaction with Timeline:  
+
+with rapidly attend workshop, conference and national and  
+changing seminars. To invite experts to deliver international Continuous 
+technology by talks/seminars at SAMEER Centres. experts and activity. 
+continuous exchange of ideas 
+training of its 
+manpower 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 25
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+2. Micro-electronics To establish - 100.00 - 2 nanoelectronics projects will be  It would enable One by  
+
+and Nano- nanoelectronics initiated creation of a strong December 
+technology & micro-  R&D base in 2012 and 
+Development electronics base  nanoelectronics in one by 
+Programme in the country  the country February 
+
+through setting   2013 
+up of centres of 
+excellence, 
+technology 
+development & 2 microelectronics projects will be It would enable One by 
+capacity initiated. creation of a strong November 
+building  R&D base in 2012 and 
+through microelectronics in one by 
+sponsored R&D the country. February 
+projects in the 2013 
+area of 
+nanoelectronics, 
+nanometrology, 
+Microelectronics, 
+and MEMS. 
+ 
+
+ 26
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+3. Technology IT for - 79.00 - National Mission on Power   NaMPET-
+
+Development Industrial Electronics Technology Phase II   II has been 
+Council Projects Applications (NaMPET II) Enhancement of  initiated on 
+(Incl. ITRA)  R&D infrastructure  2.1.2012 
+
+• Initiation of two exploratory and design April, 2012 with outlay 
+projects capability in the  of ` 49.89 
+
+area of Power  crores for 
+Electronics  60 months 
+
+ Technology duration.   
+ contributing to  
+
+design-led 
+Electronics 
+Hardware 
+manufacturing. 
+ 
+
+To strengthen • Initiation of two technology  July, 2012 
+local base for development/demonstration projects  
+R&D/  
+application in • Holding of 3 Short-term Sept, 2012 
+Electronics and Courses Nov., 2012 
+IT in the field  Jan., 2013 
+of Industrial  
+Electronics, 
+Agriculture and First National Workshop Academic Oct.2012 
+Water Meet 
+Resources. 
+
+ 27
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+     Application of Electronics for Enhancement of Sept. 2012 Project was 
+
+Agriculture & Environment (e- R&D  initiated on 
+AGRIEN) infrastructure, 18-3-2010 
+• Completion of development and design capability with outlay 
+
+field trials of two technologies and demonstration of `14.70 
+developed on application of crore. for 
+
+ electronics for 48 months 
+agriculture and duration. 
+environment.  
+
+• Organisation of International Dec., 2012  
+Conference on Sensing Technologies 
+
+ 28
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+ Automation System Technology Demonstration and Sept., 2012 ASTeC 
+
+Centre (ASTeC) availability of cost  Project was 
+ effective solutions initiated on 
+• Completion of remaining of Automation 30.3.2007 
+
+development work including two Technologies to with outlay 
+demonstration projects at industrial Indian user and of ` 24.92 
+sites and take TOT related activities manufacturing crore for 60 
+for the developed technologies in industries months 
+ASTeC Project project 
+
+ duration. 
+Although 
+major  
+technology 
+developme
+nt work is 
+nearing 
+completion 
+but 6 
+months 
+more time 
+would be 
+required to 
+complete 
+the field 
+trials of 
+demo 
+projects to 
+demons-
+trate the 
+deliver-
+ables. 
+
+ 29
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+      Intelligent Transportation System Demonstration and July, 2012 ITS Project 
+
+(ITS) availability of cost  was 
+ effective IT  initiated on 
+• Conduct second National solutions for the  18.9.2009 
+
+Workshop on ITS road transportation  with outlay 
+ sector  of ` 14.74 
+   crores for 
+  36 months 
+
+ period.  
+ 
+ 
+ 
+
+• Completion of field trials of Sept., 2012  
+Wireless Traffic Control System,  
+Intelligent Parking Lot Management  
+System and Red light Violation  
+System   
+
+  
+  
+  
+  
+ 
+• To completion the development  March, 2013  
+
+work and field testing/ 
+demonstration of remaining four 
+technologies and progress TOT 
+related activities 
+
+ 30
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+ Information    Projects on Application Development  Enhancement of March, 2014  
+
+Technology in and research involving Ubiquitous research and 
+Emerging Computing will be taken up in two application 
+Areas areas: development in the 
+ • Agriculture & healthcare area of Ubiquitous 
+To promote • Collaborative research in the Computing. 
+research & field of Smart Grid, Intelligent  
+foster Home & Rural healthcare  
+development in Research publications, patents, 
+the  Emerging technology demonstration are the 
+areas of IT such outputs 
+as  
+Ubiquitous 
+
+ computing 
+- FOSS    Free & Open Source Software (FOSS): Proliferation of   
+-Bioinformatics  Free & Open  
+-Perception • Initiate development of Source Software March 2014 
+Engg. Etc. Component based OS (FOSS), application 
+-   development and 
+
+• Training, GCC compiler contributing to 
+improvements and applications growth of FOSS  
+on Android platform 
+ 
+
+. 
+• Introduction of BOSS in CBSE 
+
+schools for training and 
+courseware development in 
+Maths, Science and Social 
+Science.  
+
+ 31
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+      Open Source based Simulator Contribute to better March, 2014  
+
+development to study, explore and understanding of 
+develop multicore processors. multicore processor 
+
+architecture. 
+
+     Three Centres of Excellence established Provide ICT Sep., 2012  
+to provide Human Resource support to develop 
+Development in Bioinformatics and software tools, 
+promote research in drug discovery algorithms 
+applications..  databases with 
+
+applications in 
+Bioinformatics.  
+s.   
+
+      A software tool would be developed Oct., 2012  
+for complete genome analysis with 
+applications in drug discovery for 
+diseases like tuberculosis  
+
+     5 Agri Bioinformatics Centres December  
+established would build up and host  2013 
+databases for usage by crop scientist/ 
+Agri bio-infotmaticians  
+
+ 32
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+      Development of Algorithms & high end April 2014  
+
+computational tools including databases 
+for analyzing genomes and proteomes. 
+ 
+ 
+All software tools, databases, 
+algorithms developed in above 
+initiatives would be hosted as open 
+source for free access by scientific 
+community and also would be 
+published in national and international 
+research journals.  
+
+     Application development in Perception  Understanding April 2016  
+Engg. in following areas functions related to 
+- Security applications human perception 
+- Assisted/enhanced living and its applications 
+- Tele presence for distance leading to 
+
+education  algorithm 
+development for 
+usage in computer 
+Science. 
+
+Finite Element Model for Human  Development of April 2014  
+model to be developed for   use in Computer based 
+Impact, Textile and Medical Human Body 
+Applications. Model in the Indian 
+
+context.. 
+
+ 33
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+      Prototype Development of a very low  Technology March, 2013  
+
+power consumable device to monitor Development for 
+transportation and storage of sensitive societal needs.  
+items like Blood bag and medicines. 
+
+ High    High fidelity computational design of Enhanced R&D March, 2015  
+ Performance engineering systems on HPC platforms. capabilities in High 
+ Computing  Performance 
+  • Computation of Multi-Phase Computing, Green 
+ Promote R&D Flows and Aero acoustics. Computing and 
+ in High • Real-Time Sign Language Digital 
+ Performance Computational Algorithms. Preservation. 
+ Computing, • Nonconforming Spectral 
+ Cloud Element Methods for Elliptic 
+ Computing, Interface Problems. 
+ Mobile • Computational Analysis of 
+ Computing Neutrophil Chemotaxis in Response 
+ ,Green to Multiple Cues. 
+ Computing and • Hybrid CPU/GPU-CUDA 
+ Digital Parallel Algorithms for Algebraic 
+ Preservation Problems 
+ Technologies  
+ and their 
+ Applications 
+ 
+ 
+
+ 34
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+      Centre of Excellence for Digital  March, 2014  
+
+Preservation (ongoing). 
+ 
+• Standards for Digital 
+
+preservation. 
+• Preservation of E-district data, 
+
+E-courts data, Government records 
+and Cultural Heritage records. 
+
+ 
+    ICT for smart buildings with low  March, 2013  
+
+carbon emissions (ongoing) 
+ 
+• ZigBee enabled Devices for 
+
+energy measurement and flow 
+monitors. 
+
+• ZigBee enabled Temperature, 
+Humidity and Air quality interfaces. 
+
+• ZigBee enabled Controllers and 
+Routers. 
+
+• ZigBee enabled building 
+automation network. 
+
+ 
+
+ 35
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+ Promotion of    The ongoing Technology Incubation &  Promotion of   
+
+Innovation & Development of the Entrepreneur innovation in ICTE  
+Intellectual (TIDE) scheme would support 27 by supporting March, 2014 
+Property institutes of higher learning for incubation activities 
+Rights (IPR) incubation of 80 technology start-up and nurturing of 
+ companies.  entrepreneurs.   
+ 
+
+          
+Multiplier Grant scheme (MGS) for Promotion of  
+fostering collaborative research  collaborative  
+between academia & Industries would research between  
+be continued. The activities in this academic,/R&D  
+regard are as below:  institution and  
+- Seeking proposals industry.  March, 2013 
+- Appraisal of projects  
+- Development of a MGS Portal  
+- Implementing the approved  
+
+proposals 
+    IPR facilitation support to DIT  Fostering IPR March, 2013  
+
+Societies and Grantee Institutions ecosystem in ICT  
+through filing of  125 IPRs  sector by way of  
+ providing  
+Implementing SIP-EIT Scheme to facilitation services, March, 2013 
+provide support to SMEs for filing awareness creation 
+International Patent -5 cases to be and development of 
+processed requisite tools and 
+ databases. 
+   
+
+ 36
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+    Creating IPR awareness in E&IT    
+
+sector through   
+• 20 IPR clinics/ Seminars   March,2013 
+• Customization  of WIPO’s  
+
+Multimedia tool "IP Panorama" March,2013 
+for Indian SMEs.   
+
+• Development of Multimedia March,2013 
+course for IP teaching 
+
+ Initiation of New projects for    
+augmenting IPR infrastructure through  
+ICT technologies such as IP exchange  
+
+ 
+of IPRs, Establishment of Prior Art March, 2013 
+Search Centers & Development of  
+Digital Rights management tools  
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 37
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+ Setting up of    Research and training facility, IPR (0- Availability of This is a 5  
+
+Bio-IT research 5) and entrepreneurship development advanced bio- year 
+and training (5-10), Trained manpower (100) informaticians for duration 
+facility IPR and development. clinical genomics project 
+entrepreneurship research and initiated in 
+development.  applications, March 
+ emerging job 2010.  
+ opportunities.  
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 38
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+4. Convergence, To undertake  - 25.00 - Initiation of 18-20 projects in The R&D will lead On an  
+
+Communication  and support development/application of the to establishing average 5 
+and Strategic R&D projects Next Generation Communication, SDR indigenous projects in 
+Electronics for the 
+
+development of & Cognitive Radio, TETRA, Mobile capability in quarter are 
+
+Convergence, Ad-hoc networks, Wireless Sensor emerging proposed to 
+
+Communication Networks Systems, Cyber Physical technologies. be initiated. 
+
+s and systems, Broadband Technologies, IP  The projects 
+
+Broadband based technologies, Green and digital are 
+
+Technologies broadcast technologies. ICT for generally of 
+strategic & surveillance applications. 1-3 years 
+Studies in cutting edge technologies duration. 
+and development of road map for the  
+country. 
+Monitoring of about 25 ongoing 
+projects by the respective Project 
+Review and Steering Groups. 
+
+ 39
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+5. Component & • To support 0.60 25.00 15.50 • To initiate new projects on solar cells • To develop April, 2012  
+
+Material infrastructure including hybrid, based on CBD suitable 
+Development development technique, & organic & nano alternative 
+Programme and R&D and composites based photovoltaic and materials for 
+
+technology also on the areas of nano oxide based green energy 
+development aromatic gas sensors, sustainability of source  
+projects for the RoHS testing lab, electromagnetic • To sustain the 
+development of interference shielding polymer, RoHS Testing 
+Electronic optoelectronic micro-photoconductor Lab 
+Materials at  devices   • To develop 
+
+  C-MET materials for EMI 
+shielding, 
+optoelectronic 
+micro-
+photoconductor 
+devices 
+
+ 40
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  • To support    • To successfully complete the on- • To develop the March, 2013  
+
+development going projects on  broadband EMI aerogel capacitor 
+and initiatives shielding,   carbon   aerocapacitor, • To develop 
+to eradicate the hybrid  solar cells, Piezoelctric 
+issues related to environmentally  sound methods Multilayer 
+electronics for recovery of  metals from Actuator for 
+products PCB,   piezoelectric multilayer MEMS based 
+affecting the actuator micro valve, pilot production Micro valve 
+environment of Nano-PZT compositions &  • To develop 
+
+piezoceramic components, polymer Broadband EMI 
+based chemical sensor, flexible thin shielding materials 
+film transistors, value added using Magneto-
+ products from WEEE plastic, dielectric 
+prototypes aprons, glass  sheets Nanoparticles   
+and curtains from lead  free x-ray • To develop 
+absorbing materials alternative source 
+
+of energy  
+• To explore the 
+
+environmental 
+friendly recycling 
+technology for 
+Printed circuit 
+boards  
+• To develop 
+
+technology for 
+WEEE plastics 
+• To develop 
+
+flexible transistor 
+• To develop lead 
+
+free x-ray 
+ 41 absorbing   apron. 
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  • To nurture    • Consolidation of work carried out  in Multi-institutional June, 2012  
+
+photonic the Biophotonics area. Work in 
+technologies biophotonics for 
+relevant in IT Health care 
+and optical • Optical fiber based Strain and Dev of technology Sept. 2012  
+communication Temperature sensing. for measuring 
+as well as distributed strain 
+develop and temperature. 
+technologies in • Solid State Lighting area – Blue Technology Dec. 2012  
+the broader OLED development work. Development for  
+application Blue OLED 
+areas of • Innovative light extraction Improvement in March, 2013  
+Photonics technology initial analysis. efficiency of Solid  
+through State Lighting 
+sponsored R & (OLEDs)   
+D projects. • UV LED using MBE design work. Development of March, 2013  
+
+material for solid  
+state lighting 
+(LEDs)  
+
+• Manpower Development based on Developing of a Sept. 2012  
+Photonic Research Fellowship resource base of 
+
+personnel trained to 
+carry out advanced 
+research in 
+Photonics 
+
+• Further work in Photonics including To initiate new March, 2013  
+on Manpower development projects  
+
+ 42
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  • To support    To continue the core programme in the  March, 2013  
+  R & D  projects following areas:   
+  for  the • Integrated Electronics & 3D Nano- • Process for 
+  development scale Packaging  Integrated Glass-
+   of • Nano scale Materials and Ceramic 
+  Electronic Composites  for Myriad Applications Packaging  
+  Materials • Ultra High Purity Materials(Metals, • Generation of 
+  Alloys& Refractory Materials) and Nano-powders, 
+  Compound Semiconductors  Nanocomposite 
+  • Materials for Renewable Energy & Quantum dots 
+  • Actuators  and Sensors of 
+  metals/semicond
+  uctors/ for  
+  Electronics 
+  Technology and 
+  allied 
+  applications 
+  • Process 
+  technology /Pilot 
+  plant scale 
+  production of 
+  ultrapure metals 
+  • Process for 
+  renewable 
+  energy material  
+  Process/technolo
+
+ gy for sensors 
+and actuators 
+
+ 43
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+6. Centre for High 3.00 203.40 230.00 • Preparation for Petascale Computing • R&D towards March 2014  
+
+Development of Performance  Architecture of  
+Advanced Computing  Petascale  
+Computing           (HPC) and Computing  
+(C-DAC) Collaborative  
+ Computing • Advance research  
+
+ in domains of March 2014 
+Science and  
+Engineering with 
+the use of PARAM 
+systems as follows: 
+
+• HPC Applications • Atmospheric  and  Continuing  
+Environmental 
+Science  
+
+• Material and  
+Structural 
+Engineering  
+
+• Computational 
+Fluid  Dynamics  
+
+• Geophysical   
+   Bio-informatics 
+
+ 44
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+• Power Optimization solutions for Customized SMPS March 2014 
+
+High Performance Computing. an Active filter;  
+Wireless 
+monitoring and 
+display of power 
+supplied to the 
+nodes of HPC 
+system 
+
+  Garuda    • Framework for Garuda Cloud • Development of September  
+Integration Grid-Cloud 2012 
+
+integration 
+components 
+
+Multilingual    • Speech to Speech Machine • Development of March 2016  
+Computing Translation System Speech to Speech  
+
+ translation system 
+among English and 
+Indian languages 
+for Education 
+Domain  
+
+ 
+
+ 45
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+   • Machine Translation System (Indian • Development of March, 2013  
+
+to Indian Language for Machine  
+Administrative domain) Translation 
+ System from 
+
+Regional 
+Language to 
+Hindi  for 
+administrative 
+domain for state 
+Government 
+domain 
+
+• Optical Character Recognition • Development and March, 2013  
+(OCR) deployment of  
+ new emerging 
+
+tools and 
+capabilities 
+
+ 
+• Internationalized Domain Names • Localization of December,  
+
+(IDN) domain names in 2013 
+Indian languages  
+
+ 46
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Professional    • Mobile Ad hoc Network (MANET) • Development of November  
+Electronics & Advanced Network Monitoring technologies and 2012  
+
+ solutions for  
+advanced radio and 
+network 
+communications to 
+address the 
+military and 
+civilian 
+communications 
+
+ 
+• Software Defined Radio (SDR) – • Development of June, 2012  
+
+Manteck Radio lab proto- model  
+ for SDR 
+
+Manteck Radio 
+ 
+
+• Electronics for Agriculture and • Sensor and March, 2014  
+Environment Sensing Systems  
+
+ for Health 
+monitoring Plants 
+and other living 
+species 
+
+ 
+
+ 47
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+   • Intelligent Transportation System • Wireless traffic September,  
+
+ control system, 2012 
+traffic  
+management and 
+red light 
+violation; 
+Intelligent parking 
+lot management  
+
+ 
+ICT for Social • Cloud Computing Infrastructure • Development of March, 2014  
+Development development and FOSS Cloud Computing  
+ applications  Framework 
+
+ including the 
+middleware, 
+security solution 
+leading to cloud 
+computing 
+environment to be 
+used as a test-bed 
+for deployment of 
+scientific 
+applications  
+
+ 
+
+ 48
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+   • NRCFOSS- Phase II including Development of May, 2012  
+
+desktop for the differently abled Open Source Tools,   
+ Technologies and 
+
+localized 
+applications for 
+enhancing the 
+accessibility to IT 
+for differently abled 
+people. 
+
+• Architecture Development for Development of December,  
+Electronic Health Records (I) Medical Kiosk with 2012 
+
+ body sensor  
+Network Health 
+Portal for Doctors / 
+Patients. 
+
+• Healthcare Delivery using SaaS Development of December,  
+model in Cloud Computing SaaS deployable 2012 
+ HMIS Software 
+
+Suite 
+• Mobile Computing  • Development of March, 2014  
+ applications, tools 
+
+and middleware, 
+for service 
+delivery gateway 
+through mobile 
+computing to 
+reach masses 
+
+ 
+
+ 49
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Trust,    • Biometric, Finger Print, Iris and Face  • Biometric December,  
+Protection, Recognition solutions with 2012 
+Security and  high performance  
+Detection matching 
+Technologies algorithm  
+
+ 
+• Preventive Security Systems such as • Development of March, 2013  
+
+PAX-Insider Attack Detection for Prototype System  
+preventing data infiltration  to Detect Insider 
+
+ Attack  
+ 
+
+• Development of Security Solutions SCADA Security March, 2013  
+for SCADA Systems solutions developed 
+
+ and pilot tested in 
+Power GRID in 
+southern region 
+
+ 50
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Ubiquitous    • Wireless Sensing Network • Body Area March ,2014  
+Computing  Networks and  
+
+ application in  
+ healthcare;  
+ Wireless sensor  
+ network platform  
+ and applications  
+   
+Perception Engineering for Medical, • Perception March ,2014 
+Agricultural, Environmental and Social inspired  
+Applications algorithms in the 
+
+area of Image 
+Processing and 
+Pattern 
+Recognition. 
+
+ 
+Education • Development of next generation e- • Adaptive December,  
+Technology learning and m-learning tools and instruction 2012 
+
+technologies delivery  
+ framework  
+
+  
+• Automated February, 
+
+program 2013 
+grading 
+systems. 
+
+ 
+ 
+ 
+ 
+
+ 51
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+7. Electronics in To promote - 11.50 - Establishment of batch fabrication Facility for December, Certificatio
+
+Health & Tele- development of facility for Linear Accelerator production of 2012 n / 
+medicine medical (LINAC) machines at SAMEER, LINAC machines. Approval 
+ electronic Mumbai. from the 
+ equipment, Atomic 
+
+rehabilitation Energy 
+devices and Regulatory 
+Telemedicine Board 
+Systems (AERB)/lo
+
+cal State 
+authorities 
+would be 
+required.  
+
+TOT of indigenously developed Commercialisation December, TOT 
+medical electronics products.  of LINAC 2012 agreements 
+
+technology with 
+industries 
+who have 
+expressed 
+interest to 
+be signed 
+as per 
+mutually 
+agreed 
+terms. 
+
+Deployment of four Linear Accelerator Creation of facility March, Commissio
+machines for cancer treatment. for cancer treatment 2013 ning of the 
+
+at four hospitals. LINAC 
+machine is 
+linked with 
+
+ 52
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+site 
+preparation 
+at hospitals 
+and 
+approval 
+by AERB. 
+
+Initiation of new R&D projects in the Launching of new March, -- 
+area of Medical electronics & projects in 2013 
+Telemedicine.  identified thrust 
+
+areas 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 53
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+8. Technology The major - 35.00 - New Projects   
+ Development for objectives of    
+ Indian Languages the programme Development of Indian Language to Alpha version of Dec., 2012  
+  are: English Machine Translation System this Technology at  
+   the end of project 
+ (1)  To develop may be useful for 
+ information judicial domain. 
+ processing tools  
+ to facilitate Development of Voice interface using Development of Jan., 2013 
+ human machine speech recognition in Indian Languages Alpha version  
+ interaction in for Railways/ Geospatial information Automatic  
+ Indian  Speech Recognition 
+ languages and in Indian 
+ to create and Languages and its 
+ access to probable Mobile 
+ multilingual applications. 
+ knowledge Development of Tree bank structures Enhancing the Sep, 2012 
+ resources/conte for Indian Languages efficacy of parsers  
+ nt.  which will aid the 
+ (2) To promote improvisation of 
+
+collaborative MT performance 
+development of Digital Archival facility  for TDIL Preservation of the April, 2012 
+futuristic Project Outcomes developed source  
+technologies  code for various 
+leading to Indian Language 
+innovative Technologies at 
+products and central repository 
+services. for future research 
+
+and technology 
+evangelization. 
+
+ 54
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Development of Shallow parsing tool These tools will April, 2012 
+in Indian Languages enhance NLP  
+ research in country 
+ 
+Research, Development, promotion and Availability of March, 
+proliferation of Localization in official Localization tools 2013 
+languages and Localization Tool and technologies to  
+showcasing Laboratory etc.  develop e-content  
+ applications, 
+
+research manpower 
+in Indian 
+Languages 
+
+Development of Voice interface using ASR engines in Jan., 2013 
+speech recognition in Indian Languages Indian Languages  
+for Railways/ Geospatial information for Mobile and 
+ Geospatial 
+
+information 
+ 
+
+Mobile Web Initiative in Indian Development of Jan.,  2013 
+Languages Mobile Web  
+ Standards and 
+
+Mobile Ok in 
+Indian Languages 
+ 
+
+Sanskrit –Hindi MT System Ancient Sanskrit Dec.,  2012 
+Consortium–Phase -II knowledge will  
+ become accessible 
+
+in Hindi 
+Development of Pronunciation Lexicon PLS of 3.00 lakh April, 2012 
+for 5 Indian Languages based on words for 5 Indian  
+
+ 55
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Phonemic and Phonetic Study. Languages 
+  
+
+      On-Going Projects    
+     phase –II  
+  Six Consortium Mode projects –Phase On-line availability August, consortia 
+  –II in the areas of English-Indian of MT systems of 2012 projects are 
+  languages Machine Translation , Indian Phase-I for few  being 
+  Languages – Indian Languages language pairs is implemente
+  Machine Translation , OCR , OHWR aiding users to d having 
+  and Cross-lingual Information Access translate simple the 
+  (CLIA) sentences.  User objective of 
+  Trial installation of ‘Lab to 
+  Hindi OCR. Indian Land 
+  Language search Technology 
+  would be made deploy-
+  available. ment’ 
+   
+  Stake holders consultation and Web Feb., 2013  
+  Validation of the following :  Internationalization  
+  Consolidation of inputs for , Standardization 
+  internalization in W3C standards and W3C India 
+  namely CSS, PLS.  Initiative 
+    
+
+ 56
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  Uploading of  Language Technology Indian Language March,  TDIL 
+  Software Tools & resources Technology 2013 Resources 
+   Proliferation and  and Tools 
+  Deployment  are 
+  Centre continu-
+   ously being 
+  uploaded. 
+   
+  Support for CD user base Enhancement of March,  
+  Percolation of CDs to new spheres.  users’ skill for 2013 
+  Reviewing of CD Contents & also 
+  upgrading of open source regions. use of IT in 
+  Development of  Indian Languages Indian 
+  fonts for Mobile handsets Languages. 
+   
+  Development of Text-to Speech  The visually Feb., 2013  
+  Systems Indian Languages integrated challenged people  
+  with Screen reader and Mobile will be able to use 
+  Environment ICT applications in 
+   12 Indian 
+  Languages 
+  Alpha version of Speech Recognition Deployment of the Feb., 2013  
+  Systems in 5 Indian Languages  for speech interface on  
+  Agricultural domain NIC Agmarknet 
+   applications 
+  Alpha version of NLP Dashboard This tool will aid Sept,  2012  
+   researches in  
+  testing of NLP 
+  software during 
+  development phase 
+
+ 57
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  Alpha version of Prosodically guided Voice based Search March,  
+  Phonetic Engine and Phonetic search engines in Indian 2013 
+  engine in Indian Languages Languages.  
+   
+   
+   
+   
+  
+  
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 58
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+9. IT for Masses Initiate / - 16.94 -    To conceive and formulate projects e-Inclusion of  Initiate   
+
+promote for specific target groups for  disadvantaged  9 New 
+activities in ICT e-inclusion i.e. SC, ST, minorities, groups and projects by 
+for focus groups gender, differently-abled, senior Development of  March, 
+and areas for citizens and BPL households. backward areas 2013 
+inclusive growth  using IT.  
+of IT Sector. Capacity building of SC, ST,  
+
+minorities, gender, differently-abled, 
+senior citizens and BPL households 
+through Infrastructure development, 
+Training and Entrepreneurial 
+creation of target groups in different 
+States/UTs. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 59
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+10. Media Lab Asia To undertake - 11.30 3.00 • 4 projects will be introduced in the Development and 2 projects  
+
+and facilitate following areas:  Deployment of ICT will be 
+Research,  based models in introduced 
+Development ICT – Empowerment of Differently thrust areas of during April 
+and deployment abled Media Lab Asia – Sept 2012 
+activities ICT – Healthcare viz. Livelihood  
+
+ICT – Livelihood enhancement  enhancement, 2 projects 
+ICT – Education Empowerment of will be 
+
+ the Differently introduced 
+abled, Healthcare during Oct 
+and education 2012 – Mar 
+
+2013. 
+ 
+
+   • 5 projects will be completed  The projects  
+ will be 
+
+ completed 
+as per 
+schedule. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 60
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+11. Standardisation, Establishment 7.00 120.00 - 1. Up gradation of Test & Calibration Up gradation of test March, 2013  
+ Testing and of Quality facilities to cater to state-of-the-art and calibration
+
+products with emerging technologies  facility to meet the  
+ Quality Assurance 
+ Certification Infrastructure in  demand of the
+ (STQC) the country to industry.   
+  facilitate quality  
+  products & 2 Revenue target realization.  Revenue of  ` 45 March, 2013  
+  services at par  crore approx. likely 
+  with global  
+
+to be generated. 
+  standards and 
+  practices 3. Upgrade s/w test facilities  S/w Test Tools for March, 2013  
+      for e-Governance application “Mission critical  
+  Project” like
+  defense/space will
+  be procured.  
+  4. To up-grade Biometric device Bio-Metric devices March, 2013  
+  Certification Scheme to be certified.  
+    
+  5. Upgrade testing and Auditing Tools and skills to March, 2013  
+  facilities for security of Network, be upgraded for 
+  systems, applications and websites better services.  
+  
+  6.  Progress of construction activity of Construction activity March, 2013  
+  STQC Building at Noida.  of first phase to be  
+  completed.  
+
+ 61
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  7.  Human Resource Development    by SC/ST/OBC/women March, 2013  
+  conducting DOEACC ‘O’ & ‘A’ / weaker section of 
+  level courses in NE region. society and  
+   unemployed youth 
+  of NE region will be 
+  benefited in 
+  Computer field. 
+
+  
+  
+  
+  
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 62
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+12. Software To promote - 2.50 192.13 To set up 2 new STPI Centres Increased exports On STPI is 
+
+Technology Parks exports of of IT-IT enabled continuous having 52 
+of India and electronics & IT Services. basis centres 
+EHTP across the 
+
+country 
+and more 
+than 10,000 
+companies 
+are 
+registered 
+with STPI. 
+ 
+
+ 63
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+13. Electronic The National e- - 975.00 - Establishment of SWAN     
+
+Governance Governance Plan     
+(e-Governance) (NeGP) is an To provide 2 Mbps data connectivity up to Implementation of Implementati Obsolescenc
+
+ambitious Block level in all States /UTs in phases. SWAN in remaining on of SWAN e of existing 
+initiative to As Part of the ongoing Scheme both leased States/ UTs March 2013. equipment 
+provide both line and wireless based network would be   and need for 
+horizontal and created across the country.  Connecting upgradation 
+vertical  Connecting SWANs all operational  
+connectivity to SWANs have been made operational in 29 with NKN SWANs to Procedural 
+transform the States/UTs.   NKN by delays in 
+socio-economic   March 2013 tendering 
+landscape of rural Implementation of remaining States / UTs   and 
+India and SWANs (Rajasthan, Jammu & Kashmir,  Establishment procurement 
+simultaneously Dadar & Nagar Haveli, Daman & Diu,  of at State / UT  
+bring significant Andaman & Nicobar Islands), which are at Establishing benchmarks level 
+improvement in various stages of Implementation. Goa has benchmarks and by May 2012.  
+the delivery of opted out from the SWAN Scheme as the operationalising online  Complexity 
+public services by State has set up Network on their cost. monitoring of number Online involved in 
+enhancing of departments monitoring leveraging 
+efficiency, connected to SWAN, tool by July NKN and 
+transparency and uptime and utilization 2012 NoFN 
+reliability in of bandwidth   
+government Availability 
+services. of vendors in 
+Some of the key some of the 
+challenges in States / UTs 
+implementation of  
+such a complex    
+Programme   
+Programme 
+includes low 
+
+ 64
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  levels of ICT     
+
+literacy in rural 
+India and 
+therefore the 
+importance of 
+assisted access 
+becomes even 
+more relevant. In 
+light of this, 
+besides on-going 
+programmes the 
+declaration by the 
+Hon’ble President 
+to extend the 
+existing CSC 
+Scheme to cover 
+all Panchayats by 
+setting up 
+additional 150,000 
+CSC will have far 
+reaching 
+consequences 
+because it mark  
+a paradigm shift in 
+accessibility to 
+public services. 
+
+ 65
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+    State Data Centres   
+
+   
+State Data Centre has been identified as one Establishing Additional 7 • Delay in 
+of the important element of the core benchmarks and SDCs identifying
+infrastructure for supporting e-Governance operationalising online expected to be , change in 
+initiatives of NeGP.  monitoring system made the site, 
+ covering: operational by constructio
+The implementation of 7 SDCs in the States /  March 2013. n of new 
+UTs will be completed in 2012-13. a. Number of  building 
+ departments Establishment and 
+5 data centers will be cloud enabled and DR migrated to SDCs of handing 
+(Disaster Recovery) facility will be made  benchmarks over the 
+operational in at least 13 data centers b. Utilisation of SDC by May 2012 site to the 
+ capacity  selected 
+  Online Bidder. 
+
+c. Cloud based monitoring • Delay in 
+services  tool by July provisionin
+
+ 2012 g of raw 
+power for 
+the SDC. 
+
+• Delay in 
+awarding 
+LoI and 
+Contract to 
+the 
+selected 
+Bidder. 
+
+• Delay in 
+the 
+completion 
+of the 
+Final 
+Acceptanc
+e Test. 
+
+ 66
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+     Common Services Centres (CSCs) Complete the process Establishment Majority of 
+
+ of establishment of of 100,000+ the 
+The Government had earlier approved a 100,000+ CSCs in the CSCs by remaining 
+Scheme for establishing 100,000+ CSCs, rural areas of the March  2013 CSCs to be 
+primarily in rural areas of the country. These country   rolled out 
+Centres are envisaged to be broadband   fall under 
+Internet enabled and are presently providing Establishing  difficult, 
+various available government and private benchmarks and  inaccessible / 
+services at the doorstep of the citizen. The operationalising online Establishing and or areas 
+Scheme is to be implemented in Public monitoring of number Benchmarks having law 
+Private Partnership.  of services delivered by June 2012 and order/ 
+ and the number of  naxalite 
+Deliverables / Outputs: transactions  problems. 
+    
+Operationalisation of CSC portal Improving Online Termination 
+ sustainability of CSCs monitoring of of contracts 
+Registration of CSCs on online monitoring by initiating financial services and of existing 
+tool services, improving transactions SCAs. 
+ broadband by December  
+Implementation of financial inclusion connectivity and 2012 The states 
+services in 9,000 additional CSCs adding government  are also 
+ services  Financial being 
+Broadband connectivity for 25,000 additional  services in continually 
+CSCs 9,000 CSCs advised to 
+
+by March create and 
+2013  facilitate 
+ more and 
+Adding an more G2C 
+average of 10 services to 
+G2C services benefit the 
+by March rural 
+2013 population 
+ and thereby 
+Broadband for achieve 
+85% CSCs by objective of 
+
+ 67 March 2013 the scheme.  
+ 
+. 
+ 
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+         Delays in 
+
+Broadband 
+Connectivity 
+by BSNL and 
+other telecom 
+service 
+providers 
+
+State Portal, SSDG, e-Forms -     
+ • Go-live in at least 10 All these Delay at the 
+The scheme aims at delivery of services States/UTs actions will State/UT  
+through CSC by enabling the State Portal  be completed level in 
+(SP), State Service Delivery Gateway • Online monitoring by March finalization 
+(SSDG), Electronic form Application of services and 2013 of Contract, 
+implementation and gap infrastructure under transactions  Agreement, 
+NeGP.  operational through  and various 
+ State Portals /  deliverables 
+While the State Portal will provide the SSDGs of the project. 
+citizen interface for government information   
+/ forms and services, the SSDG will enable a 
+range of service access providers (SAPs) like 
+CSCs and mobile operators to provide easy 
+access to all government services to the 
+citizens. 
+ 
+Output / deliverable: 
+ 
+Operational State Portal / SSDG in 10 
+additional States / UTs 
+ 
+e-District    
+    
+e-District Mission Mode Project proposes Establishing  The e-
+integrated and seamless delivery of citizen benchmarks and March 2013 District 
+services by district administration through operationalising online MMP is to 
+
+ 68
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+automation of workflow, backend monitoring of number be 
+digitization, integration and process redesign of services delivered implemented 
+across participating departments for and the number of at the State 
+providing services to the citizens. The project transactions Level. The 
+covers high volume of Citizen Centric  State 
+Services at district and sub district level.  10 categories of Governments 
+ services to become will need to 
+Output / deliverables: operational in 90 identify 
+ districts thereby services to 
+Launch of  e-district project in 90 additional improving citizen be delivered 
+districts access to services and under the e-
+
+financial viability of District 
+CSCs MMP, under 
+
+take BPR 
+and 
+computerizat
+ion and 
+thereafter 
+delivery of 
+these 
+services to 
+the citizens 
+
+World Bank supported “India : e-Delivery    
+of Public Services” Project    
+ Improved access to GoI proposes Identification 
+The Government of India and World Bank online services to to use this of suitable 
+signed an Agreement of US $150 million for citizens in their DPL support projects not 
+“e-Delivery of Public Services Development locality by policy and as a focal covered by 
+Policy Loan”, under NeGP. institutional actions point to existing 
+ emphasising convene the MMPs 
+The “India: e-Delivery of Public Services coordination and associated  
+Development Policy Loan” will support increase outreach to departments Delays in 
+NeGP’s countrywide plans of increasing citizens, improved and levels of execution of 
+online services for citizens in their locality, capacity at Central and government identified 
+
+ 69
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+to improve the quality of basic governance in State government level around a projects 
+areas of concern to the common man to roll out services to concrete  
+ citizens.  reform agenda Delays in 
+
+ with end-of- approvals by 
+series competent 
+outcomes authorities 
+slated for 
+fruition by 
+2013 – 2014 
+
+    Capacity Building Scheme    
+    
+The scheme is mainly for providing technical Formulation of HR March 2013 • Approval 
+& professional support to State level policy Policy   of HR Policy 
+& decision-making bodies and to develop   by 
+specialized skills for e-governance.   competent 
+ Setting up of SeMT in Continuous authority 
+Formulation of a Human Resource (HR) States/UTs activity  
+Policy for e-governance   • Delays in 
+ Create awareness  recruitment   
+Institutional Capacity Building for all the about e-Governance at Continuous  
+State/UTs. policy and political activity 
+ level • Recruitme
+
+ 
+Recruitment of SeMT for all States/UTs  nt & 
+
+ 
+ Training to Sr. Training 
+
+ 
+Orientation of Political and Policy level officials, policy maker Programmes 
+
+ 
+personnel’s (Leadership Meet) & SeMT require 
+
+Continuous 
+  active 
+
+activity 
+Specialized training to project level officials Training to participation 
+
+ 
+of all States/UTs States//Central level from the 
+
+ 
+ officials to create e- States/UTs.   
+
+ 
+ Champions and Chief  
+
+Continuous 
+Other activities like CIO training etc. Information Officers Identification 
+
+activity 
+(CIOs) and 
+ availability 
+
+of trainees 
+ 70
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+from the 
+State/UT for 
+training. 
+
+    Standards for  e-Governance Interoperability, Continuous  
+ integration & activity Minimal 
+• Development and enhancement of seamless data response / 
+
+Standards, Guideline, Policy in sharing of e-Gov feedback on 
+identified areas  applications the standards 
+
+  
+• Development of standards in the new No full time 
+
+areas like Digital Preservation participation 
+ of the 
+• Release of standards/ guidelines in experts. 
+
+Interoperability framework, Data & 
+Metadata phase II, Security, Enterprise  
+Architecture, Quality & other new areas 
+that emerge 
+
+ 71
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+National e-Governance Service Delivery    
+Gateway (NSDG)    
+ Integration,   
+NSDG is a middleware infrastructure, would interoperability & data  Readiness of 
+act as standards based routing and a message sharing amongst March 2013 the 
+switch de-linking the back end departments various eGov  departments 
+from the Front-end service access providers..  applications.  for the 
+  interoperabili
+Outputs / deliverables: Establishing ty and data 
+ benchmarks and sharing 
+Common layer for access to  operationalising online 
+
+a. services provided by various monitoring of number 
+ministries and departments  of services delivered 
+
+b. common services such as payment and the number of 
+gateway / mobile service delivery transactions 
+gateway / language services /  
+document depositories / 
+authentication services  
+
+ 
+
+ 72
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+    
+    
+Framework for Mobile Governance    
+    
+Objectives:     
+• Utilize the massive reach of mobile    
+
+phones and harness the potential of    
+mobile applications to enable easy and Availability of public   
+round-the-clock access to public services over mobile March 2013 Delays could 
+services, especially in the rural areas.  devices from 100 occur in 
+ Central / State identification 
+
+• Create unique infrastructure as well as Departments of mobile 
+application development ecosystem for  based public 
+m-Governance in the country. Mobile governance services by 
+
+ App Store will create the central 
+Deliverables: an application and state 
+
+development Government 
+• Promote utilization of Mobile Service ecosystem for delivery departments 
+
+Delivery Gateway (MSDG) to provide of public services over and agencies, 
+citizen centric public services over mobile devices in 
+mobile devices (m-Governance  developing 
+services). suitable 
+ applications 
+
+• To create an M-Governance Application for them, and 
+Store to host applications for public in integrating 
+services. them with 
+
+the MSDG.  
+Assessment    
+    
+Under the Assessment programme, the    
+following types of assessment of e- • Impact March 2013 Revision of 
+Governance projects are proposed to be Assessment of 2  Assessment  
+undertaken: MMPs and Work 
+  Allocation 
+
+ 73
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+• Impact Assessment • Baseline process and 
+• Detailed Assessment Assessment of 2 re-
+• Baseline Assessment projects including empanelment 
+• e-Readiness Assessment of States & at least 1 MMP of agencies 
+
+UTs   
+ • Detailed 
+The Assessments reports provide insights Assessment of 3 
+into the impact of the projects in terms of projects including 
+cost of accessing services, quality of services at least 1 MMP 
+rendered and empowerment in terms of  
+transparency, accountability etc. The • Publication of E-
+assessments aid in gaining an empirical Readiness 
+insight into issues relating to the dynamic Assessment  
+and organic nature of governance such as 
+how these projects are perceived by the 
+citizen and their effect on him as an 
+individual. 
+ 
+The e-Readiness Assessment provides a 
+comparative analysis of states and UTs on 
+the various indicators of e-Readiness which 
+impact the ability of the state as well as the 
+business and the people residing in that state 
+to participate in the knowledge economy. 
+ 
+
+ 74
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+    Awareness & Communication    
+
+    
+National Awareness Campaign for NeGP Awareness at national  
+ level about NeGP Continuous Approval of 
+• To create awareness among citizens  Activity Campaign 
+
+about the initiative and its objectives – Promotion of NeGP 
+Output – Mass Media Campaign using Umbrella brand  
+TV, Radio & Print; Outreach in villages amongst states and 
+ MMPs. Readiness of 
+
+• To build distinctive brand of NeGP to be  States for 
+utilized across Departmental Increased awareness at Outreach 
+communications – Output – Films, State and village level activities 
+posters and advertisements that can be about NeGP 
+used by other departments   
+ Willingness 
+
+• To motivate other external stakeholders of other 
+through Workshops and seminars at MMPs to 
+MMPs / State / Division level use NeGP 
+
+ Brand 
+
+    National e-Praman Framework on e-    
+Authentication    
+Objectives:    
+
+   
+• Establishment of a common National e-    
+
+Pramaan Gateway to ensure electronic    
+authentication of online and mobile users    
+to facilitate access to and delivery of • Common National • Pilot for Delay in 
+public services. e-Pramaan Gateway  National e- identification 
+
+• Deployment of e-Authentication  Pramaan of 
+processes and mechanisms by all • Deployment of e- Gateway – applications 
+Government Departments and Agencies, Authentication Dec 2012 for e-
+as part of their service delivery strategy processes and  Pramaan 
+
+• Electronic authentication of all mechanisms by • Develop- based 
+
+ 75
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Government Web sites in order to build Government ment of authenticatio
+trust among the users. Departments and National e- n by central 
+ Agencies Pramaan and state 
+
+Deliverables: Gateway – Government 
+• National e-Pramaan Framework on e- Mar 2013 Departments 
+
+Authentication for Public Services and 
+• National e-Pramaan Gateway Agencies 
+• Integration of e-Pramaan Gateway with 
+
+UID's Authentication Platform   
+• Integration of Gateway with NSDG, 
+
+SSDG & MSDG 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 76
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+14. Cyber Security • Security - 45.20 - • An enabling mechanism for • Implementation of 
+ (incl. CERT-In, Policy, achieving conformance with cyber security • Ongoing.   
+
+ IT Act) compliance & provisions of IT Act, statutes and Crisis • Status of 
+ assurance  other policy initiatives of the Management Plan compliance 
+  Government and regulatory bodies. (CMP) and to be 
+ Improvement in security posture of security best ascertained 
+ organisations and enhancement in practices in at periodic 
+ the ability of IT systems and Central Govt. intervals. 
+ networks to resist cyber attacks. Ministries/Deptt. 
+  as well as • Sectoral 
+ States/UTs. Crisis 
+  Management 
+  Plans to be 
+  developed 
+  and 
+  implemented 
+  
+  
+
+ • Verification of • Periodic 
+
+ security posture,  cyber 
+security 
+
+ compliance and 
+ preparedness of drills to be 
+
+conducted to 
+ Government and 
+ critical sector verify 
+
+ organizations. security 
+
+  posture and 
+
+  compliance. 
+
+  • Ongoing, 
+  
+
+ • Cyber Security 
+conformity Empanel-
+
+ 77
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+ Assessment ment 
+ Infrastructure activities 
+ (Product, Process to be 
+ & People) conducted 
+  at periodic 
+  intervals. 
+  
+   
+
+  
+ • Ongoing, 
+
+• Enhancement of 
+ IT product Upgradation 
+ security testing of existing 
+ facility and test  facility 
+ infrastructure. and 
+
+enhancement 
+of skills and 
+capabilities 
+
+  • Security    • Trained manpower to implement • Specific training  
+awareness, skill techniques to secure IT facilities, training • Ongoing 
+development infrastructure.    modules and  
+and training   content 
+  development  
+
+  
+  • Ongoing 
+• Trained manpower to collect, • Awareness and 
+
+analyse and process digital training Training 
+evidence.   programmes to programmes 
+
+ facilitate on specific 
+ information topics of 
+
+ 78
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+ sharing to deal cyber 
+ with crisis security to 
+ situations. be organised 
+  
+• Pre trained manpower will help in  
+
+securing cyber space and check 
+cyber crimes.  
+
+ 
+  • Security    • Development /enhancement of Research and  
+
+R&D for skills and expertise in areas of development of • Ongoing. 
+indigenous cyber security  indigenous cyber Formulation  
+skills &  security solutions, of 
+capabilities proof of concepts proposals 
+
+and prototypes and with special 
+skilled manpower focus on 
+in areas of cyber cryptanalys
+security including   is, malware 
+ research, 
+• Crypto Analysis mobile 
+
+& Research security, 
+• Network & cloud 
+
+System  security,  
+Security advanced 
+- Mobile cyber  
+
+• Monitoring & forensics & 
+Forensics evaluation 
+
+• Vulnerability of 
+assessment and  proposals 
+remediation  by Working 
+
+ 
+ 79
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+through sponsored Group 
+projects at 
+recognized R&D • Periodic 
+organisations.   review of 
+ individual 
+ projects 
+
+  • Security    • Enhancing the security of • Rapid response, 
+incident – early communications and information resolution and • Ongoing.    
+
+warning and infrastructure in the country  recovery • Upgradati
+response   on of 
+(CERT-In) • Security incident CERT-In 
+ prediction, facilities 
+ prevention and and 
+
+protection capabilities 
+ for crisis 
+• Security manageme
+
+assurance nt and 
+ emergency 
+ response. 
+ 
+• Enhancement of • Comprehen
+
+security sive threat 
+cooperation assessment 
+
+ and attack 
+mitigation 
+by means 
+of net 
+traffic 
+analysis 
+
+ 80
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+and 
+deployment 
+of honey 
+pots.   
+• Realtime 
+
+Malware 
+tracking 
+and 
+analysis 
+with 
+special 
+focus on 
+virus/bots. 
+
+ 
+• Real time  
+
+response 
+to cyber 
+security 
+incidents 
+
+ 
+• Alerts, 
+
+Advisories 
+and 
+vulnerabili
+ty Notes 
+
+ 
+
+ 81
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  • Enabling Legal    • A legal framework, which will instill • Legal   
+
+framework    for confidence of the users and investors in Framework   that • Ongoing, 
+supporting E- the area of Information Technology in can effectively • Profiling 
+Commerce and the country will be in place.  support growth the 
+E-Governance  of E-Commerce requireme
+activities   and E- nts for 
+ Governance in enhancing 
+
+the country. the 
+ provisions 
+ of the 
+ existing 
+ legal 
+ framework 
+ 
+ • Ongoing 
+• Operation and 
+
+maintenance of • Awareness 
+Cyber Appellate programmes 
+Tribunal for 
+
+ adjudicating 
+officers to 
+be 
+organized. 
+
+Disposal of  
+Appeals 
+relating to 
+the Cyber 
+Law. 
+
+ 82
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+15. Controller of To promote use - 6.00 - Promotion of use of Electronic/Digital Enhanced use of Continuing  
+
+Certifying of signature certificates electronic/digital process 
+Authorities electronic/digital signatures for e-
+(CCA) signatures for e- governance and e-
+ governance and commerce, banking 
+ e-commerce applications etc. 
+
+applications Training facilities, 
+modules and 
+content 
+development. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 83
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+16. Education and To provide - 0.01 84.00 Upgradation of Technology & Capacity To provide better March,  
+ Research network of ERNET Network & Extension to internet access to 2014 
+ Network infrastructure to South Asian countries through TEIN3. ERNET users by 
+ (ERNET)  connect enhancing the 
+  Educational & technology and 
+  Research capacity of ERNET 
+  Institutes to network. Facilitate 
+  each other as collaboration with 
+  well as to rest other research 
+  of the world. networks through 
+  TEIN3. 
+  To carry out Work on Mobile IPv6, 6LoWPAN and Interoperability of March,  
+  research in new R&D Initiatives. Grids, IPv6 2012 
+  Collaboration  deployment, future 
+  with partner  internet research & 
+  institutions at  experimentation. 
+  national and  
+  international Continuation of R&D initiatives with 
+  level. EU through EU-India Grid2, My Fire 
+  and other projects.  
+   
+  To implement    1. E-linkage of 200 KVKs/ZPDs of To facilitate access February,  
+  turnkey ICT ICAR and dissemination 2017 
+  projects for  of information on 
+  targeted user agriculture to the 
+  domains. farming community 
+  of the country 
+  2. Connecting schools under the To strengthen Ongoing  
+  project NVS and KVS. computer education 
+   in the schools. 
+
+ 84
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  3.  Setting up of centralized secure A dedicated Ongoing  
+  Data    Centre and intranet of 274 centralized Data 
+  ICAR institutes (A world bank funded centre for ICAR & 
+  project of  ICAR). its institutes for 
+  dissemination of 
+  agriculture related 
+  information.  
+   
+  4. Continuation of Digital Library To provide access August,  
+  Initiatives. to digital libraries 2012 
+  through  internet to 
+  the targeted user 
+  group. 
+
+ 5.  Establishment of ICT Centres in 250 To deliver state-of- November,  
+ Schools in Rajasthan art ICT 2013 
+ infrastructure and 
+ e-learning resources 
+
+in schools to extend 
+the learning 
+opportunities 
+provided by 
+internet to rural 
+school children. 
+
+6.  Establish 100 ICT vocational To enhance the March,  
+centres for skill creation for the computer skills of 2013 
+disabled children children with 
+
+disabilities. 
+ 
+ 
+
+ 85
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+17. Promotion of Promotion of - 5.00 - (a)   Further action for setting up of (a) to (h) of March, (a)  An 
+
+Electronics / IT Electronics Semiconductor Wafer Fabs for Quantifiable 2013 Empowered 
+Hardware Hardware manufacture of Chips in India based Deliverables: These Committee 
+Manufacturing Manufacturing upon the recommendations of would encourage (EC) has 
+
+in the country. Empowered Committee and investment  in already been 
+Government approvals.  Electronics/ IT constituted 
+ hardware with the 
+ approval of 
+
+manufacturing Cabinet to 
+sector, leading to make 
+growth of recommenda
+production of tions in this 
+Electronics regard. The 
+hardware industry Expression 
+from 11.2% of Interest 
+(estimated for (EoI) has 
+2011-12)  to 14% in been invited 
+2012-13. and EC is 
+ evaluating 
+
+the 
+ responses. 
+ This will 
+ depend upon 
+ the business 
+ plan of the 
+ applicants 
+ and the kind 
+ of support 
+ required 
+ from the 
+ Govt. After  
+
+considering 
+ the 
+
+ 86
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+ proposals, 
+ the EC 
+ would make 
+ recommenda
+ tions. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+(b) To take action for obtaining   March, (b) & (c)  
+approval for introduction of    Modified 2013 The draft 
+Special Incentive Package Scheme to Cabinet 
+bridge the disability cost in notes have 
+manufacturing of electronics hardware been 
+in the country.   circulated 
+ for inter-
+
+ministerial 
+consultation
+s. The 
+finalization 
+of draft 
+Cabinet 
+Note would 
+depend upon 
+the outcome 
+of 
+consultation 
+process.  
+
+ 87
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+(c) To take action for obtaining  At least two March,  
+approval regarding setting up of  clusters would be 2013 
+Electronics  Manufacturing   Clusters initiated.  
+to promote ecosystem for promotion of   
+manufacturing of electronics hardware 
+in the country.  
+ 
+(d)   To obtain in-principle approval of  March, (d)The 
+Planning Commission on the Detailed 2013 implementat
+Project Report prepared for setting up ion of the
+of a dedicated “Electronics proposal 
+Development           Fund” for would 
+promotion of Innovation, R&D, Indian depend upon
+IPR and development of Indian the appraisal
+Microprocessor and thereafter and 
+obtaining approval of EFC.    approvals of
+ the 
+
+concerned 
+Govt. 
+Departments
+
+(e) Developing and mandating  March, (e)  
+Standards for Electronics Goods and  2013 Approval 
+Setting up of a Programme  for setting 
+Management Unit (PMU) for  up of PMU 
+supporting the same.   to support 
+  the 
+
+ initiatives 
+ for 
+ developing 
+ and 
+
+ 88
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+ mandating 
+ Standards 
+ in 
+ Electronics 
+ has been 
+ received 
+ and 
+ notification 
+ of 
+ mandatory 
+ scheme in 
+ consultatio
+ n with BIS 
+ is under 
+ process. 
+ The action 
+ depends 
+ upon the 
+ notification 
+ of 
+ mandatory 
+ scheme 
+ after 
+ requisite 
+ approvals 
+ from Govt. 
+ and 
+ recruitment 
+ of 
+ specialized 
+
+ 89
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+ manpower. 
+
+(f) Implementation of Communications At least three major March, (f)  
+and Brand Building (C&BB) Campaign investment 2013 Communic
+for the promotion of Electronics proposals (FDI)  ations and 
+System Design and Manufacturing would be attracted  Brand 
+(ESDM) industry of India: As a part of in ESDM sector. Building 
+this project, the Electronics e- Scheme 
+Newsletter would continue to has been 
+disseminate the information regarding approved 
+ESDM; State level Workshops; specific in principle 
+verticals related workshops and and 
+outreach activities in academia Communic
+pertaining to ESDM would be ations and 
+promoted. Further, activities envisaged Assessment 
+in the Campaign would be Study is 
+implemented based upon the outcome about to be 
+of Communications Need Assessment commissio
+study and requisite approvals.  ned. Based 
+ upon the 
+
+outcome of 
+the Study 
+and 
+requisite 
+approvals, 
+deliverable
+s would be 
+achieved.  
+
+ 90
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+(g) Finalization of Guidelines for  March, (g) 
+implementation of the Policy for 2013 Finalization 
+Preference to domestically of draft 
+manufactured electronic goods in Guidelines 
+procurement due to security will depend 
+considerations and in Government upon 
+procurement.  outcome of 
+ consultation
+
+s with 
+industry and 
+stakeholders
+and 
+thereafter 
+approval of 
+Ministry of 
+Finance.  
+
+(h)    Study for Assessment of Skill  March,  
+Gap and Capacity Building in ESDM 2013 
+Sector. 
+
+ 91
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+18. National Institute • To carry out 1.70 10.75 1799.17 I. Training in NIELIT Centres  IECT Trained   
+
+of Electronics and HR  Professionals will  
+Information Development (a) To conduct training in Formal be available for the Annual 
+Technology  in Information Sector Long Term Courses industry for Exams 
+(NIELIT – Electronics & (M.Tech, MCA, BCA, PGDCA, employment and  
+erstwhile Communicatio Diploma in EE & CS etc.) – 1,900 will be contributing  
+DOEACC) n Technology students. to the economy.  
+ (IECT).   
+  (b) To conduct training in Non- July 2012 & 
+  Formal Sector Long Term January 
+
+ Courses (DOEACC O/A/B Level 2013 
+• To produce courses, Bioinformatics O/A Level Semester 
+
+quality courses, Hardware Courses at O/A wise exams 
+professionals Level –   15,250 students.  
+through Long   
+Term & Short (c) Training in Short Term courses of Batch-wise 
+Term Courses duration less than one year exams 
+in the Formal including ITeS/BPO – 14,700  
+& Non-Formal students. 
+Sector. 
+
+ 92
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+      II. National level Certification    
+
+Scheme   
+  On-going 
+(a) To Accredit Training Institutes –  Process    
+
+60 numbers   
+ -do-  
+
+(b) Registration of the Candidates  - -do- 
+57750 numbers  
+
+  
+(c) To conduct National level July 2012 &  
+
+Examination – 1,10,000 modular January 
+candidates 2013 
+
+ Annual/ 
+Semester 
+wise exams 
+
+III. IT Literacy Programme  4 monthly  
+  exams and 
+(a) To conduct National level  on every 1st 
+
+Examination in Course on  & 3rd 
+Computer Concepts (CCC)- -do- Saturday of 
+1,00,000 candidates. a month on 
+ demand 
+
+(b) To conduct National level basis. 
+Examination in Basic Computer 
+Concepts (BCC) – 20,000 
+candidates.   
+
+ 
+ 
+ 
+
+ 93
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+19. Manpower E-learning  - 127.69 - Design and Development of Service This would lead June, 2012  
+
+Development   Oriented Architecture based Standards towards the  
+(including Skill Compliant e-Learning Framework with expertise building  
+Development in Personalized Learning Features - to for development of 
+IT) develop an intelligent e-learning tools for nurturing 
+
+system catering to personalized personalized 
+learning complying with standards, learning. 
+using technologies like service oriented 
+architecture (SOA), web mining and 
+Rich internet applications (RIA).  
+ 
+Video    Compression   and The technology April, 2012  
+Decompression for E-Learning - to developed would be  
+improve latency and performance of used by Brihaspati, 
+video compression and decompression and open source 
+techniques based on standard H.264 Learning 
+for lower bandwidths (below 128 Management 
+kbps) and to provide better quality of System (LMS) 
+video and audio at lower bandwidths developed by IIT 
+and lesser latency for e-Learning.  Kanpur.  Brihaspati 
+ is a content 
+
+management and 
+delivery system 
+being used by 85 
+academic 
+institutions.  These 
+institutions would 
+be able to use e-
+learning more 
+effectively. 
+
+ 94
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Adaptable e-Learning Accessibility This open source May 2013  
+Model for the Disabled - to carry out software tool would  
+R&D in the area of providing a solution be useful to 
+for accessibility for the disabled in the children with 
+domain of E-Learning that would result autistic and mild 
+in development of tools and products in mental disorder 
+the area of accessibility from the besides parents, 
+emerging and promising technologies.  teachers and 
+ therapists.   The 
+
+project outcome 
+will happen after 
+completion of the 
+project in May, 
+2013. 
+
+Content generation, adaptation and Pilot validation of September,  
+distribution in m-learning environment m-learning 2012 
+for Mobile phone applications - To environment in and 
+identify and develop mobile learning around Madurai 
+content and to adapt and render the area which can lead 
+developed content for mobile phones to 
+suitable for finishing school students. commercialisation 
+Also to develop mobile video roll out.  
+streaming application and to deploy 
+and distribute the mobile learning 
+content to the students of finishing 
+schools. 
+ 
+
+ 95
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Fresh project proposals for E-Learning Appraisal and March,  
+in the area like development of approval of new 2013 
+authoring tools, Video Compression/ projects in the area 
+decompression techniques, developing of E-Learning.  
+content independent of Platform and 
+environment, Personalized Learning 
+and content management system etc. 
+will be invited from various academic 
+institutions, R&D labs etc. These 
+projects will be placed before Working 
+Group for deliberations/ 
+recommendations before approval by 
+the competent authority.   
+
+  Human   • Launching/ continuation of Availability of March 2013  
+Resource Information Security Curriculum at trained security 
+Development in B.Tech/ M.Tech/ Ph.D levels and professionals in 
+the country in train System Administrators;  Industry/Governme
+the area of  nt. 
+Information • Establishment of Information  
+Security.   Security labs at Resource Centers More secured 
+ (RCs) and Participating Institutes environment for 
+
+(Pis); BPO, Commerce 
+ and governance. 
+• Training faculty of Participating  
+
+Institutes; Reduction in Cyber 
+ crimes. 
+• Train Central and State 
+
+Government Officers; and 
+ 
+• Awareness Programmes in the area 
+
+ 96
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+of Information Security. 
+
+ 
+
+  Human   New NIELIT Centres at Shillong Create skilled Dec 2012  
+Resource (Meghalaya), Gangtok (Sikkim) and manpower in the (NIELIT 
+Development in Itanagar (Arunachal Pradesh) area of IECT Shillong) 
+the North- leading to socio-  
+Eastern Region economic July 2013 
+
+development of the (NIELIT 
+region.  Gangtok) 
+
+ 
+January 
+2014 
+(NIELIT 
+Itanagar) 
+
+  Setting up of   Regional Institute of e-Learning & Create skilled November  
+Regional Information Technology at Ajmer manpower in the 2014 
+Institute of e- (Rajasthan) area of IECT 
+Learning & leading to socio-
+Information economic 
+Technology at development of the 
+Ajmer region.  
+(Rajasthan) 
+
+  IT Skill   • Training in IT Skills to improve the To reach IT February  
+development for employability of the rural youth education to remote 2013 
+the belonging to SC/ST & Minority corners of the 
+disadvantaged Communities - 48,000 students. country, including 
+segments of the  rural as well as 
+society in 9-10 • Training program on ITeS-BPO disadvantaged 
+
+ 97
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+States and one (Customer Care and Banking) to segments of 
+UT improve the employability of the population such as 
+
+rural youth belonging to Women, SC/ST, OBC, 
+SC/ST & Minority Communities - disabled persons, 
+9,000 students. minorities, 
+
+ economically 
+• Training in Electronics Equipment weaker sections, 
+
+Repair & Maintenance to improve the etc.   
+employability of the rural youth 
+belonging to SC/ST & Minority 
+Communities - 32,400 students. 
+
+ 
+  Advanced   • To impart advanced training through Skilled engineering June 2013  
+
+Faculty innovative and participative learning- faculty members 
+Training in teaching approaches within a project with hands-on 
+Emerging based training framework to 500 exposure to 
+Trends of engineering faculty members. industry relevant 
+Hardware,  areas of 
+Embedded  Information 
+Systems and  Technology   
+Information   
+Technology - • To conduct ten Workshops/ Seminars Electronic content 
+C-DAC on latest technological trends and development for the 
+Hyderabad possible research that can be taken up training programs 
+
+in IT. conducted.  
+ 
+Research 
+Orientation to 
+faculty members 
+who attended the 
+
+ 98
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+training programs 
+in the area of 
+Electronics, 
+Computer Science 
+and Information 
+Technology. 
+ 
+Online Software 
+Process 
+Management course 
+to all faculties to 
+get trained on 
+Software 
+Engineering 
+Practices. 
+
+  Setting up of   100 ICT vocational centers have The project will March,  
+ICT Vocational already been set up in different help differently 2013 
+Centers for States/UTs.  The equipment made abled children 
+Physically available for ICT training includes (5000 per year) to 
+challenged Talking software, Screen acquire ICT skills 
+children  Magnification, Talking Typing Teacher enabling them to 
+That will help and Braille Embosser, OCR and seek employment 
+differently Scanner, CCTV Print Magnifier device entertainment, 
+abled children with TV for blind, and Assertive engagement and 
+to acquire ICT Listening Device and Hearing increase in potential 
+skills enabling Amplification device for deaf.  LAN & for earning 
+them to seek Internet connectivity is also provided.  livelihood. 
+employment These centers are being supported in 
+and earn terms of training and maintenance. 
+livelihood. 
+
+ 99
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  • Training of   Technology enablement to enhance More empowered The  
+
+educators, interaction of educators, parents, and and better life of equipment 
+Teachers, rehabilitation professionals with thousands of (5000 has been 
+parents for children with disabilities and improve per year) Mentally identified 
+rehabilitation their learning abilities. retarded children. and ordered 
+of mentally and would 
+retarded be installed/ 
+
+  Children to set commission
+up Interactive ed by June 
+ICT training 2012. 
+Centers and 
+contents for 
+training of 
+Trainers, 
+educators, 
+parents for 
+rehabilitation 
+of mentally 
+retarded 
+children. 
+
+  Setting up of   In the rural schools of Rajasthan in the ICT skilled young 2011-2013  
+250 ICT centres district of Ajmer and Jaipur 250 ICT Students from 
+in schools in Centres in schools have been provided Schools in Rural 
+rural areas of with hardware and software with Areas 
+districts Jaipur internet connectivity.  The content is 
+and Ajmer in under development and teachers are 
+Rajasthan.  being trained for giving appropriate 
+
+training to the school level students. 
+
+ 100
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  Digital Library   On-going Projects Strengthen March,  
+
+Initiatives- Digitize: Country’s identity 2013 
+• Digitization / - 12-15 Million pages by digitally 
+
+preservation - Providing bandwidth preserving the 
+and web connectivity to IISC., National Heritage 
+enabling of  and Intellectual 
+Copyright Hosting the DLI web site for accessing output. 
+free data the digitized data 
+available in  
+physical form New Projects Strengthen March,  
+
+ Country’s identity 2013 
+Digitize around 15-20 million pages by digitally 
+
+preserving the 
+National Heritage 
+and Intellectual 
+output. 
+
+  Internet   Roll out of   Availability of June 2012.  
+Proliferation & Internationalized Domain Names in 7 Domain Names in a 
+Governance major Indian Languages namely Hindi, few major Indian 
+ Bengali, Gujarati, Panjabi, Tamil, Scripts-Languages 
+Implemen- Telugu and Urdu.  Increase in the 
+tation of  number of Internet 
+Internationa- users. Hosting of 
+lized Domain local language 
+Names in websites. Overall 
+Indian increase in the 
+Languages number of users on 
+under .IN the Internet. Help in 
+Registry. development of 
+ content in local 
+
+ 101
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+language. 
+
+  An Open   Development of a framework, with the An open source June  2012  
+Source Web required toolset, to enable the sightless web browser with 
+Browser for the people browse the web. Open Source voice feedback for 
+Blind People  Web Browser with Text extraction the blind with 
+ engine; Text to Braille transliteration speech facilitation 
+
+system in Linux platform; Integration for navigation or 
+with Braille Devices; Integrating an data entry in a web 
+open source English TTS engine to the page. 
+web browser; Pilot Deployments, 
+Evaluation and user Testing of the 
+system; Facilitation of browsing 
+through mouse for the blind; 
+Formatting the extracted text into TTS 
+or Braille transliteration engine access 
+format; System Evaluation and Testing 
+
+  Deploying   Omnipresent Ethernet, indigenously A April, 2012 Outcome 
+Omnipresent developed by the Principle Investigator telecommunication  will be the 
+Ethernet Based through the DIT funded project product built in indigenousl
+Data-Centers in PERISCOPE (Pragmatic Efficient India, using y 
+Actual Reliable Internetworking Solution Indigenous developed 
+Networks – using Consumer centric Omnipresent technology and router 
+Validation of Ethernet) in a real network - two-data- deployed.   deployment 
+Project centers of a tier-1 service provider.  with 
+Periscope  Manufacturing of 50 routers of service 
+ OEthernet technology; Control plane providers 
+
+development; Deployment in MTNL. using the 
+
+ 102
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+ data centre 
+
+is assured 
+upto 85%. 
+
+  Virtualized   To build a cloud based on networking Develop, deploy, September, The project 
+Cloud technologies – providing end-to-end test and validate 2013 is in the 
+Computing services from the application layer all light-trails and initial 
+Infrastructure the way to the physical layer. Omnipresent phase of 
+using Light- Demonstration of high-speed traffic Ethernet layer to study and 
+trails and Very over the first version of the test-bed; demonstrate - test bed 
+Fast Switching Creation of a security framework for stand-alone end-to- develop-
+ cloud computing; Demonstration of end service ment. 
+
+virtualization of resources over 100 km manifested for 
+fiber; Study of autonomic two stage cloud computing 
+control algorithm; Implementation of needs; Intricacies of 
+security between virtual machines. virtualization over a 
+Implementation of admission control distributed 
+and of the two stage autonomic control infrastructure 
+algorithm and services over 8 node would be 
+test-bed.  investigated; Since 
+ this is a first end-to-
+
+end solution, 
+performance from 
+an end-to-end 
+would be measured 
+so as to showcase 
+applications over a 
+real network. 
+ 
+
+ 103
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  Testing and   Maintenance and possible emendations Roll out of domain 2014 Language 
+
+Deployment of to the IDN policies developed in line names in all the character 
+IDN Tools, with ICANN updations; Introduction of major Indian tables and 
+Maintenance new languages and scripts; Deployment languages variant 
+and Up- and Integration of the 7 languages tables and 
+gradation of approved by ICANN; Proposing the language 
+Policies and remaining 15 languages to ICANN; rules are 
+Assistance to Creation of tools for prevention of ready for 
+NIXI  scamming and phishing; Organizing most of the 
+– C-DAC Pune International Conference and IDN major 
+
+stakeholder meetings. Providing variant languages.  
+tables and ABNF’s for the 22 official Community 
+languages. Developing language consultatio
+policies for all 22 languages. n and 
+Organising language specific policy 
+community workshops for gathering finalization;  
+community consensus. Maintenance & Beta testing 
+Introduction of new languages and of the 
+scripts all 22 official languages domain  
+including alternative scripts, policies, name 
+tools like Floating keyboard and fonts registration 
+etc. Deployment and Integration of the processes 
+Indian languages that are added by are 
+ICANN/IANA in the root zone.  underway 
+
+  Global Internet   Initiating and conducting fundamental Bringing out April, 2012 The areas 
+Governance and and applied research to State and re- educational  for 
+Advocacy state Legal Systems and Instruments courseware on research, 
+(GIGA) and its interface with Internet Internet and its training and 
+
+Technology in every branch of Law Governance advocacy 
+Civil, Criminal, Evidential, Fiscal and aspects. Including identified 
+
+ 104
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+International. fundamental through a 
+Employment / Immigration/  research in human brain 
+ interface storming 
+
+technology. The from 
+institution will also experts 
+undertake advocacy from 
+initiatives for industry, 
+industry, law academia, 
+agency and govt in judiciary 
+the areas of Internet practitioner
+Governance based s and 
+on the study carried government
+out with policy . 
+makers, 
+international 
+organizations and 
+experts in the 
+domain area. 
+
+  Design and   Development of a dynamic firewall Design and develop September, Project 
+Development of Evolve adaptive mechanisms (behavior a dynamic firewall 2012 outcome 
+a Dynamic model); dynamic firewall rules; that shall provide  concept 
+Firewall algorithms and mechanisms for mechanisms for demonstrat
+Solution validation and consistency verification firewall auto re- ed to the 
+ of the dynamic rules; Re-configuration configuration, project 
+
+of the firewall based on consistent and formulation of review 
+validated set of rules as features of a adaptive rules and team in 
+dynamic firewall as a product. ensures the rule and Dec 2011 
+ policy consistency.  and found 
+
+ interesting. 
+Review of 
+
+ 105
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+the project 
+scheduled 
+within 3 
+months in 
+March 
+2012. 
+
+  Design &   Voice based Internet Browsing System To design, develop, March 2012 Project 
+Development of in Hindi for the Health Domain. integrate and outcome 
+Voice based Deliver voice enabled search system deliver voice concept 
+Internet for individuals and Visually Impaired enabled search demonstrat
+Browsing persons.  system for ed to the 
+System in Hindi  individuals and project 
+for the Health Visually Impaired review 
+Domain persons. Providing team in 
+
+user Interface to Dec 2011. 
+query in Hindi in Review of 
+both Textual and the project 
+Spoken form on the scheduled 
+World Wide Web within 3 
+for Education and months in 
+Health Domains.  March 
+ 2012. 
+And Provide 
+Ranked Output 
+results in textual 
+and speech form in 
+the search query 
+language. 
+
+ 106
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  Shruti-Drishti -   Develop a prototype system and The project September, Project 
+
+Advanced demonstrate the same through a mobile envisages to 2012 under 
+Technology for handset and to teach C-DAC-NISAL convert the stream review of 
+Visually Language (C-DAC’s Non-Invasive of images into the Project 
+Impaired using Sound Accessible Lemmatization sound captured by review 
+a Novel Language) to a group of young blind camera. Visually committee. 
+Approach of children. challenged users 
+PicDhwani  can visualize the 
+(PIcture and images after 
+Character training of C-DAC-
+Visualization NISAL language. 
+through This will help 
+Sound). Visually 
+ Challenged and 
+
+partial blind to 
+recognize and read 
+the text material. 
+
+  Design and   Design and development of a platform The outcome April,  2014 The lab 
+Development of to enable generation of high speed, low envisaged is the  level study 
+a Cooperative latency, realistic, highly resolute and Design and and experi-
+High precise network traffic and interconnect development of a ments 
+Performance interface for next generation gigabit platform to enable completed, 
+Traffic transport networks. To develop a generation of high FPGA 
+GENErator for Cooperative (PC & FPGA) High speed, low latency, based 
+Time-Sensitive Performance Traffic Generator realistic, highly module 
+Network configurable & programmable module resolute and precise under 
+AnalYSis to generate / facilitate high speed data network traffic and develop-
+(GENESYS) transfer capability also to enable pre / interconnect ment. 
+
+post processing and analyze network interface for next 
+traffic. Also function as a network generation gigabit 
+
+ 107
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+interface for high speed network and transport networks. 
+protocol wrapper between 40G 
+Ethernet to OTU3. 
+
+  Characterizatio   To explore the usage of UDT  Analysis report on April, 2013 Study and 
+n of UDT for as an alternative network  usage of UDT for analysis at 
+Bulk Data protocol for Grid, Cloud and  reliable bulk data the lab 
+Transfer Peer-to-Peer applications and  transfer level under 
+Applications in enable security in high-speed network applications and investi-
+High Speed and performance with the last mile  UDT support for gation. 
+Wireless having wireless network. Investigating identified 
+Networks  the usage of UDT for Bulk Data applications; 
+ Transfer Applications in High Speed Security enabled 
+
+and Wireless Networks - Identify the UDT APIs and Test 
+high speed applications using Grid / report providing the 
+Cloud; Transform the applications for performance & 
+the usage of UDT protocol; Design and throughput details 
+development of security API’s for over NKN fabric 
+UDT; Evaluating the performance with and last mile 
+the identified applications for security wireless networks 
+enable UDT protocol and Testing on with Availability of 
+National Knowledge Network fabric. pilot production 
+
+facility in the 
+organization.  
+
+  Systems   To address the systems challenges for Architectural March,  
+Challenges for the realization of transient social specification of 2014 
+Supporting networks, a community of users with transient social 
+Transient Social mobile devices that come together for network system, 
+Networks - Tata social activities of common interest and a prototype 
+Institute of (village market, emergency response, system for enabling 
+
+ 108
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+Fundamental disaster management etc.). Transient Social 
+Research,  Networks for 
+Mumbai  various applications 
+
+  Mobile   To build a mobile healthcare Development of a March,   
+Healthcare management test-bed that will include mobile healthcare 2014 
+Management research and development of the management test-
+Test-bed for following systems: (a) Performance bed that will 
+Pro-preventive evaluation of an end to end mobile facilitate pro-
+Healthcare solution to collect, store and maintain preventive, primary 
+using Next health data in a mobile computing and healthcare 
+Generation device; (b) Develop and evaluate nationwide. Mobile 
+Wireless algorithms for secure technologies like 
+Technologies downloading/viewing and diagnosis of BlackBerry and 
+
+high volume medical image/video data Android will be 
+by physicians using mobile broadband used towards 
+wireless networks. development of all 
+
+the components of 
+this test-bed. The 
+Android 3.0 
+operating system is 
+optimized for 
+mobile devices with 
+large tablet-like 
+screens. 
+ 
+ 
+ 
+
+ 109
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  Distributed   To explore the fundamental limits of This project will March,   
+
+Computation on distributed computing, as a function of address this trade- 2014 
+Distributed communication capabilities in a off, and develop 
+Data: Theory pervasive system in various computing efficient algorithms 
+and Practice - & communication scenarios, for distributed 
+Indian Institute characterize and develop efficient computation of 
+of Technology algorithms to compute functions of functions of interest 
+
+distributed data. Demonstrate solutions in practical 
+via a proof-of-concept implementation pervasive systems. 
+in pervasive computing applications of The project will 
+practical interest. yield an 
+ understanding of 
+
+the interaction 
+between 
+computation and 
+the capabilities of 
+the underlying 
+communication 
+network. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 110
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+  IPv6 based   Build a pilot for IPv6 adoption across the Build computing October  
+
+Cluster state and Provide two citizen services infrastructure on the 2013 
+Computing applications as Software as a Service ( IPv6 enabled 
+Infrastructure to Saas) platform Host the 
+provide Citizen • Himachal Roadways Transport 
+services by the Corporation  Software Portal on 
+
+State Govt. of • HP Board of School Education the IPv6 computing 
+   Build a Cluster Computing infrastructure environment 
+
+Himachal to help ease provision of hardware and  
+Pradesh software infrastructure for deploying 
+
+applications in an optimized and 
+redundant environment. 
+
+ 111
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+20. Facilitation of Facilitation of - 0.10 - Information Technology Investment Decongesting These are Proposals 
+
+Setting-up of Setting up of Regions (ITIRs) set up in different existing cities and long term have been 
+Integrated Integrated States/UTs. provide additional processes received 
+Townships Investment productivity and proposed from 4 
+ Regions employment during States 
+(e-Infrastructure) (ITIRs). generation through 2012-17 namely 
+
+IT/ITeS units in ITIRs proposed to (Phase-I) Andhra 
+the State/UTs.  be established.  Pradesh, 
+
+Karnataka, 
+Tamil 
+Nadu and 
+Odisha. 
+These are 
+under 
+process.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 112
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+21. Secretariat • Secretariat & 31.30 43.67 - • To meet running expenditure of the • To run office   
+
+(Economic Bldg. Secretariat and Plan Schemes smoothly. 
+Services) • Foreign Trade • CST re-imbursement of STPI units • Export promotion 
+ • Exhibitions • To organise exhibitions abroad for • Trade promotion  
+ Others - promotion of Trade  • Development of  
+ Seminars/ To organise seminars/workshops for electronics in IT 
+ Workshops development of electronics in IT 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 113
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+22. National Provide wide - 754.00 - Cyber Security Enhanced  March, 2013  
+ Informatics range of E- Network and application security audit security of  
+ Centre (NIC) Governance 
+  infrastructure and hardening NICNET and 
+
+Securing new Data Centres. services 
+  and services in 
+  the Country at Enhancement of security at NIC State  
+
+centres. 
+  various levels 
+  right from Providing different level of Cyber 
+
+Security training to NICNET users. 
+  Central 
+  Government,  
+  State Certifying Authority     
+  Governments to    
+  district Setting up New Registration DSC Subscribers March,2013 
+  administrations Authorities (RA) will be serviced by  
+  in their  three new RA  
+  initiatives  offices in NIC  
+  towards  States Centres  to  
+  providing good enable better  
+
+ Governance to support to the   
+the people. subscriber and  
+
+reduce the delivery  
+time 
+
+Enhancement of CA Services for Augmentation of March,2013  
+promotion of e-Governance CA Services to 
+
+cater to specialized 
+application of e-
+governance and 
+enhance the 
+security features of 
+e-Governance 
+applications. 
+
+ 114
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+      Design, Development,    
+
+ implementation of   
+ e-Governance applications at • Faster  services  
+ various locations/sites in sectors to citizen  
+ such as : • Ease of use for March 2013 
+ • Public Distribution end-users  
+     (e-PDS) • Better 
+ • Govt. Procurement management 
+     (e-Procurement)  
+ • Health (e-Hospital) Resulting in better 
+ • Office Management e-Governance 
+     (e-Office) 
+ • Judiciary (e-Courts) 
+ • Rural Development (MGNREGS, 
+ Punchayat Suite, RuralSoft etc.) 
+ 
+ • Transport (Vahan, Sarathi) 
+ • Immigration, Visa and Foreigners 
+
+Registration & Tracking (IVFRT) 
+• Property Registration 
+• Land Records etc. 
+
+ 
+
+ 115
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+     Videoconferencing infrastructure    
+
+ development   
+    
+ 15 State units and some selected More usage and Dec-  2012 
+
+district centers would be augmented better  
+with additional VC facility communication  
+ facilities.  
+   
+7 states having more than 30  districts To meet local Sept-2012 
+would be augmented needs and  
+ improvement of  
+ VC facilities.  
+  
+Remote Sensing & GIS    
+   
+National GIS Infrastructure, Image as Service Oriented March 2013 
+well as vector GIS services, priority National GIS 
+sector applications & training Framework with 
+ Web Services/APIs 
+
+to service various 
+E-governance & 
+planning users 
+ 
+ 
+ 
+ 
+
+ 116
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+     Data Centre To provide December,  
+
+• Enhancement of NDC at Shastri robust and 2013 
+Park and NDC, Pune. scalable  
+
+infrastructure at 
+• Enhancement of NIC State level National Level October,  
+
+Data Centres.  for e- 2012 
+governance 
+
+• National Data Centre at services. March, 2012 
+Bhubaneswar to be established.   
+
+ High Speed Terrestrial Circuits    
+   
+Operationalisation of connectivity To facilitate various March,2013 
+capacity and Bandwidth  Pan-India e-gov 
+Creation of   multiple virtual private projects 
+network to cater various mega e-gov 
+projects 
+NICNET International Gateway    
+project   
+ Enhanced and March,2013 
+Gateway Bandwidth will be upgraded efficient availability  
+to 20 Gbps of Internet Services  
+  
+
+ 
+ 
+ 
+ 
+ 
+
+ 117
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+23. National The objective of - 360.00 - NKN will interconnect all institutions The NKN will End of    
+
+Knowledge the National engaged in research, higher education facilitate the 2012-13 
+Network  Knowledge and scientific development in the knowledge sharing 
+(NKN) Network is to country, over a period of time.  in 6 verticals 
+
+bring together  including medical, 
+all the The output of the project will be a high education, 
+stakeholders in capacity countrywide Infrastructure at collaborative, 
+Science, education & research Institute level, research, 
+Technology, which will be available 24x7 to support countrywide 
+Higher education and research application, and classrooms 
+Education, other application as envisaged by these (CWCR), etc. and 
+Research & institution which require very high help the country to 
+Development, bandwidth.  evolve as 
+and Governance  knowledge society.  
+with speeds of  This will also 
+the order of Target for 2012-13 contribute in socio-
+gigabits per 
+second coupled i. To complete the NKN backbone economic activities 
+
+with extremely for the CORE (which includes all of the country 
+indirectly.  
+
+low latencies; the POPs at the State level). 
+through PoPs in ii. Extending the NKN connectivity 
+the respective to additional 350 institutes. 
+institutions/ iii. Completion of the infrastructure 
+organisation. work and operationalisation of all 
+ POPs at state level.  
+
+iv. Create various Test-bed 
+infrastructures for research in the 
+field of networks and security. 
+
+v. Facilitating implementation of 
+model projects indentified by 
+MPEC and monitoring them on a 
+
+ 118
+
+
+
+                                     Chapter – II               Financial Outlays & Projected Physical Outputs/Outcomes  
+  
+
+Sr. Name of Scheme/ Objective/ Outlay 2012-13 Quantifiable Deliverables/Physical Projected Processes/ Remarks/ 
+No Programme Outcome ( `  in crore) Outputs Outcomes Timelines Risk 
+
+ 
+   Non- Plan Comp    Factors 
+
+Plan Budget IEBR 
+timely basis. 
+
+vi. Establishment of international 
+R&D connectivity & internet 
+gateways. 
+
+vii. International connectivity with 
+other NRENs.   
+
+viii. Extending the NKN connectivity 
+to secondary PoPs of NKN at the 
+district headquarter level. 
+
+ix. Operationalisation of Data Centre at 
+NKN to deliver common services 
+(as mentioned in the figure) to all 
+the member organizations and 
+establishment of a full-fledged 
+Network Monitoring Centre. 
+
+x. Procurement of equipment for 
+connecting the remaining 
+institutions under NKN. 
+
+ 
+ 
+
+ 119

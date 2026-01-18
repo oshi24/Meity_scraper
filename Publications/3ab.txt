@@ -1,0 +1,554 @@
+﻿National Policy for leveraging Common Services Centre (CSC) ecosystem for 
+establishing Public Wi-Fi Broadband network 
+
+ 
+NOTAN ROY and PRAVIN R. CHANDEKAR 
+
+Ministry of Electronics & Information Technology 
+  
+ 
+Abstract    seamless citizen service delivery mechanisms under 
+Ubiquitous access to the net connectivity and its integrated platform supporting all kinds of digital 
+impact on the national GDP growth are widely financial services also. 
+recognized at all level. 'Always On' data connection  
+irrespective of the geographical variations has a 1. Introduction :: Need for the Policy 
+greater significance in respect of enabling the users to           Effective planning of socio-economic 
+remain in touch with the competitive world for greater development processes largely rely on the last mile 
+contributions on the emerging market facing connectivity. Extending high speed broadband 
+technological innovation & digitization for efficiency connectivity up to the last mile especially in the Rural 
+& inclusion- financial & social both. There has been & Remote areas by using the license based mobile 
+an increasing demand by individuals and technology is still a challenge for a large section of 
+organizations that the high speed uninterrupted data TSPs. Involvement of huge investment put the barrier 
+services should be made available at all the time at an to entry for the ISPs to facilitate the last mile 
+affordable & cheaper rate. Presently, contribution of connectivity due to lack of viability & sustainability in 
+mobile network like 3G/4G for data services has led to terms of return on investment (ROI). Wi-Fi spectrums 
+a greater benefit to the society. But, due to the rapidly mostly being the license-exempts can be a driving 
+increased mobile data overload fulfillment of users' force to motivate the ISPs to participate in those 
+demands are often compromised at the cost of unconnected areas, in case there is an appropriate 
+unwanted network latency leading to declining the Government Policy & Regulatory Processes in place 
+satisfaction level of the consumers. It has been a which shall guide as well as protect both the demand 
+research proven outcome that an wide spread network & supply sides in a fairly manner. The current regime 
+of Public Wi-Fi service can greatly improve this of Broadband Policy does not enable a neutral & 
+scenario as a complementary service in such a way interoperable Public Wi-Fi services & its accessibility. 
+that mobile data can be dynamically offloaded / shared Such regimes need to be revamped to facilitate an 
+to get rid of unwanted break in packet transmission. It efficient Public Wi-Fi network which further 
+has been a constant endeavor of the Government to necessitate standards & interoperable systems. Hence, 
+take remedial steps for improving the telecom grade of National Public Wi-Fi Broadband Service & 
+service (GoS) in accordance with the technological accessibility Policy aims to provide an enabling 
+evolution and its consumption for emerging national provision and unified platform for providing a reliable 
+growth. The instant article for proposal of and open access to the high speed data connectivity 
+research intends to study, explore and suggest for the citizens by leveraging various prevailing 
+
+policy framework under the aegis of government backbone infrastructures (backhaul) and front-end 
+
+for Public Wi-Fi Broadband service & accessibility service delivery ecosystem like CSCs to change the 
+
+for bringing digital revolution by encouraging market economy for bringing in greater impact on 
+
+developing innovative content & application based GDP etc.  
+
+ 
+2. Summary of findings / recommendations 
+ 
+The principles on which Public Wi-Fi service & accessibility need to be based include the following: 
+
+ Recommendations / Findings Brief Descriptions Outcome Indicators 
+
+1. Interoperability, compatibility, Wi-Fi devices & equipments must be Ease of adaptability. 
+open standards, scalability, quality interoperable, compatible, quality assured 
+of service & flexibility on user and should follow open international 
+portability standards to future upgradation.  
+
+2. Affordability Connectivity should be non-discriminatory, Common for all. 
+affordable & uniform by nature across the 
+country. 
+
+3 Secured payment structure & A National level integrated & secured Secure & Robust 
+encryption of accounting platform of Payment Interface supporting payment system 
+transaction data multiple ISPs should be adopted. 
+
+Page 1 of 7 
+ 
+
+
+
+4. Standardizing User authentication, -User authentication during registration Aadhaar or Passport 
+secured login & protection of user process should be standardized &  
+privacy independent of any device, ISP and  
+
+application. It should be a seamless process  
+for all types of users (foreign or domestic).  
+One of suggested method could be Aadhaar  
+for domestic users, and, Passport number  
+or any other method suggested by Ministry  
+of External Affairs (MEA) for foreign  
+users. Central authentication 
+-Secured login as per DoT instruction dated mechanism, ID/ 
+23.02.2009. Password in Mobile 
+ No./ OTP 
+ Proper encryption 
+-Protection of user's privacy in terms of algorithm.  
+information contents and identity should be 
+protected at any cost. 
+
+5. Uniform Institutional framework For collaborative action under clear cut Defined Roles & 
+for bringing professionalism at all Administrative & Organization Reforms at Responsibilities with 
+levels. State / District/ Panchayat level, as accountability at all 
+
+broadband is now a national demand. stakeholder levels. 
+6. Provision of Data load sharing For neutral Wi-Fi network for ease of "Always Connected"  
+
+between prevailing mobile movements by subscribers, there should 
+technologies and incumbent Wi-Fi be automatic switching between different 
+technology through Standardized technologies in case of data overload or 
+SLAs between ISPs  absence of either of the services.  
+
+7. Sustainable business model. Viable & guaranteed revenue sharing Win-Win situation 
+business models for ensuring sustainability 
+to both last mile village level entrepreneurs 
+/other capable kiosk operators and 
+ISPs/National CSC content & application 
+provider (CSC SPV)/any other CAPs. 
+
+8. Conformity to Net-neutrality & CAPs (Content & Application Providers) No bread-burger 
+right to equal access. should not be differently treated by the discrimination. 
+
+ISPs so as to ensure equal access of the Wi-
+Fi services by the users. 
+
+9. Conformity to existing Legal Wi-Fi operation should be in conformity LI (Lawful 
+framework with the existing legal framework of Cyber Interception) 
+
+Security (IT Acts) and Rules & users  
+should be always traceable.  
+As the spectrum is now license-exempt &  
+used by multiple ISPs, a comprehensive Legal conformity for 
+legal framework should be structured in unhampered 
+such a way so as to ensure proper planning operations. 
+of frequencies against the challenges over 
+scarcity of spectrum. 
+
+10. BOOT based commercial model State Governments/UT Administrations  
+for deployment of Public Wi-Fi need to take ownership of the model after 
+services public Wi-Fi network is rolled out 
+
+11. Creation of special purpose vehicle For regular assessments on frequency & National PMU as an 
+(SPV)- perpetuity in nature for site planning, monitoring, providing onus for coordinatings 
+wide implementation & monitoring supports at technical & financial entire implementation 
+even after government supports capabilities etc. even after Government 
+end supports end. 
+
+12. Leveraging existing Common The CSC Entrepreneurs, called VLEs can Lucrative Business 
+Services Centre (CSC) ecosystem also be entrusted to look after the model. 
+for doing voluminous transactions maintenance of Wi-Fi access points and 
+on specialized services of Digital scaling up the distribution of Wi-Fi 
+
+Page 2 of 7 
+ 
+
+
+
+Government-e-Governance, services. Rents can be compensated in 
+Financial & Social inclusion. various ways. 
+
+13. Right of the way (ROW) for ISPs Civic Body/Local Body to ensure ROW for Minimum formalities 
+to set up Wi-Fi hotspots faster deployment. 
+
+14. Justified frequency & site For widespread penetration of Wi-Fi, Fair competition would 
+planning to avoid interferences allocative efficiency having properly bring rising & 
+
+regulated frequency planning is a must, be sustainable business 
+it license-exempt or licensed,  models. 
+
+15. Pricing mechanism of Wi-Fi In case, the Government decides to Minimizing barriers to 
+spectrum leverage some more quantities of unused Entry for ISPs. 
+
+spectrum for Public Wi-Fi service, there 
+can be some possible ways (but not limited 
+to)- Initially license-exempt on trial basis & 
+later on licensed based on market economic 
+scenario. 
+
+   
+3. Regulatory issues, licensing restrictions and  While allocating spectrum for Public Wi-Fi, 
+way out government need to reserve some unlicensed 
+Following regulatory issues, licensing restrictions & spectrum for public utilities kind of services e.g. 
+other factors need to be addressed under a suitable re- e-Governance services, basic utility services and 
+engineered & revamped regulatory framework of ICT other important inclusion services (for CSCs) etc. 
+services to escalate the growth of public Wi-Fi  Regulatory measures ensuring that Wi-Fi devices 
+services in India. & equipments meet criteria of Interoperability, 
+ Despite the existence of unlicensed spectrum for Compatibility, Open standards, Scalability, 
+
+Wi-Fi in four different operating bands of Quality assurance & flexibility on user portability 
+frequency at present in India, there is a need to must be incorporated. 
+address the issues of limitations of their usage, as  A suitable government regulatory measure & 
+it would be a real challenge for ISPs to operate on benchmark needs to be formulated by the 
+such scarcity of spectrum with limited spot regulatory body to address the issue of packet 
+frequencies. For instance, outdoor use of those transmission interruption in case of network 
+frequency bands (like 5.725 - 5.825 GHz band) congestion on mobile networks in high density 
+should be allowed by allocating all the possible public footfall areas by mandating automatic 
+range of these spectrums free of license. handover to the public Wi-Fi networks for mobile 
+
+ There are several other frequency bands which traffic offload. TRAI needs to conduct periodical 
+can supply high capacity backhaul. For instance, audit on the Wi-Fi operation of various ISPs to 
+E-Band (80 GHz) and V-Band (40-75 GHz) for check the performance against the interferences 
+short distance application, clear Line of Sight and other factors. Government also needs to 
+(LOS) & low-rain areas. Other internationally suitably adopt some measures to incentivize the 
+harmonized bands in 6-42 GHz range viz. 26 TSPs/ISPs in terms of liberty on taxation system 
+GHz, 28 GHz, 32 GHz, 38 GHz and 42 GHz. according to the performance over uninterrupted 
+
+ Government needs to gradually workout to release data service provided to the citizens. ISPs may 
+larger quantities of unlicensed spectrum (as has decide to enter into appropriate SLAs with other 
+been done in many parts of the world) for better ISPs for sharing of public Wi-Fi infrastructure on 
+quality of service and reducing the loads on rental/ revenue share basis. It would also help in 
+existing networks. Utilizing TV White Spaces, i.e. resolving interference issues which can come up 
+unutilised frequency bands (470-690 MHz UHF) due to access points of different service providers 
+which were earlier used to prevent channel installed in a location using the same unlicensed 
+overlapping during analogue broadcasts of ISM band. 
+television programming, could be helpful in  With the advent of leveraging usage of larger 
+improving the quality of service with lesser quantities of unlicensed spectrum, possibility of 
+investments on Outdoor Wi-FI Access Point attributing increased non ionizing EMF radiation 
+(OPAP) infrastructures to create a wireless may arise. To avoid radiation hazards due to 
+backhaul for supporting further development of cumulative effect of EMF radiation, Government 
+wireless Internet access, and other experimental needs to properly regulate the usage of these 
+technologies. On Pilot basis, Government may bands through suitable recommended control 
+explore the technical & financial feasibility of mechanisms like monitoring the EMF 
+using these unused spectrums. Compliance & other standard benchmarks of 
+
+  radio access network etc. 
+
+Page 3 of 7 
+ 
+
+
+
+ For uninterrupted Wi-Fi coverage & widespread  
+adoption of Wi-Fi services across various  There is a need to consume the huge bandwidth of 
+geographical locations, there is a need to work BharatNet point of terminals (PoT) at Gram 
+out a definite policy framework by the Panchayat (GP) level up to the level of the 
+government with appropriate mechanism that can absorptive capacity. At present, no such concrete 
+provide guidance for ubiquitous Wi-Fi services, last mile connectivity model is present to further 
+across service providers. In view of the sluggish distribute the bandwidth up to the common public. 
+progress in adoption of Wi-Fi services in India, a From the various field studies on the ongoing 
+clear cut policy guidelines needs to be formally NOFN Pilot project for 59 GPs at three Blocks 
+released for guiding with the right direction (Arain, Parvada, Panisagar), it has been 
+towards development of necessary backbone ascertained that there is a need of collective 
+infrastructures called Wi-Fi Hub/Exchange actions at all institutional levels (local body & 
+(zone-wise/state-wise) with necessary centralized non-govt. organizations) for taking forward the 
+secure payment gateway mechanism which can bandwidth to every intended users of internet. 
+support standardized & viable business & Keeping in view of faster deployment with lesser 
+commercial model at the last mile establishing a investment & maintenance costs, Wi-Fi solution is 
+Win-Win situation for all the stakeholders & expected to play a major role at the last mile. For 
+users in terms of sustainability & performance. this, a demand side analysis for arriving at 
+For this, creation of national backbone absorptive capacity of present & potential 
+infrastructures for smooth handover & institutional users need to be assessed under 
+roaming in the Wi-Fi network & establishing the implementation framework of public Wi-Fi 
+internet exchange are the most significant Policy. Thorough research, study  & analysis 
+development areas for which right policy by premier institutes like IITs etc. should be 
+measures are required. Under such activities, also incorporated for a productive implementation. 
+there is a need to further standardize the Wi-Fi Also the intention & affordability of the common 
+transmission network by increasing its users need to be kept in mind for arriving at 
+performance in terms of radio coverage & market discovery of pricing for the connectivity as 
+bandwidth. In view of the increasingly over per their differential demands. To have the 
+crowded band in 2.54/5.8 GHz spectrum, the absolute potential users, there is a need to assess 
+need has been felt to increase the backhaul the reasons behind not using the internet (study 
+capacity by leveraging various underutilized or reveals it is 65% in the NOFN Pilot GPs) which 
+unused bands of spectrum to meet the demands of may vary from each other- for instance, lack of 
+crowd. For instance, utilizing unused TV White awareness in the people about BharatNet, lack of 
+spaces in UHF/VHF bandwidths can help to a required devices, lack of intentions-can continue 
+great extent in terms of coverage with low EIRP. existing work without internet etc. All these need 
+The Government should devise a suitable policy to be considered and suitably resolved for 
+with regulatory framework for leveraging such proliferating the Wi-Fi. 
+bands in the context of very low growth of Wi-Fi  With an intend to proliferate the broadband 
+hotspots, which is presently 31,518 only through Wi-Fi by using the BharatNet backhaul, 
+(Globally the increase in number of Wi-Fi Government may consider to recommend the 
+hotspots from 2013 to 2016 has been 568% following: 
+whereas India has an increase of 12% only). - Outdoor public Wi-Fi access point (OPAP) to 
+ be set up in each GP.  
+
+- Pilot test to establish last mile connectivity 
+models of service delivery which can support 
+various business model. 
+- OPAPs for provision of various citizen centric 
+services at rural level to be implemented through 
+viability gap funding (VGF) by reverse auction in 
+PPP mode. CSC SPV may be involved in assured 
+provision of services (e.g. Content & Application 
+Provider-CAP) through VGF model where first 
+right of refusal would be provided to CSC. 
+- Wi-Fi to be free for initial period of 3 months 
+& 2 GB data. Operation, maintenance & customer 
+interface to be the responsibility of bidder. 
+
+ - Use cable TV network, MSO, LCOs in 
+ provision of services through appropriate models. 
+
+Page 4 of 7 
+ 
+
+
+
+- Involvement of States in implementation and the sustainability through the way of partnership, 
+monitoring would be encouraged through collaboration & convergence of various Wi-Fi 
+appropriate mechanisms. States which complete servers presently working in silos. Whilst doing 
+work before scheduled timeline to be incentivized so, there should not be any scope for unwanted 
+in funding pattern of BharatNet. competition in the market which may narrow the 
+- Single agency such as BBNL to manage fibre profit margins in the Wi-Fi business. 
+from Block to GP level, but last mile service iii) Market discovery of prices based on different 
+delivery to be done by private operators, by business model of revenue sharing. 
+providing non-discriminatory access to the iv) Market discovery of prices based on different 
+citizens. commercial models of infrastructure set up- either 
+ Build Own Operate (BOO), Build Own Operate & 
+In this regard, a typical conceptual business model Transfer (BOOT) etc. 
+of 4-layered architectures may be considered: 
+
+1. Govt. Universal Platform for centralized 
+eService delivery and various socio-
+economic development programmes, like 
+MyGov, CSC-Digital Seva etc.: Government 
+to provide access infrastructures, build & 
+deployment cost (through VGF) for 
+expanding the footprints to overcome digital 
+divide and challenges over high cost-less 
+demand etc. For this, a centralized platform 
+needs to be leveraged for integrated service 
+delivery through suitable self-sustainable 
+models with accountability. 
+2. Operators/ISPs for network operation & 
+
+ 
+maintenance (O&M), marketing &  
+distribution, retailing & customer supports, 4. Deployment of commercial models 
+management of terrestrial backhaul etc. Regulatory/licensing or policy measures are required 
+3. Local business communities / to encourage the deployment of commercial models 
+Entrepreneurs for last mile coverage and for ubiquitous city-wide Wi-Fi networks as well as 
+ease of O&M. expansion of Wi-Fi networks in remote or rural areas 
+4. Users (individual/corporate level) For this, Government needs to consider the following 
+
+ recommendations: 
+For instance, Facebook has already been - Liberty to ISPs on taxation part until the model 
+adopting this architecture for Express Wi-Fi. becomes viable & sustainable. Telecom service 
+ tax regulation for Wi-Fi services need to be 
+
+ Leveraging additional spectrum & suitable reviewed for necessary amendment.  
+pricing mechanism of Wi-FI spectrum can be - Viability gap funding & transparent bidding 
+attributed as the fulcrum for establishing a process for selection of competent ISPs for 
+uniform national public Wi-Fi infrastructure. 
+
+deployment of Wi-Fi network through PPP mode. 
+In case, the Government decides to leverage some - Finalizing realistic approach of MSAs / SLAs for 
+more quantities of unused spectrum for Public Wi-
+
+Win-Win situation. Institutional 
+Fi service, there can be following possible ways, 
+
+Framework::clear cut Administrative & 
+but not limited to:  
+
+Organization Reforms at State / District/ Block/ 
+i) Releasing those unused spectrum as license-
+
+Panchayat level. 
+exempt on Pilot run basis for a definite duration. 
+
+- Direct involvement of Panchayats as one of the 
+ii) Depending upon the performance after 
+
+stakeholders for Commercial model as well as 
+implementation phase and also depending upon 
+
+revenue sharing Business model. Public-Private-
+the level of revenue earning by all the 
+
+Panchayat Partnership-PPPP for Commercial 
+stakeholders, an appropriate market discovery of 
+
+model & Public-Private-Panchayat-People 
+prices can be adopted to derive the pricing for 
+
+Partnership-PPPP for Business model. Here, 
+charging the license fee against release of those 
+
+people mean the small local entrepreneurs like 
+unused, but most effective radio frequency 
+
+CSC VLEs. 
+spectrums, keeping in view the rational market 
+
+- Need to develop Neutral Hotspot with multiple 
+mechanism, allocative efficiency & prospects of 
+
+SSIDs for addressing the issue of Quality-Divide. 
+more & more participation of ISPs for developing 
+
+- 2x2 Policy framework also needs to be addressed 
+standard business & commercial models ensuring 
+
+to have a balanced spectrum of Cost Vs Demand 
+Page 5 of 7 
+
+ 
+
+
+
+flow under different market conditions like-(A) - Identifying the local entrepreneurs (say CSC 
+Market bottlenecks (low-cost/low demand), (B) VLEs)  well capable in delivering various 
+Digital divide (high cost/low demand), (C) eServices through ICT enabled kiosks. They can 
+Tragedy of the commons (low cost/high demand), be entrusted to look after the maintenance of Wi-
+(D) Market power (high cost/high demand) etc. Fi access points and scaling up the distribution of 
+
+- Unbundling models to be evolved for reduced Wi-Fi services to different categories of users 
+transactional costs per mega byte. (domestic / commercial / educational / industrial) 
+
+- Commercial models leverage the uniqueness of as per tariff plans. Rents can be compensated in 
+Wi-Fi capabilities. various ways. Access points O&M cost should be 
+
+- For mobile data offload (MDO), standard SLAs appropriately compensated by provisioning free 
+need to be worked out for quick adoption by Wi-Fi access to those VLEs for running his/her 
+TSPs & ISPs. kiosk operations in delivering various services 
+
+- Cash based economy, electronic payments of like G2C, B2C, e-Banking, Telemedicine, digital 
+small amounts and ease of use are still some literacy mission etc.. Based on the categories of 
+challenges against monetization span, hence, eServices & their volumes of transactions, 
+these need to be properly addressed for wider suitable revenue sharing business models can also 
+penetration to the Indian society. be derived at GP level. As current model of CSC 
+
+- Need to develop centralized switching grid & scheme at GP level (now renamed as Digital Seva 
+billing Hub(s) for subscribers’ mobility Kendra) under Digital India is based on 80/20 
+management (for data) and aggregated payment revenue sharing mechanism on the commission 
+platform (secured & robust). Proposed SPV may earned, the concerned State Government must 
+look after O&M of this Hub(s). To avoid take the calls at Apex level for deciding a 
+variation in charging & billing, Uniform data balanced methodology of revenue sharing linked 
+plans need to be devised for the subscribed users to utilization of connectivity on various 
+intended to get the facility of both technological eServices. Such Business models can also be 
+platforms (mobile & Wi-Fi). For this, the most designed based on the various popular models 
+viable case may appear when existing TSPs used for the provision of Internet access 
+offering mobile services shall participate as Wi-Fi through public Wi-Fi networks such as Paid 
+service enablers.   Model, Freemium model, Advertisement-based 
+
+- Establishing Institutional Framework for model, Aggregators model etc. This policy 
+collaborative action under clear cut document suggests to deploy these models as 
+Administrative & Organization Reforms at State / per the geographic nature of the places as well 
+District/ Panchayat level, as it should be a as consumers' behaviours & needs.    
+Mission Mode Project (MMP). - Advertisement based model may be the most 
+
+- Requires most competitive but uniform pricing useful model in village areas, as the 
+for both the consumers & other stakeholders. 
+
+Government and many non-government 
+Equitable revenue sharing. Proposing 80/20 
+
+organizations are conducting various awareness 
+revenue sharing on the commission earned 
+
+creation programme in rural India through 
+between local entrepreneurs & other stakeholders, 
+
+advertisements for bringing them into the 
+in case, pre-defined targets are met. 
+
+- mainstream of human development by 
+ Creating a Special Purpose Vehicle (like BBNL, 
+
+CSC SPV) for regular assessments on education, skills & self-employments etc.  
+
+implementation, monitoring, providing supports - Paid Model or Freemium model are generally 
+
+at technical & financial capabilities etc. even after applicable for urban areas.  
+
+Government supports end. Need to review the - For availing the Wi-Fi facility anywhere in the 
+
+roles of existing SPVs for incorporating these country especially by those citizens who need 
+new activities. to move around on regular basis, Aggregators 
+
+- Constituting State/UT level Apex body model would be the most appropriate one. 
+comprising members from all the associated Normally, it is applicable for business oriented 
+organizations / civic bodies for handholding & people in the City areas.  
+directing ISPs for smooth implementation of Wi- - Currently, the CSC platform is managed by CSC 
+Fi network and to take the ownership of the Special Purpose Vehicle (CSC SPV) which is 
+model after it becomes fully functional till the last basically a national level service aggregator and 
+mile. content & application provider. On the other 
+
+5. Deployment of Business models hand, it has already taken an active initiative 
+For adopting viable business models for public Wi-Fi towards developing a Rural Wi-Fi 
+network proliferation, following features need to be infrastructure & hoist of suitable applications 
+followed: enabling and empowering it towards a “Smart 
+
+Page 6 of 7 
+ 
+
+
+
+village”. In this pursuit, CSC SPV has got “pay-as-you-go basis or post-paid basis & many 
+Unified License (CAT A) for ISP and for others. 
+instance, it has recently extended the bandwidth  
+of BharatNet up to the last mile through Wi-Fi Keywords:  
+solutions at around 600 villages across the  
+country. So, the instant proposed Policy BOOT: Built Own Operate & Transfer 
+recommends to develop similar solution across PMU: Program Management Unit 
+the nation that is believed to be taken very 
+quickly to the villages and implemented. The CSC: Common Services Centre 
+design Goal should be to achieve the lowest cost RoW: Right of the way  
+for the Communications infrastructure whilst 
+fulfilling the requirements of the applications in ISP: Internet Service Providers 
+
+terms of performance. A Proof of Concept TSP: Telecom Service Providers 
+(PoC) should be worked out to arrive upon a 
+
+UHF: Ultra high frequency 
+standard set of equipments & lesser 
+deployment cost that can then be replicated OPAP: Outdoor Wi-FI Access Point 
+across all the villages activated under the Wi-Fi: Wireless Fidelity 
+NOFN/BharatNet project. Digital Seva Kendras 
+(CSCs) should be made capable to maintain GDP: Gross Domestic Product 
+
+Outdoor Wi-Fi Access Points (OPAPs) and ICT: Information & Communication technology 
+facilitate distribution of Wi-Fi connectivity to the 
+customer near their place of residence. This will MDO: Mobile Data Offload 
+
+lead to a true digital empowerment of the rural MMP: Mission Mode Project 
+populace including the young and aspiring youth 
+
+SPV: Special Purpose Vehicle  
+of emergent India. 
+ GP: Gram Panchayat 
+6. Conclusions VLE: Village Level Entrepreneurs 
+To make such initiative of leveraging CSC for 
+public Wi-Fi more robust in the broader LI: Lawful Interception 
+
+spectrum, Government needs to develop a EMF: Electro Magnetic Field 
+National level integrated structure of Wi-Fi 
+
+NOFN: National Optical Fiber Network 
+network with various technological aspects 
+including provision of sharing the same by BOO: Build Own Operate 
+multiple ISPs. Such unified aggregated platform 
+
+MSO: Multi Service Operator 
+needs to be featured with secured Payment 
+Interface approved by RBI with options of LCO: Local Cable Operator    
+registration open for all ISPs. CSC SPV being a VGF: viability gap funding  
+national level aggregator of eServices already 
+obtained in principal approval from Reserve Bank CAP: Content & Application Provider 
+
+of India (RBI) for functioning as nation-wide Bill O&M: operation & maintenance 
+Payment Operating Unit (BPOU). BBPOU 
+
+G2C, B2C : Govt. to Citizen , Business to Consumers 
+system to be integrated with Unified Payment 
+Interface (UPI) of National Payment Corporation BBPS: Bharat Bill Payment Services  
+of India (NPCI) is a bill payment system in India 
+
+NPCI: National Payment Corporation of India 
+with a single point providing ‘anytime anywhere 
+payment system’ to customer. BBPOU shall help UPI: Unified Payment Interface 
+CSCs become ubiquitous service points for all PoC: Proof of Concept 
+consumers & make them accountable too. Such 
+Bill Payment Services (BBPS) activity can R-WiFI : Rural Wi-Fi 
+
+facilitate the collection of repetitive payment of BBPOU: Bharat Bill Payment Operating Unit 
+everyday utility services such as Wi-Fi bills-
+
+ 
+
+Page 7 of 7

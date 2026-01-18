@@ -1,0 +1,1539 @@
+﻿भारत सरकार 
+
+GOVERNMENT OF INDIA 
+ 
+
+इले ॉ नक  और सूचना ौ यो गक  मं ालय 
+क   
+
+अनुदान  क  योरेवार माँग 
+DETAILED 
+
+ 
+
+DEMANDS FOR GRANTS 
+OF 
+
+MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY 
+FOR 
+
+2019 - 2020 
+
+
+
+ 
+
+
+
+वषय सूची 
+TABLE OF CONTENTS 
+
+पृ ठ/Page   
+अनुदान  के योरेवर माँग - अनुदान सं या 24 इले ॉ नक  और सूचना 
+
+1 1. Detailed Demands for Grants - Demand No.24 Ministry of 
+ौ यो गक  मं ालय Electronics and Information Technology 1-10 
+
+2. त ठान क  अनुज़मा नत मता तथा इसके लए ावधान 2. Estimated Strength of establishment and provision therefor 11 
+क य योजना म बा य प से सहायता ा त प रयोजनाओं पर यय के 
+
+3. 3. Project-wise provision for expenditure on externally-aided 
+लए प रयोजना वार ावधान projects in the Central Plan. 12 
+
+वष 2019-20 को 25 लाख पये अथवा इससे अ धक लागत के यय के Statement showing broad details of expenditure (Other than 
+4. (क  ायोिजत और क य े  क  योजनाओं के अलावा) ावधान के 4. Centrally Sponsored and Central Sector Schemes) provisions 13 
+
+यापक यौरे दशाने वाला ववरण प  costing ` 25 lakh and above in BE 2019-2020 
+वष 2019-20 म गैर सरकार  नकाय  को सहायता अनदुान के लए कए 
+
+5. 5. Details of Provision in BE 2019-20 for Payment of Grants-in-
+गये ावधान का यौरा aid to Non-Government Bodies 14 
+
+काय अनुबंध - 5 करोड़ पये अथवा उससे अ धक लागत के अलग 
+6. 6. Works Annexure - Details of individual works costing ` 5 
+
+अलग काय  का यौरा crore or above 15 
+
+सावज नक े  के उधयम  तथा वभागीय उप म  क  प रयोजनाओं 
+7. 7. Statement showing revised cost estimates of project of Public 
+
+क  संशो धत लागत के अनुमान दशाने वाला ववरण प  Sector Undertakings and Department Undertakings 16 
+
+वष 2019-20 म गैर सरकार  नकाय  को पाँच लाख से अ धक मू य Particulars of Government Property of value exceeding 
+8. वाल  सरकार  संप  के अंतरण अथवा उपहार के जानकार  देने वाला 8. rupees five lakh proposed to be transferred/gifted to Non- 17 
+
+ववरण प  Government bodies in 2019-20 
+वष 2019-20 म बजट अनुमान म अंतररा य नकाय  को दए जाने 
+
+9. 9. Statement showing contributions to International Bodies 
+वाले अंशदान दशाने वाला ववरण प  provided for in the Budget Estimates for 2019-20 18-19 
+
+31.3.2018 क  ि थ त के अनुसार क य सरकार वारा द  गयी गारंट  
+10. 10. Statement showing the Guarantees given by the Central 
+
+और बकाया क  जानकार  देने वाला ववरण प  Government and outstanding as on 31.03.2018 20 
+
+वष 2017-18 के दौरान नजी सं थान /संगठन /अलग अलग यि तय  Statement showing Grant-in-aid exceeding ` 5 lakh 
+11. को वीकृत 5 लाख पये (आवत ) अथवा 10 लाख पये (अनावत ) से 11. (Recurring) or ` 10 lakh (Non-recurring) sanctioned to private 21 
+
+यादा का सहायता अनुदान दशाने वाला ववरण प  institutions/ organisation/ individuals during 2017-2018 
+भारत के समे कत न ध (सी एफ आइ) से 10 लाख पये से अ धक Statement showing the source of funds for grantee bodies 
+
+12. त वष का अनुदान ा त करने वेल अनुदान ाह  नकाय  के लए 12. receiving grants of over Rs.10 lakh per year from 22 
+न ध के ोत दशाने वाला ववरण प  Consolidated Fund of India (CFI) 
+बजट अनुमान 2019-20 म  यू सेवा वशेष / सेवा का नया साधन के 
+
+13 13 Particular of New Service/ New Instrument of Service for 
+लए ावधान which provision is made in the Budget Estimates 2019-20. 23 
+
+14 नकद  बंधन णाल  2019-20 14 Cash Management System 2019-20 24 
+15. ल य  के शीषवार व ततृ ावधान दशाने वाला ववरण प  15. Annexure showing the detailed provision Object Headwise 25 
+
+ 
+
+
+
+ 
+ 
+
+
+
+1
+
+अनुदान  क  यौरेवार मांग, 2019-2020 DETAILED DEMANDS FOR GRANTS
+
+मांग सं या DEMAND NO. 24
+Ministry of Electronics and Information Technology 
+
+                                    (हज़ार पय  म) (In Thousands of Rupees)
+राज व  Revenue पू ंजी     Capital जॊड़ Total
+
+ भा रत Charged 0 0 0
+  वीकृत Voted 63060000 3480000 66540000
+
+िववरण इस कार ह:ै- The details are as follows:-
+वा तिवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Description Budget Estimates
+2017-2018 2018-2019 2018-2019 2019-2020
+
+राज व भाग Revenue Section
+
+   सिचवालय- आ थक सेवाएं (मु य शीष)   3451 Secretariat - Economic Services(Major Head)
+   सिचवालय (लघु शीष)   00.090 Secretariat (Minor Head)
+  इले ॉिनक  और सूचना ौ ोिगक  मं ालय   15 Ministry of Electronics & Information Technology
+
+520845 560000 560000    वेतन  15.00.01 Salaries 640000
+414 2000 2000    समयोप र भ ा  15.00.03 Overtime Allowance(OTA) 2000
+
+... 1000 1000    पुर कार  15.00.05 Rewards 1000
+6658 11000 11000    िच क सा उपचार  15.00.06 Medical Treatment 11000
+
+22297 30000 30000    दशेीय या ा य  15.00.11 Domestic Travel Expenses 30000
+17215 22500 22500    िवदशे या ा य  15.00.12 Foreign Travel Expenses 22500
+
+209118 256500 218500    कायालय य  15.00.13 Office Expenses 207700
+2635 4000 4000     कराया, महसूल और कर  15.00.14 Rents, Rates and Taxes 4000
+1019 5000 5000     काशन  15.00.16 Publications 4000
+505 3000 15000    अ य शासिनक य  15.00.20 Other Administrative Expenses 15000
+
+... ... ...    िव ापन और चार  15.00.26 Advertising and Publicity 1000
+59717 82000 82000    लघु िनमाण काय  15.00.27 Minor Works 82000
+
+575 1000 1000     ावसाियक सेवाएं  15.00.28 Professional Services 2000
+10014 20000 46000    अ य संिवदा मक सेवाएं  15.00.30 Other Contractual Services 45000
+
+446 2000 2000    अ य भार  15.00.50 Other Charges 2000
+    व ता ए शन लान  15.96 Swachhata Action Plan
+
+... ... ...    कायालय य  15.96.13 Office Expenses 28200
+  सूचना ौ ोिगक  15.99 Information Technology
+
+... ... ...    कायालय य  15.99.13 Office Expenses 5000
+Total - Ministry of Electronics & Information 
+
+851458 1000000 1000000    जॊड़ - इले ॉिनक  और सूचना ौ ोिगक  मं ालय ... Technology (Subhead) 1102400
+851458 1000000 1000000    जॊड़ - सिचवालय ... Total - Secretariat (Minor Head) 1102400
+
+
+
+2
+वा तिवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Description Budget Estimates
+2017-2018 2018-2019 2018-2019 2019-2020
+
+    संल  कायालय(लघु शीष)   00.091 Attached Offices(Minor Head)
+  रा य सूचना व ान क  (एनआईसी)   13 National Informatics Centre (NIC)
+  थापना   13.01 Establishment
+
+5715047 6000000 7073600    वेतन  13.01.01 Salaries 6780000
+262 300 300    मजदरूी  13.01.02 Wages 300
+364 600 600    समयोप र भ ा  13.01.03 Overtime Allowance(OTA) 300
+
+34490 35000 35000    िच क सा उपचार  13.01.06 Medical Treatment 30000
+37491 40000 44000    दशेीय या ा य  13.01.11 Domestic Travel Expenses 45000
+
+691 800 1700    िवदशे या ा य  13.01.12 Foreign Travel Expenses 1500
+439160 200000 216000    कायालय य  13.01.13 Office Expenses 198500
+16904 17000 17000     कराया, महसूल और कर  13.01.14 Rents, Rates and Taxes 16500
+1499 1500 1500     काशन  13.01.16 Publications 1500
+
+11954 10000 14000    अ य शासिनक य  13.01.20 Other Administrative Expenses 10000
+199983 200000 199000    पू त और साम ी  13.01.21 Supplies and Materials 20000
+
+2466 2500 2500    िव ापन और चार  13.01.26 Advertising and Publicity 1500
+498877 490000 466000    लघु िनमाण काय  13.01.27 Minor Works 400000
+
+2176977 1899000 1899000     ावसाियक सेवाएं  13.01.28 Professional Services 1900000
+... ... ...    अंशदान  13.01.32 Contributions ...
+
+800 900 900    अ य भार  13.01.50 Other Charges 900
+ पु तक और आव धक   13.02 Books and Periodical
+
+4927 ... ...     काशन  13.02.16 Publications ...
+ क य सावज नक खर द पोटल (सीपीपीपी)   13.03 Central Public Procurement Portal (CPPP)
+
+... 1000 2000    पू त और साम ी  13.03.21 Supplies and Materials 2000
+49994 40000 40000     ावसाियक सेवाएं  13.03.28 Professional Services 40000
+
+  डटेा क  और लाउड सेवाएं  13.04 Data Centres and Cloud Services
+... 150000 150000     कायालय य  13.04.13 Office Expenses 80000
+... 3900 3900    लघु िनमाण काय  13.04.27 Minor Works 100
+... 1000 100     ावसाियक सेवाएं  13.04.28 Professional Services 100
+
+    िश ण  13.05 Training
+... 3000 3000     दशेीय या ा य  13.05.11 Domestic Travel Expenses 2500
+... 3000 3000     अ य शासिनक य  13.05.20 Other Administrative Expenses 2600
+... 500 500     ावसाियक सेवाएं  13.05.28 Professional Services 200
+
+  व ता ए शन लान  13.96 Swachhta Action Plan
+... ... ...    कायालय य  13.96.13 Office Expenses 1500
+
+  सूचना ौ ोिगक  13.99 Information Technology
+... ... ...    पू त और साम ी  13.99.21 Supplies and Materials 165000
+
+9191886 9100000 10173600    जॊड़ -रा ीय सूचना िव ान क             (एनआईसी) ... Total - National Informatics Centre (NIC) 9700000 
+9191886 9100000 10173600    जॊड़ - संल  कायालय ... Total - Attached Offices (Minor Head) 9700000 
+
+10043344 10100000 11173600    जॊड़ मु य शीष 3451 ... Total Major Head 3451 10802400 
+
+
+
+3
+
+वा तिवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+Actuals Budget Estimates Revised Estimates िववरण Description Budget Estimates
+
+2017-2018 2018-2019 2018-2019 2019-2020
+
+जनगणना सव ण और सांि यक  (मु य शीष) 3454 Census Surveys and Statistics (Major Head)
+सव ण और सांि यक 02 Surveys and Statistics (Sub-Major Head)
+व श ट पहचान योजना (लघु शीष) 286 Unique Identification Scheme (Minor Head)
+भारतीय व श ट पहचान ा धकरण (यूआयडीएआय) 01 Unique Identification Authority of India (UIDAI)
+थापना और आधार स म सेवाएं 01.09 Establishment and Aadhar Enabled Services
+
+... ... ...  सहायता अनुदान-सामा य 01.09.31 Grants-in-Aid-General 8620000
+
+... ... ...  पू ंजीगत प रसंप य  के नमाण के लए अनुदान 01.09.35 Grants for creation of capital assets 3000000
+
+... ... ...   सहायता अनुदान-वेतन 01.09.36 Grants-in-Aid-Salaries 650000
+जॊड़ - Total 01 Unique Identification Authority of India (UIDAI) 12270000
+जॊड़ - Total 286 Unique Identification Scheme (Minor Head) 12270000
+जॊड़ - Total 02 Surveys and Statistics (Sub-Major Head) 12270000
+जॊड़ - Total 3454 Census Surveys and Statistics (Major Head) 12270000
+
+  पूव  तर े  (मु य शीष) 2552 North Eastern Areas (Major Head)
+  दरूसंचार और इलै  ॉिन  स उ ोग -             इलै  ॉिन  स Telecommunication & Electronics Industries - 
+(लघु शीष) 0.172 Electronics( Minor Head)
+  डिजटल इं डया ो ाम 21 Digital India Programme
+  जनशि त वकास 21.01 Manpower Development
+
+... 430000 430000    सहायता अनुदान-सामा य 21.01.31 Grants-in-Aid General 800000
+
+... ... ...    पूंजी आि तय 21.01.35 Grants for Creation of Capital Assets ...
+  इले ॉ नक शासन 21.02 Electronic Governance
+
+... 400000 400000    सहायता अनुदान-सामा य 21.02.31 Grants-in-Aid General 520000
+  रा य ान नेटवक 21.08 National Knowledge Network
+
+... 300000 1340000    सहायता अनुदान-सामा य 21.08.31 Grants-in-Aid General 200000
+
+... ... ...    पूंजी आि तय 21.08.35 Grants for Creation of Capital Assets ...
+  सूचना ौ यो गक  / इले ॉ न स / सीसीबीट        म आर 
+एंड डी 21.09 R&D In Information Technology/Electronics/CCBT
+
+... 250000 250000    सहायता अनुदान-सामा य 21.09.31 Grants-in-Aid General 413000
+Promotion Of Electronics and It Hardware 
+
+   इले ॉिनक  / आईटी हाडवेयर िविनमाण को        Manufacturing (MSIPS, EDF and Manufacturing 
+ो साहन (एम-िस स, ईडीएफ एवं ल टर         िविनमाण) 21.1 Clusters)
+
+... 200000 ...    सहायता अनुदान-सामा य 21.10.31 Grants-in-Aid General 1000000
+
+... ... ...    पूंजी आि तय 21.10.35 Grants for Creation of Capital Assets ...
+  आईट  / आईट ईएस उ योग को बढ़ावा देना 21.11 Promotion of IT/ITeS Industries
+
+... 150000 ...    सहायता अनुदान-सामा य 21.11.31 Grants-in-Aid General 100000
+
+  साइबर सुर ा प रयोजनाएं (एनसीसीसी और अ य) 21.12 Cyber Security Projects (NCCC & Others)
+... 45000 45000   साइबर सुर ा प रयोजनाएं (एनसीसीसी और अ य) 21.12.31 Grants-in-Aid General 200000
+... 25000 25000    पूंजी आि तय 21.12.35 Grants for Creation of Capital Assets ...
+
+    धान मं ी ामीण िडिजटल सा रता अिभयान 21.13 Pradhan Mantri Gramin Digital Sakshrta Abhiyan
+... 880000 880000     सहायता अनुदान-सामा य 21.13.31 Grants in Aid General 518000
+
+   िडिजटल भुगतान का चार 21.14 Promotion of Digital Payments
+... 400000 ...     अंशदान 21.14.32 Contributions ...
+... 3080000 3370000    जॊड़ - िडिजटल इंिडया ो ाम ... Total - Digital India Programme (Subhead) 3751000
+
+   जॊड़ - दरूसंचार और इलै  ॉिन  स उ ोग -           Total - Telecommunication & Electronics Industries - 
+... 3080000 3370000 इलै  ॉिन  स (लघु शीष) ... Electronics (Minor Head) 3751000
+... 3080000 3370000    जॊड़ मु य शीष 2552 ... Total Major Head 2552 3751000
+
+
+
+4
+वा तिवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Description Budget Estimates
+2017-2018 2018-2019 2018-2019 2019-2020
+
+   उ ोग (मु य शीष)  2852 Industries(Major Head)
+   दरूसंचार और इलै  ॉिनक उ ोग  07 Telecommunication and Electronic Industries
+   इलै  ॉिन  स (लघु शीष)  07.202 Electronics(Minor Head)
+  डिजटल इं डया ो ाम  85 Digital India Programme
+  जनशि त वकास  85.01 Manpower Development
+
+836 ... ...    िवदशे या ा य  85.01.12 Foreign Travel Expenses ...
+2119053 1970000 1970000    सहायता अनुदान-सामा य  85.01.31 Grants-in-Aid General 2105500
+
+450 ... ...    अ य भार  85.01.50 Other Charges 2000
+  इले ॉ नक शासन  85.02 Electronics Governance
+
+... 500 500    कायालय य  85.02.13 Office Expenses 500
+32 1000 1000     काशन  85.02.16 Publications 1000
+
+1350 12000 12000    अ य शासिनक य  85.02.20 Other Administrative Expenses 10000
+... 5000 5000    िव ापन और चार  85.02.26 Advertising and Publicity 2000
+
+18401 30000 30000     ावसाियक सेवाएं  85.02.28 Professional Services 35000
+2059988 2890000 2890000    सहायता अनुदान-सामा य  85.02.31 Grants-in-Aid General 2825000
+
+1303 1500 1500    अंशदान  85.02.32 Contributions 1500
+4182 10000 10000    अ य भार  85.02.50 Other Charges 5000
+
+  रा य ान नेटवक  85.10 National Knowledge Network (NKN)
+1075100 1020000 1020000    सहायता अनुदान-सामा य  85.10.31 Grants-in-Aid General 800000
+
+ 
+  बाहरी सहायता ा  प रयोजनाएं (ई-गवनस)  85.13 Externally Aided Projects (E-Governance)
+
+167499 250000 250000    सहायता अनुदान-सामा य  85.13.31 Grants-in-Aid General 500000
+Promotion of Electronics and IT Hardware 
+
+   इले ॉिनक  / आईटी हाडवेयर िविनमाण को        Manufacturing (MSIPS, EDF and Cluster 
+ो साहन (एम-िस स, ईडीएफ एवं ल टर         िविनमाण)  85.14 Manufacturing)
+
+39 100 100    दशेीय या ा य  85.14.11 Domestic Travel Expenses 100
+3 400 400    कायालय य  85.14.13 Office Expenses 400
+
+609 1000 1000    अ य शासिनक य  85.14.20 Other Administrative Expenses 500
+17116 30000 15000    िव ापन और चार  85.14.26 Advertising and Publicity 10000
+40290 100000 75000     ावसाियक सेवाएं  85.14.28 Professional Services 80000
+27019 10700 10700    अ य संिवदा मक सेवाएं  85.14.30 Other Contractual Services 9000
+
+540575 100000 1000000    सहायता अनुदान-सामा य  85.14.31 Grants-in-Aid General 500000
+2099750 2300000 2300000    पूंजी आि तय  85.14.35 Grants for Creation of Capital Assets 2160000
+1368404 5000000 4349100    अ य भार  85.14.50 Other Charges 5000000
+
+   आईटी / आईटीईएस उ ोग को ो साहन  85.15 Promotion of IT and ITeS Industries
+60000 200000 200000    सहायता अनुदान-सामा य  85.15.31 Grants-in-Aid General 200000
+
+... 50000 238100    अ य भार  85.15.50 Other Charges 700000
+  सूचना ौ यो गक  / इले ॉ न स / सीसीबीट        म आर 
+एंड डी  85.16 R&D In Information Technology/Electronics/CCBT
+
+1007999 1420000 1520000    सहायता अनुदान-सामा य  85.16.31 Grants-in-Aid General 3367500
+1343 2000 2000    अंशदान  85.16.32 Contributions 2000
+
+... 8000 8000    अ य भार  85.16.50 Other Charges 8000
+
+
+
+5
+वा तिवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Description Budget Estimates
+2017-2018 2018-2019 2018-2019 2019-2020
+
+ िनभया फंड से सहायता ा  मिहला सुर ा के     िलए पैिनक Project Development and Field Testing of Panic 
+ि वच आधा रत सुर ा उपकरण का     प रयोजना िवकास Switch Based Safety Device for Aiding Womens 
+और फ ड परी ण  85.17 Safety Financed from Nirbhaya Fund
+
+10220 ... ...    सहायता अनुदान-सामा य  85.17.31 Grants-in-Aid General ...
+  साइबर सुर ा प रयोजनाएं (एनसीसीसी और अ य)  85.18 Cyber Security Projects (NCCC and Others)
+
+... ... ...    दशेीय या ा य  85.18.11 Domestic Travel Expenses 4500
+
+... ... ...    िवदशे या ा य  85.18.12 Foreign Travel Expenses 2000
+
+... ... ...    कायालय य  85.18.13 Office Expenses 37500
+
+... ... ...     कराया, महसूल और कर  88.18.14 Rents, Rates and Taxes 28000
+
+... ... ...    अ य शासिनक य  88.18.20 Other Administrative Expenses 4000
+
+... ... ...    लघु िनमाण काय  88.18.27 Minor Works 200
+
+... ... ...     ावसाियक सेवाएं  88.18.28 Professional Services 500
+
+... ... ...    अ य संिवदा मक सेवाएं  88.18.30 Other Contractual Services 8000
+238987 330000 248300    सहायता अनुदान-सामा य  85.18.31 Grants-in-Aid General 435000
+240445 350000 350000    पूंजी आि तय  85.18.35 Grants for Creation of Capital Assets ...
+
+... ... ...    अ य भार  85.18.50 Other Charges 300
+   िडिजटल भुगतान का चार  85.19 Promotion of Digital Payments
+
+13579 450000 100000     िव ापन और चार  85.19.26 Advertising and Publicity 50000
+28862 50000 50000     ावसाियक सेवाएं  85.19.28 Professional Services 60000
+
+... ... ...    सहायता अनुदान-सामा य  85.19.31 Grants in Aid General 10000
+188314 4517800 710000     अंशदान  85.19.32 Contributions ...
+
+... ... 6057800    अ य भार  85.19.50 Other Charges 4700000
+    धान मं ी ामीण िडिजटल सा रता अिभयान  85.20 Pradhan Mantri Gramin Digital Sakshrta Abhiyan
+
+1000000 1900000 1900000    सहायता अनुदान-सामा य  85.20.31 Grants in Aid General 2884800
+च पयन सेवा े  योजना  85.21 Champion Services Sector Scheme
+
+... ... ...    सहायता अनुदान-सामा य  85.21.31 Grants in Aid General 55
+
+... ... ...    अ य भार  85.21.50 Other Charges 45
+12331748 23010000 25325500    जॊड़ -  िडिजटल इंिडया ो ाम ... Total - Digital India Programme (Subhead) 26549900
+
+  नयामक अ धकार   88 Regulatory Authorities
+  मानक करण, पर ण और गुणव ा माणन         Standardisation, Testing and Quality Certification 
+(एसट यूसी)   88.01 (STQC)
+
+757440 830000 830000    वेतन  88.01.01 Salaries 900000
+1568 2000 1500    मजदरूी  88.01.02 Wages 1500
+
+39 500 500    समयोप र भ ा  88.01.03 Overtime Allowance(OTA) 200
+4926 10000 10000    िच क सा उपचार  88.01.06 Medical Treatment 10000
+
+19266 20000 20000    दशेीय या ा य  88.01.11 Domestic Travel Expenses 20000
+571 1000 1000    िवदशे या ा य  88.01.12 Foreign Travel Expenses 2000
+
+96520 101500 121500    कायालय य  88.01.13 Office Expenses 130000
+1051 2000 2000     कराया, महसूल और कर  88.01.14 Rents, Rates and Taxes 2200
+793 2000 2000    अ य शासिनक य  88.01.20 Other Administrative Expenses 2500
+
+2222 8000 7000    पू त और साम ी  88.01.21 Supplies and Materials 7000
+305 1000 100     िव ापन और चार  88.01.26 Advertising and Publicity 100
+
+2634 5000 5000    लघु िनमाण काय  88.01.27 Minor Works 5000
+989 1000 1000     ावसाियक सेवाएं  88.01.28 Professional Services 1000
+
+1661 5000 11900    अ य संिवदा मक सेवाएं  88.01.30 Other Contractual Services 12000
+372 2000 2000     छा ुि //वजीफा  88.01.34 Scholarships Stipend 2500
+
+1272 9000 4500    अ य भार  88.01.50 Other Charges 4000
+  साइबर सुर ा (सीईआरट -इन)   88.02 Cyber Security (CERT-In)
+
+52509 110000 95000    वेतन  88.02.01 Salaries 180000
+65 5000 500    िच क सा उपचार  88.02.06 Medical Treatment 500
+
+3910 12500 3500    दशेीय या ा य  88.02.11 Domestic Travel Expenses 3500
+2410 9000 5000    िवदशे या ा य  88.02.12 Foreign Travel Expenses 5000
+
+57370 145000 125000    कायालय य  88.02.13 Office Expenses 130000
+84583 50000 50000     कराया, महसूल और कर  88.02.14 Rents, Rates and Taxes 50000
+
+
+
+6
+वा तिवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Description Budget Estimates
+2017-2018 2018-2019 2018-2019 2019-2020
+
+4394 6000 2000    अ य शासिनक य  88.02.20 Other Administrative Expenses 5000
+... ... ...    िव ापन और चार  88.02.26 Advertising and Publicity 9500
+
+2474 10000 10000     ावसाियक सेवाएं  88.02.28 Professional Services 10000
+20048 40000 25000    अ य संिवदा मक सेवाएं  88.02.30 Other Contractual Services 25000
+
+... ... ...    सहायता अनुदान-सामा य  88.02.31 Grants-in-Aid General ...
+131 500 300    अंशदान  88.02.32 Contributions 300
+
+... ... ...     छा ुि //वजीफा  88.02.34 Scholarships/Stipend 500
+
+... ... ...    पूंजी आि तय  88.02.35 Grants for Creation of Capital Assets ...
+1343 12000 2000    अ य भार  88.02.50 Other Charges 700
+
+ माणीकरण ा धकार  के नयं क (सीसीए)   88.03 Controller Of Certifying Authorities (CCA)
+22285 22500 25000    वेतन  88.03.01 Salaries 30000
+
+194 1500 1500    िच क सा उपचार  88.03.06 Medical Treatment 1500
+913 1500 1500    दशेीय या ा य  88.03.11 Domestic Travel Expenses 1500
+212 1000 1000    िवदशे या ा य  88.03.12 Foreign Travel Expenses 1000
+
+16981 20000 20000    कायालय य  88.03.13 Office Expenses 21500
+... ... ...    अ य शासिनक य  88.03.20 Other Administrative Expenses 300
+
+3978 5000 5000    िव ापन और चार  88.03.26 Advertising and Publicity 5000
+2281 7500 5000     ावसाियक सेवाएं  88.03.28 Professional Services 5000
+
+... ... ...    अ य संिवदा मक सेवाएं  88.03.30 Other Contractual Services 2500
+12500 10000 10000    सहायता अनुदान-सामा य  88.03.31 Grants-in-Aid General 11000
+
+... ... ...    पूंजी आि तय  88.03.35 Grants for Creation of Capital Assets ...
+12 1000 1000    अ य भार  88.03.50 Other Charges 700
+
+1180222 1470000 1408300    जॊड़ - िनयामक ािधकरण ... Total - Regulatory Authorities (Subhead) 1600000
+
+  वाय  और अ य नकाय  क  सहायता   89 Assistance to Autonomous and Other Bodies
+Centre for Development of Advanced Computing (C-
+
+  उ नत क यू टगं के वकास के लए क  (सी-डकै)   89.01 DAC)
+50000 ... ...    सहायता अनुदान-सामा य  89.01.31 Grants-in-Aid General ...
+
+215000 ... ...   पू ंजीगत प रसंप य  के नमाण के लए अनुदान  89.01.35 Grants for Creation of Capital Assets ...
+655000 1000000 1000000    सहायता अनुदान-वेतन  89.01.36 Grants-in-Aid Salaries 1200000
+
+  ए लाइड माइ ोवेव इले ॉ न स इंजी नय रगं और   Society for Applied Microwave Electronics 
+अनुसंधान के लए सोसायट  (समीर)   89.02 Engineering and Research (SAMEER)
+
+60000 220000 220000    सहायता अनुदान-सामा य  89.02.31 Grants-in-Aid General 200000
+20000 30000 302900    पूंजी आि तय  89.02.35 Grants for Creation of Capital Assets 132000
+
+340000 450000 450000    सहायता अनुदान-वेतन  89.02.36 Grants-in-Aid Salaries 568000
+  इले ॉ नक ौ यो गक  के लए साम ी के लए     क  Centre For Materials For Electronic Technology (C-
+(सी-मेट)   89.04 MET)
+
+12472 50000 50000    सहायता अनुदान-सामा य  89.04.31 Grants-in-Aid General 50000
+12000 ... 27100    पूंजी आि तय  89.04.35 Grants for Creation of Capital Assets 50000
+
+115000 150000 170000    सहायता अनुदान-वेतन  89.04.36 Grants-in-Aid Salaries 200000
+  डिजटल इं डया कॉप रेशन (डीआईसी)   89.05 Digital India Corporation (DIC)
+
+13526 7500 7500    सहायता अनुदान-सामा य  89.05.31 Grants-in-Aid General 10000
+7500 2500 2500    पूंजी आि तय  89.05.35 Grants for Creation of Capital Assets 5000
+
+35000 40000 40000    सहायता अनुदान-वेतन  89.05.36 Grants-in-Aid Salaries 45000
+  भारतीय व श ट पहचान ा धकरण (यूआयडीएआय)   89.06 Unique Identification Authority of India
+
+9199800 11550000 11768700    सहायता अनुदान-सामा य  89.06.31 Grants-in-Aid General ...
+1850200 1650000 1031300    पूंजी आि तय  89.06.35 Grants for Creation of Capital Assets ...
+450000 550000 650000    सहायता अनुदान-वेतन  89.06.36 Grants-in-Aid Salaries ...
+
+Total - Assistance To Autonomous and Other Bodies 
+13035498 15700000 15720000    जॊड़ - वाय  और अ य िनकाय  क  सहायता ... (Subhead) 2460000
+26547468 40180000 42453800    जॊड़ - इलै  ॉिन  स (लघु शीष) ... Total - Electronics (Minor Head) 30309900
+
+
+
+7
+वा तिवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Description Budget Estimates
+2017-2018 2018-2019 2018-2019 2019-2020
+
+   अनुसूिचत जाितय  के िलए िवशेष घटक योजना      (लघु Special Component Plan for Schedule Castes (Minor 
+शीष)   07.789 Head)
+  डिजटल इं डया ो ाम   07 Digital India Programme
+  जनशि त वकास   07.01 Manpower Development
+
+91300 200000 200000    सहायता अनुदान-सामा य  07.01.31 Grants-in-Aid General 600000
+  इले ॉ नक शासन   07.02 Electronic Governance
+
+120518 310000 310000    सहायता अनुदान-सामा य  07.02.31 Grants-in-Aid General 300000
+  रा य ान नेटवक   07.03 National Knowledge Network
+
+73300 70000 110000    सहायता अनुदान-सामा य  07.03.31 Grants-in-Aid General 300000
+... ... ...    पूंजी आि तय  07.03.35 Grants for Creation of Capital Assets ...
+
+    धान मं ी ामीण िडिजटल सा रता अिभयान   07.05 Pradhan Mantri Gramin Digital Sakshrta Abhiyan
+... 440000 820000     सहायता अनुदान-सामा य  07.05.31 Grants in Aid GeneraL 898000
+
+   िडिजटल भुगतान का चार   07.06 Promotion of Digital Payments
+... 210000 ...     अंशदान  07.06.32 Contributions ...
+... ... ...    अ य भार  07.06.50 Other Charges 820000
+
+   आईटी / आईटीईएस इंड ीज का संवधन   07.07 Promotion of IT ITeS Industries
+... 50000 ...    सहायता अनुदान-सामा य  07.07.31 Grants in Aid General ...
+
+   सूचना ौ ोिगक  / इले ॉिन स / सीसीबीटी म    
+अनुसंधान एवं िवकास   07.08 R&D in Information Technology/Electronics/ CCBT
+
+... 50000 10000     सहायता अनुदान-सामा य  07.08.31 Grants in Aid General 195500
+   
+
+285118 1330000 1450000  कुल - िडिजटल इंिडया काय म (उपशाखा) ... Total - Digital India Programme (Subhead) 3113500
+   जॊड़ - अनुसूिचत जाितय  के िलए िवशेष घटक           Total - Special Component Plan For Schedule 
+
+285118 1330000 1450000 योजना ... Castes (Minor Head) 3113500
+   जनजाित े  उप योजना(लघु शीष)   07.796 Tribal Area Sub Plan(Minor Head)
+  डिजटल इं डया ो ाम   07 Digital India Programme
+  जनशि त वकास   07.01 Manpower Development
+
+354200 400000 400000    सहायता अनुदान-सामा य  07.01.31 Grants-in-Aid General 500000
+  इले ॉ नक शासन   07.02 Electronic Governance
+
+399500 340000 340000    सहायता अनुदान-सामा य  07.02.31 Grants-in-Aid General 300000
+  रा य ान नेटवक   07.03 National Knowledge Network
+
+201600 110000 730000    सहायता अनुदान-सामा य  07.03.31 Grants-in-Aid General 300000
+... ... ...    पूंजी आि तय  07.03.35 Grants for Creation of Capital Assets ...
+
+    धान मं ी ामीण िडिजटल सा रता अिभयान   07.05 Pradhan Mantri Gramin Digital Sakshrta Abhiyan
+... 780000 780000    सहायता अनुदान-सामा य  07.05.31 Grants in Aid General 879200
+
+    िडिजटल भुगतान का चार   07.06 Promotion of DIgital Payments
+... 330000 ...    अंशदान  07.06.32 Contributions ...
+... ... ...    अ य भार  07.06.50 Other Charges 360000
+
+   आईटी / आईटीईएस उ ोग को ो साहन   07.07 Promotion of IT ITeS Industries
+... 50000 ...     सहायता अनुदान-सामा य  07.07.31 Grants in Aid General ...
+
+   सूचना ौ ोिगक  / इले ॉिन स / सीसीबीटी म    
+अनुसंधान एवं िवकास   07.08 R&D in Information Technology Electronics CCBT
+
+... 50000 10000     सहायता अनुदान-सामा य  07.08.31 Grants in Aid General 174000
+955300 2060000 2260000    जॊड़ - िडिजटल इंिडया ो ाम ... Total - Digital India Programme (Subhead) 2513200
+955300 2060000 2260000    जॊड़ - जनजाित े  उप योजना ... Total - Tribal Area Sub Plan (Minor Head) 2513200
+
+27787886 43570000 46163800    जॊड़ मु य शीष 2852 ... Total Major Head 2852 36236600
+
+
+
+8
+वा तिवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Description Budget Estimates
+2017-2018 2018-2019 2018-2019 2019-2020
+
+   िवदेशी  यापार और िनयात संव न(मु य शीष)  3453 Foreign Trade And Export Promotion(Major Head)
+   िनयात संवधन और बाजार िवकास के िलए         Assistance For Exports Promotion And Market 
+सहायता(लघु शीष)   00.194 Development(Minor Head)
+  सीएसट  तपू त   04 CST Reimbursements
+
+366610 ... ...    अ य भार  04.00.50 Other Charges ...
+366610 ... ...    भा रत ... Charged ...
+
+... ... ...     वीकृत ... Voted ...
+366610 ... ...    जॊड़ - सीएसटी ितपू त ... Total - CST Reimbursements (Subhead) ... 
+366610 ... ...    भा रत ... Charged ...
+
+... ... ...     वीकृत ... Voted ...
+Total - Assistance For Exports Promotion And 
+
+366610 ... ...    जॊड़ - िनयात संवधन और बाजार िवकास के िलए   सहायता ... Market Development (Minor Head) ... 
+366610 ... ...    भा रत ...   Charged ...
+
+... ... ...     वीकृत ...   Voted ...
+366610 ... ...    जॊड़ मु य शीष 3453 ... Total Major Head 3453 ... 
+366610 ... ...    भा रत ...   Charged ...
+
+... ... ...     वीकृत ...   Voted ...
+38197840 56750000 60707400    जॊड़ - राज व भाग ... Total - Revenue Section 63060000
+
+366610 ... ...    भा रत ...   Charged ...
+37831230 56750000 60707400     वीकृत ...   Voted 63060000
+
+  पूंजी भाग Capital Section
+   दरूसंचार और वै ुत उ ोग  पर पूंजी प र  यय       (मु य Capital Outlay on Telecommunication and Electronic 
+शीष)  4859 Industries(Major Head)
+  इले ा न स  02 Electronics
+   अनुसंधान और िवकास (लघु शीष)   02.004 Research and Development (Minor Head)
+   एसटी यूसी के िलए भूिम और भवन   16 Land and Building for STQC
+   एसटी यूसी काय म   16.10 STQC Programme
+
+26068 50000 42500    मु य िनमाण काय  16.10.53 Major Works 50000
+26068 50000 42500    जॊड़ - एसटी यूसी के िलए भूिम और भवन ... Total - Land and Building For STQC (Subhead) 50000
+
+  मशीनरी और उपकरण एसटी यूसी और अ य       Machinery and Equipment for STQC and Other 
+प रयोजना  के िलए    17 Projects
+   एसटी यूसी काय म   17.13 STQC Programme
+
+14405 50000 37500     मशीनरी और उपकरण  17.13.52 Machinery and Equipment 50000
+   साइबर सुर ा   17.16 Cyber Security
+
+77482 350000 431700     मशीनरी और उपकरण  17.16.52 Machinery and Equipment 480000
+   जॊड़ - मशीनरी और उपकरण एसटी यूसी और           Total - Machinery and Equipment for STQC and 
+
+91887 400000 469200 अ य प रयोजना  के िलए  ... Other Projects (Sub-head) 530000
+Promotion of Electronics and IT Hardware 
+
+   इले ॉिनक  / आईटी हाडवेयर िविनमाण को        Manufacturing (MSIPS, EDF and Cluster 
+ो साहन (एम-िस स, ईडीएफ एवं ल टर         िविनमाण)   18 Manufacturing)
+
+509900 900000 690900    िनवेश  18.00.54 Investment 1100000
+Total - Promotion of Electronics and IT Hardware 
+
+   जॊड़ - इले ॉिनक  / आईटी हाडवेयर िविनमाण को        Manufacturing (MSIPS, EDF and Cluster 
+509900 900000 690900 ो साहन (एम-िस स, ईडीएफ एवं ल टर         िविनमाण) ... Manufacturing) (Subhead) 1100000
+
+627855 1350000 1202600    जॊड़ - अनुसंधान और िवकास (लघु शीष) ... Total - Research and Development (Minor Head) 1680000
+627855 1350000 1202600    जॊड़ मु य शीष 4859 ... Total Major Head 4859 1680000
+
+
+
+9
+वा तिवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Description Budget Estimates
+2017-2018 2018-2019 2018-2019 2019-2020
+
+   अ  य सामा  य आ थक सेवाओ पर पूंजी प र  यय      (मु य Capital Outlay on Other General Economic 
+शीष)  5475 Services(Major Head)
+   मशीनरी और उपकरण (लघु शीष)   00.052 Machinery and Equipments (Minor Head)
+  रा ीय सूचना िव ान क  (एनआईसी)   07 National Informatics Centre (NIC)
+
+National Informatics Programme NICNET and New 
+   रा ीय सूचना िव ान काय म िनकनेट और नए    िजला क   07.01 District Centres
+
+1148183 1095000 1095000     मशीनरी और उपकरण  07.01.52 Machinery and Equipment 815000
+   रा य सूचना व ान काय म ड   07.02 National Informatics Programme GRID
+
+49971 50000 50000     मशीनरी और उपकरण  07.02.52 Machinery and Equipment 50000
+   मॉड लंग जीआईएस और िडजाइन काय म   07.05 Modelling GIS and Design Programme
+
+4853 5000 5000     मशीनरी और उपकरण  07.05.52 Machinery and Equipment 5000
+  ोजे ट NICSAT   07.06 Project NICSAT
+
+9900 10000 10000     मशीनरी और उपकरण  07.06.52 Machinery and Equipment 10000
+    ोजे ट नोड   07.09 Project Node
+
+99963 100000 100000     मशीनरी और उपकरण  07.09.52 Machinery and Equipment 100000
+   स ल पि लक ो योरमट पोटल (सीपीपीपी)   07.11 Central Public Procurement Portal (CPPP)
+
+57607 70000 70000     मशीनरी और उपकरण  07.11.52 Machinery and Equipment 70000
+
+  एनआईसी रा य और िजला क  के िलए भूिम      और भवन   07.12 Land and Building for NIC State and District Centres
+199231 170000 170000    मु य िनमाण काय  07.12.53 Major Works 250000
+
+    साइबर सुर ा   07.13 Cyber Security
+... 150000 150000     मशीनरी और उपकरण  07.13.52 Machinery and Equipment 150000
+
+   डाटा सटर और लाउड स वसेज   07.14 Data Centres and Cloud Services
+... 250000 250000     मशीनरी और उपकरण  07.14.52 Machinery and Equipment 350000
+
+1569708 1900000 1900000    जॊड़ - रा ीय सूचना िव ान क  (एनआईसी) ... Total - National Informatics Centre (Subhead) 1800000
+1569708 1900000 1900000    जॊड़ - मशीनरी और उपकरण (लघु शीष) ... Total - Machinery and Equipments (Minorhead) 1800000
+1569708 1900000 1900000    जॊड़ मु य शीष 5475 ... Total Major Head 5475 1800000
+2197563 3250000 3102600    जॊड़ - पूंजी भाग ... Total - Capital Section 3480000
+
+40762013 60000000 63810000    कुल जोड़ ... Grand Total 66540000
+366610 ... ...    भा रत ...   Charged ...
+
+40395403 60000000 63810000     वीकृत ...   Voted 66540000
+
+
+
+10
+वा तिवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Description Budget Estimates
+2017-2018 2018-2019 2018-2019 2019-2020
+
+Details of Recoveries adjusted in Accounts in 
+य क  कमी म लेखा म समायोिजत बरामदगीः का िववरण reduction of Expenditure
+
+राज व भाग Revenue Section
+   सिचवालय- आ थक सेवाएं (मु य शीष)  3451 Secretariat - Economic Services(Major Head)
+
+   अिधक भुगतान क  वसूिलयां घटाएं(लघु शीष)   00.911 Deduct-Recoveries of Overpayments (Minor Head)
+-162 ... ... घटाइये वसूिलयां  00.00.70 Deduct Recoveries ...
+-162 ... ...    जॊड़ - ... Total - Deduct-Recoveries of Overpayments ... 
+-162 ... ...    जॊड़ - अिधक भुगतान क  वसूिलयां घटाएं ... Total - Deduct-Recoveries of Overpayments ... 
+-162 ... ...    जॊड़ मु य शीष 3451 Total Major Head 3451 ... 
+
+   उ ोग (मु य शीष)  2852 Industries(Major Head)
+
+   दरूसंचार और इलै  ॉिनक उ ोग  07 Telecommunication And Electronic Industries
+Deduct Amount Met From Nirbhaya Fund(Minor 
+
+   िनभया फंड (माइनर हेड) से कटौती क  गई रािश   07.902 Head)
+
+   मिहला सुर ा के िलए पैिनक ि वच आधा रत       सुर ा Project Development and Field Testing of Panic 
+उपकरण का प रयोजना िवकास और फ ड    परी ण   01 Switch Based Safety Device for Aiding Women Safety
+
+-10220 ... ... घटाइये वसूिलयां  01.00.70 Deduct Recoveries ...
+  जॊड़ - मिहला सुर ा के िलए पैिनक ि वच              Total - Project Development And Field Testing Of 
+आधा रत सुर ा उपकरण का प रयोजना           िवकास और Panic Switch Based Safety Device For Aiding 
+
+-10220 ... ... फ ड परी ण ... Women Safety ... 
+
+-10220 ... ...    जॊड़ - अिधक भुगतान क  वसूिलयां घटाएं ... Total - Deduct Amount Met from Nirbhaya Fund ... 
+
+   अिधभुगतान क  वसूली घटाएं (लघु शीष)   07.911 Deduct Recovery of Overpayments (Minor Head)
+-386108 ... ... घटाइये वसूिलयां  00.00.70 Deduct Recoveries ...
+-386108 ... ...    जॊड़ - अिधभुगतान क  वसूली घटाएं ... Total - Deduct Recovery Of Overpayments ... 
+-386108 ... ...    जॊड़ - अिधभुगतान क  वसूली घटाएं ... Total - Deduct Recovery Of Overpayments ... 
+-396328 ... ...    जॊड़ मु य शीष 2852 ... Total Major Head 2852 ... 
+-396490 ... ...    जॊड़ - राज व भाग ... Total - Revenue Section ... 
+-396490 ... ...    कुल जोड़ - वसूिलयां ... Grand Total - Recoveries ... 
+
+
+
+11
+
+DETAILED DEMANDS FOR GRANTS 2019-2020 
+Demand No.24
+
+APPENDIX-XXXI
+ESTIMATED STRENGTH OF ESTABLISHMENT AND PROVISION THEREFOR
+
+Strength as on 1st March 2018 2019 2020          (In thousands of Rupees)
+Pay Band/ Grade Pay Status of Post Group Total No. No. of Estimated Estimated Actuals Budget Revised Budget 
+
+of Post of Post Emp in Sanctioned Sanctioned 2017-18 2018-19 2018-19 2019-20
+G/NG Reg/ (A/B/C) Position Strength Strength 1 Salary 4240876 4513500 5150160 5118000
+
+Temp/ 2 Allowances (other than OTA 2827250 3009000 3433440 3412000
+Adhoc & travel expenses)
+
+80000 (Fixed) G Reg A 1 1 1 1 3 Wages 1830 2300 1800 1800
+67000-79000 G Reg A 3 2 3 3 4 Over Time Allowances 817 3100 3100 2500
+37400-67000/12000 G Reg A 1 1 1 1 5 Domestic Travel Expenses 83916 107100 102100 107100
+37400-67000/10000 G Reg A 59 57 165 265 6 Foreign Travel Expenses 21935 34300 31200 34000
+37400-67000/8900 G Reg A 604 597 660 824 Total 7176624 7669300 8721800 8675400
+37400-67000/8700 G Reg A 1085 1076 1129 928
+15600-39100/7600 G Reg A 714 690 531 521
+15600-39100/6600 G Reg A 511 384 768 833
+15600-39100/5400 G Reg A 30 28 30 30
+9300-34800/5400 G Reg A 1142 705 969 944
+9300-34800/4800 G Reg B 133 112 145 145
+9300-34800/4600 G Reg B 265 259 148 56
+9300-34800/4200 G Reg B 0 0 0 0
+15600-39100/6600 NG Reg B 46 52 51 51
+15600-39100/5400 NG Reg B 1 1 1 1
+9300-34800/5400 NG Reg B 13 13 12 12
+9300-34800/4800 NG Reg B 0 0 0 0
+9300-34800/4600 NG Reg B 324 293 481 560
+9300-34800/4200 NG Reg B 137 101 137 137
+9300-34800/4200 NG Reg C 376 56 213 133
+5200-20200/2800 NG Reg C 58 49 58 58
+5200-20200/2400 NG Reg C 369 198 369 369
+5200-20200/2000 NG Reg C 2 1 2 2
+5200-20200/1900 NG Reg C 270 159 270 270
+5200-20200/1800 NG Reg C 468 271 468 468
+TOTAL 6612 5106 6612 6612
+G = Gazetted Reg = Regular
+NG=Non Gazetted Temp=Temporary
+
+
+
+12 
+ 
+
+ 
+अनुदान  क  यौरेवर माँगे 2019-20 
+
+DETAILED DEMANDS FOR GRANTS 2019-20  
+प र श ट - XXXII 
+
+APPENDIX - XXXII 
+बा य सहायता ा त प रयोजनाओं के लए प रयोजना वार ावधान/ यय 
+
+ PROJECT-WISE PROVISION FOR EXPENDITURE ON EXTERNALLY-AIDED PROJECTS 
+ 
+
+(हज़ार पये म) 
+(In thousands of Rupees) 
+
+मु य प रयोजना का नाम वा त वक 2017-2018 संशो धत अनुमान 2018-2019 बजट अनुमान 2019-2020 
+शीष Name of the Actual 2017-2018 Revised Estimates 2018-2019 Budget Estimates 2019-2020 
+
+Major Project बजट य िजसम बजट के बजट य िजसम बजट के बजट य िजसम बजट के 
+Head सहायता ज़ रए बा या सहायता ज़ रए बा या सहायता ज़ रए बा या 
+
+Budget सहायता Budget सहायता Budget सहायता 
+Support Of which Support Of which Support Of which 
+
+external aid external aid external aid 
+through through through 
+budget budget budget 
+
+1 2 3 4 5 6 7 8 
+2852 E-delivery of public 16,74,99 16,74,99 25,00,00 25,00,00 50,00,00 50,00,00 
+
+Services 
+Development Policy 
+
+Loan from World 
+Bank (e-Bharat) 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+13 
+ 
+
+अनुदान  क  यौरेवर माँगे 2019-20 
+DETAILED DEMANDS FOR GRANTS 2019-2020  
+
+प र श ट - XXXIII 
+APPENDIX - XXXIII 
+
+ 
+25 लाख पए क  तथा उससे अ धक लागत वाल  योजनाओं के लए ावधान पर यय 2019-20  का प ट यौरा दशाने वाल  अनसूुची 
+
+ 
+STATEMENT SHOWING BROAD DETAILS OF EXPENDITURE (OTHER THAN  CENTRALLY SPONSORED AND 
+
+CENTRAL SECTOR SCHEMES) PROVISIONS COSTING RS.25 LAKH AND ABOVE IN BE 2019-2020 
+ 
+
+(हज़ार पये म)  
+(In thousands of Rupees) 
+
+ सं या अनुदान सं या तथा सब - हेड  बजट अनुमान योजना के सं ेप म यौरे बजट अनुमान 2019-20 
+S. No. Demand No. and Sub-head Brief particulars of the scheme म ावधान 
+
+Provision in  
+B.E. 2019-20 
+
+1 3451.00.090.15 1 Secretariat 110,24,00 
+2 3451.00.091.13 2 National Informatics Centre (NIC) 970,00,00 
+3 2852.07.202.88.01 3 STQC Directorate 1,10,00,00 
+4 2852.07.202.88.02 4 Cyber Security (CERT-IN) 42,00,00 
+5 2852.07.202.88.03 5 Controller of Certifying Authorities  8,00,00 
+
+Centre for Development of Advanced 
+6 2852.07.202.89.01 6 Computing (C-DAC) 120,00,00 
+
+Demand Society for Applied Microwave Electronics 
+7 No.24 2852.07.202.89.02 7 Engineering and Research (SAMEER) 90,00,00 
+
+Central for Materials for Electronics 
+8 2852.07.202.89.04 8 Technology (C-MET) 30,00,00 
+9 2852.07.202.89.05 9 Digital India Corporation (DIC) 6,00,00 
+
+Unique Identification Authority of India 
+10 3454.02.286.01 10 (UIDAI) 1227,00,00 
+11 4859.02.004.16.10 11 STQC Directorate 5,00,00 
+12 4859.02.004.17.13 12 STQC Directorate 5,00,00 
+13  5475.00.052.07 13 National Informatics Centre (NIC) 180,00,00 
+
+  योग/TOTAL 2903,24,00 
+
+
+
+14 
+ 
+
+अनुदान  क  यौरेवर मागेँ 2019-2020 
+DETAILED DEMANDS FOR GRANTS 2019-2020  
+
+प र श ट-XXXIV 
+APPENDIX - XXXIV 
+
+  गैर सरकार  नकाय  क  सहायक अनुदान  क  अदायगी के लए कए गये ावधान  का यौरा 2019-20 
+DETAILS OF PROVISIONS IN BE 2019-20 FOR PAYMENTS OF GRANT-IN-AID TO NON-GOVERNMENT BODIES 
+
+ 
+(हज़ार पये म) / (in thousands of Rupees) 
+
+अनुदान  म सहयता ा त करने वाले सहयता का मु य आवत / अनावत / बजट अनुमान ट पणी/बकाया यसूी 
+सं या सं या संगठन  उ दे य  Broad योजनागत योजना भ न  Provision in Remarks/Outstanding 
+Grant Sl. Organisation purpose of Whether Whether Budget UC 
+
+No No. receiving assistance recurring/ Plan/ Estimate 
+Assistance non- Non-Plan 2019-20 
+
+recurring 
+गैर योजनाएं / Non- Schemes 
+
+24 1 सी-डॅक/C-DAC   recurring - 120,00,00  - 
+  
+  2  
+
+समीर /SAMEER For salary recurring - 90,00,00 - 
+  3 सी-मेट /C-MET expenses, recurring - 30,00,00 - 
+  
+  4 execution of 
+
+डिजटल इं डया projects, recurring - 6,00,00 - 
+  कॉप रेशन  / publications, etc   
+  
+  Digital India   
+
+  Corporation    
+
+                                 जोड़ ( गैर योजनाएं) Total (Non-Schemes) 246,00,00 - 
+  योजनाएं / Schemes 
+  
+  1 अ य /Others For implementation Non- - 2399,65,55 - 
+
+of schemes / recurring 
+programme 
+
+                                       जोड़  (योजनाएं) Total (Schemes) 2399,65,55 - 
+                                               जोड़  /  GRAND TOTAL 2645,65,55 - 
+
+              
+
+
+
+ 
+15 
+
+ 
+ 
+
+अनुदान  क  यौरेवर माँगे 2019-20 
+DETAILED DEMANDS FOR GRANTS 2019-20 
+
+प र श ट- XXXV 
+APPENDIX- XXXV 
+
+ 
+WORKS ANNEXURE - DETAILS OF INDIVIDUAL WORKS COSTING ` 5 CRORE OR ABOVE 
+
+नमाण काय- 5  करोड़ पये अथवा उससे अ धक लागत के अलग अलग काय  का यौरा  
+                                                                                                                                              (हज़ार पये म)  / (in thousands of Rupees)                                         
+नमाण काय का ववरण काय क  वष 2017-18 के अतं वष 2018-19 के दौरान   कॉलम 3  तथा 4 वष 2019-20 का 
+Particulars of work अनुमा नत लागत तक वा त वक यय संभा वत यय का योग बजट ावधान 
+
+Estimated cost  Actual Probable Total of Provision in 
+of work Expenditure to Expenditure Columns 3 & 4 Budget                       
+
+the end of         during 2018-2019 2019-20 
+2017-2018 
+
+Planning, Designing, Construction, , Site 82,37,44 71,10,38 2,10,00 73,20,38 1,00,00 
+Preparation, Installation, Commissioning and 
+maintenance of National Data Centre at 
+Bhubaneswar through M/s NBCC Ltd. 
+(Basic Infra only) 
+Designing, setup, testing and commissioning of a 11,99,77 11,03,20 58,06 11,61,26 Nil 
+Tier-III Compliant IDC at NIC Hqrs through M/s 
+NBCC Ltd. 
+(Basic Infra only) 
+Setting up of NICNET POP and Mini Cloud Data 10,68,41 4,27,00 4,00,00 8,27,00 2,41,00 
+Centre at Chandigarh. Use of Land Purchased at 
+Maidangarhi, New Delhi 
+Refurbishing and upgradation of existing 1st Floor 27,57,08 - 13,50,00 13,50,00 11,00,00 
+Data Centre at NDC-Hyderabad to enhance 
+Electrical  requirement like Transformers, 
+Generators Associated panels along with UPS 
+and enhance Cloud Setup  including dismantling 
+the existing Data Centre at NIC, BRKR Bhawan, 
+Saifabad, Hyderabad from CPWD-Hyderabad 
+during the year 2018-19. 
+
+
+
+16  
+ 
+
+अनुदान  क  यौरेवर माँगे 2019-20 
+DETAILED DEMANDS FOR GRANTS 2019-20 
+
+प र श ट - XXXVI  
+APPENDIX - XXXVI 
+
+ 
+सावज नक े  के उधयम  तथा वभागीय उप म  क  प रयोजनाओं क  संशो धत लागत के अनमुान दशाने वाला ववरण प   
+
+ 
+STATEMENT SHOWING REVISED COST ESTIMATES OF PROJECTS OF PUBLIC SECTOR UNDERTAKINGS AND                 
+
+ 
+DEPARTMENTAL UNDERTAKINGS 
+
+ 
+(A) PUBLIC SECTOR UNDERTAKINGS 
+
+(कॉलम 3 तथा 5 के आँकड़े करोड़ पये म) 
+(Figures in columns (3) and (5) in crore of Rupees) 
+
+उप म प रयोजना वीकृत  संशो धत    कारण 
+Undertaking Project Sanctioned  Revised Reason 
+
+लागत वष लागत वष Year   
+Cost Year Cost 
+
+1 2 3 4 5 6 7 
+ 
+
+शू य  
+ NIL  
+
+(ख) वभागीय उप म  
+(B) DEPARTMENTAL UNDERTAKINGS 
+
+कॉलम 3 तथा 5 के आँकड़े करोड़ पये म  
+(Figures in columns (3) and (5) in crore of Rupees) 
+
+उप म प रयोजना वीकृत  संशो धत  कारण  
+Undertaking Project Sanctioned  Revised Reason 
+
+लागत वष लागत वष   
+Cost Year Cost Year 
+
+1 2 3 4 5 6 7 
+शू य  
+ NIL 
+
+
+
+ 
+17 
+
+ 
+अनुदान  क  यौरेवर माँगे 2019-20 
+
+DETAILED DEMANDS FOR GRANTS 2019-20 
+प र श ट - XXXVII  
+
+APPENDIX - XXXVII 
+ 
+ 
+
+वष 2019-20 म गैर सरकार  नकाय  को पाँच लाख से अ धक मू य वाल  सरकार  संप  के अंतरण अथवा उपहार के जानकार  देने वाला ववरण प   
+PARTICULARS OF GOVERNMENT PROPERTY OF VALUE EXCEEDING RUPEES FIVE LAKHS PROPOSED  
+
+TO BE TRANSFERRED / GIFTED TO NON-GOVT. BODIES IN  2019-20 
+                                                                                                                                                                                   (हज़ार पये म) 
+
+                                                                                                                                                              (in thousands of Rupees) 
+ अंत रत कए जाने अथवा उप    ख़ाता मू य कसे अंत रत जाने अथवा उप हार व प अंत रत जाने अथवा ट पणी 
+
+सं या हार व प द  जाने वाल   देने का योजन  उप हार व प देने Remarks 
+Sl. No. ता वत संप  का ववरण  Book Value To whom proposed to be का योजन 
+
+Details of property transferred 
+proposed to be  or gifted Purpose of 
+
+transfer /gift 
+transferred or gifted 
+
+1 2 3 4 5 6 
+  
+  
+
+शू य 
+ NIL  
+
+  
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+18 
+अनुदान  क  यौरेवार माँग 2019-20 
+
+DETAILED DEMANDS FOR GRANTS 2019-20 
+प र श ट – XXXVIII 
+
+APPENDIX - XXXVIII 
+वष 2019-20 के बजट अनुमान म अ तरा ट य नकाय  को योगदान देने के लए कए गए ावधान को दशाने वाला ववरण-प  
+
+ 
+STATEMENT SHOWING CONTRIBUTIONS TO INTERNATIONAL BODIES PROVIDED FOR IN THE BUDGET ESTIMATES 2019-20 
+
+(हजार पय  म)  (In thousands of Rupees) 
+संगठन का नाम योगदान क  कृ त और योजन वा त वक 2017-2018 बजट अनमुान  संशोधन अनमुान बजट अनमुान 
+
+Name of Organisation Nature and purpose of contribution Actual 2017-2018 2018-2019 2018-2019  2019-2020 
+Budget Estimates Revised Budget 
+
+2018-2019 Estimates Estimates 
+2018-2019  2019-2020 
+
+1 2 3 4 5 6 
+यू नकोड कंसो टयम / Unicode पूण वो टगं सद य 7,67 8,17 8,17 8,40 
+Consortium   
+
+[भारतीय भाषाओं के लए कं यूटर का    
+भंडारण ए को डगं]  
+Full Voting Member [Computer   
+Storage Encoding for Indian  
+Languages] 
+
+व ड वाइड वेब कंसो टयम / पूण वो टगं सद य 1,25 1,30 1,30 1,35 
+World-Wide Web Consortium [भारतीय भाषाओं म वेब 
+
+टे नोलॉजीज]/Full Voting Member 
+[Web Technologies in Indian 
+Languages] 
+
+यूरोपीय भाषा संसाधन पूण वो टगं सद य 61 1,60 1,60 1,12 
+एसो सएशन/ European [भाषा संसाधन और उपकरण]/ Full 
+Language Resource Voting Member [Language  
+Association Resources and Tools] 
+वै वीकरण और थानीयकरण पूण सद य /Full Member 0 1,70 1,70 1,20 
+एसो सएशन (पहले थानीयकरण 
+उ योग मानक एसो सएशन) / 
+Globalization and Localization 
+
+
+
+संगठन का नाम योगदान क  कृ त और योजन वा त वक 2017-2018 बजट अनमुान  संशोधन अनमुान बजट अनमुान 
+Name of Organisation Nature and purpose of contribution Actual 2017-2018 2018-2019 2018-2019  2019-2020 
+
+Budget Estimates Revised Budget 
+2018-2019 Estimates Estimates 
+
+2018-2019  2019-2020 
+Association (Previously 
+Localization Industry 
+Standards Association) 
+ 
+संर चत सूचना मानक क  ग त के सं थागत सद य [सूचना ौ यो गक   4,50 4,50 4,90 
+
+ 
+लए संगठन / OASIS मानक] / Institutional Member  
+
+(Organization for the [Information Technology  
+Advancement of Structured Standards]  
+Information Standards)  
+भाषाई डेटा कंसो टयम/Linguistic सं थागत सद य  1,60 1,60 1,90 
+Data Consortium 3,15 
+
+[भाषा संसाधन और 
+उपकरण]/Institutional Member 
+[Language  Resources and Tools] 
+
+ ट एसडीएसआई / सं थागत सद य / Institutional 1,13 1,13 1,13 
+Telecommunications Member (Indian Languages 
+Standard Development requirement in tele-communication 
+Society, India (TSDSI) standards) 
+हादसा र पांस और सुर ा ट म के पूण सद यता /Full membership     
+
+    
+फोरम/Forum of Incident     
+Response and Security Team     
+फॉरे टर अनुसंधान नगमन / वा षक सद यता/Annual subscription 1,31 5,00 3,00 3,00 
+Forrester Research Inc    
+साइलेब सीएमय ू/  Cylab CMU सद यता /Membership  
+एपीसीआईट –ए कैप/ APCIT- सद यता /Membership 13,03 15,00 15,00 15,00 
+ESCAP 
+
+TOTAL  27,02 40,00 38,00 38,00 
+  
+
+
+
+ 
+20 
+
+ 
+अनुदान  क  यौरेवर माँगे 2019-20 
+
+DETAILED DEMANDS FOR GRANTS 2019-20 
+प र श ट – XXXIX  
+
+APPENDIX - XXXIX 
+  31.3.2018 क  ि थ त के अनुसार क य सरकार वारा द  गयी गारंट  और बकाया क  जानकार  देने वाला ववरण प    
+
+STATEMENT SHOWING THE GUARANTEES GIVEN BY THE CENTRAL GOVERNMENT AND OUTSTANDING  
+AS ON 31ST MARCH 2018 
+
+(लाख पये म) 
+(in lakhs of Rupees) 
+
+ उस सं थान गारंट  का याज eक   गारंट  के गारंट  क  रा श और या गारंट  के याज म सरकार के गारंट  के अनुसरण ट पणी 
+सं या का नाम व प तथा दर य द अ धकतम रा श 31.03.2018 के पास समंचन के लए कोई म सरकार वारा क  Remarks 
+
+Sl. No. िजसके लए उसक  सीमा कोई हो तो िजसके लए ि थ त के अनुसार तभू तयाँ गरवी रखी ह गई अदायगी य द 
+गारंट  द  गई (नये मद  के ( तशत सरकार से करार बड़ाई रा श Whether any securities are कोई हो तो 
+
+Sums of pledged to Govt. as a set 
+है मामले म तवष) कया है 
+
+guarantee & off against the guarantee Payment, if any, 
+Name of वीकृ त स. Rate of Max. made by Govt. 
+
+the Interest outstanding as in pursuance of 
+Institution तथा तर हख amount of 
+
+involved, guarantees on 31.03.2018 the guarantees 
+for whom स हत) if any for which 
+guarantee 
+has been Nature and (per cent Govt. have 
+
+given extent of per entered into 
+guarantees annum) agreement 
+(with No. & 
+date of the 
+sanction in 
+the case of 
+new items) 
+
+  
+शू य 
+NIL 
+
+ 
+
+
+
+21 
+अनुदान  क  यौरेवार माँग 2019-20 
+
+DETAILED DEMANDS FOR GRANTS 2019-20 
+ 
+
+प र श ट -  XL 
+APPENDIX - XL 
+
+ 
+वष 2017-2018 म गैर सरकार  सं थान /सगंठन / यि तय  को दए गए 5 लाख पए (आवत ) अथवा 10 लाख पए (अनावत ) से अ धक सहायक अनुदान  को 
+
+दशाने वाला ववरण-प  
+STATEMENT SHOWING GRANT-IN-AID EXCEEDING RS. 5 LAKH (RECURRING) OR RS. 10 LAKH (NON-RECURRING) SANCTIONED TO 
+
+PRIVATE INSTITUTIONS/ORGANISATIONS/INDIVIDUALS DURING THE YEAR 2017-2018 
+(हज़ार पये म) 
+
+      (Rupees in thousands) 
+संगठन का नाम मं ालय / वभाग अनुदान दे रह  है आवत  अनावत  अनुदान का उ दे य ट पणी/ बकाया य ूसी 
+
+Name of Institution/ Ministry/ Recurring  Non- Purpose of the Grant Remarks/ 
+Organisation/ Individual Department giving the recurring Outstanding UC 
+
+grant 
+1 2 3 4 5 6 
+
+ 
+शू य 
+NIL 
+
+ 
+ 
+
+
+
+ 
+ 
+
+22 
+अनुदान  क  यौरेवर माँगे 2019-20 
+
+DETAILED DEMANDS FOR GRANTS 2019-20 
+ 
+
+प र श ट – XLI  
+APPENDIX – XLI 
+
+ 
+भारत के समे कत न ध (सी एफ आइ) से 10 लाख पये से अ धक त वष का अनदुान ा त करने वेल अनदुान ाह  नकाय  के लए न ध के ोत 
+
+दशाने वाला ववरण प  
+ 
+
+Statement showing the source of funds for Grantee Bodies receiving Grants of over ` 10 lakh per year from  
+Consolidated Fund of India (CFI) 
+
+(हज़ार पये म)  
+(in thousands of Rupees) 
+
+म स.  सं थान/संगठन/ यि त अनुदान देने वाला भारत के समे कत बजट अनुमान बजट अ य ोत  से अनुदान ट पणी/ बकाया 
+Sl. का नाम मं ालय वभाग न ध से वष 2017- 2018-19 के अनुमान 2017-18 य ूसी 
+No. Name of the Ministry/Department 18 के दौरान जार  अनुसार सी एफ 2017-18 Grants received from 
+
+other sources  Remarks/ 
+Institution / giving the grant के अनुसार 2017-18 Outstanding 
+
+Organisation / क  गयी रा श के आई से अनुदान UC 
+Individual सावज नक नजी  वा त वक आँकड़े Grants from सी एफ आई ‘घरेल ू बा य/ 
+
+Public Private Actual of CFI as per से अनुदान Domestic 
+releases during BE 2018-19 वदेशी 
+
+Grants External / 
+2017-18 from from CFI Foreign 
+Consolidated as per BE 
+Fund of India 2017-18 
+
+1 2 3 4 5 6 7 8 9 10 
+1. Unique Identification Public - 1150,00,00 1375,00,00 900,00,00 - - Nil 
+
+Authority of India 
+(UIDAI) 
+
+ 
+ 
+ 
+
+                    
+
+
+
+23 
+ 
+
+         अनुदान  क  यौरेवर माँगे 2019-20 
+DETAILED DEMANDS FOR GRANTS 2019-20 
+
+ 
+प र श ट – XLII  
+
+APPENDIX - XLII 
+ 
+
+बजट अनुमान 2019-20 म  “ य ूसेवा वशेष / सेवा का नया साधन” के लए ावधान 
+Particular of “New Service/ New Instrument of Service” for which provision is made in the Budget Estimates 2019-20 
+
+ 
+       (हज़ार पये म) 
+
+(in thousands of Rupees) 
+ 
+ 
+
+म सं या अनुदान सं या तथा सब - हेड  वष 2019-20 का बजट ावधान ट पणी 
+Serial No. Demand Number and Major Head/sub-head Provision in Budget Estimates 2019-20 Remarks 
+
+ 
+1 2 3 4 
+
+ 
+ 
+शू य  
+
+ 
+NIL 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+  
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+24
+
+CASH MANAGEMENT SYSTEM 2019-20
+DEMAND NO: 24
+
+Ministry/Department: Ministry of Electronics and Information Technology
+
+MONTHLY/QUARTERLY EXPENDITURE PLAN
+(` in crore)
+
+1st Quarter 2nd Quarter 3rd Quarter 4th Quarter Total 
+(2019-20)
+
+Apr May June 1st Qtr July Aug Sept 2nd Qtr Oct Nov Dec 3rd Qtr Jan Feb March 4th Qtr 
+Total Total Total Total
+
+Scheme 1.37 6.03 281.60 289.00 395.47 330.50 896.13 1622.10 204.00 373.65 564.01 1141.66 220.00 234.50 243.50 698.00 3750.76
+
+Non-Scheme 161.16 375.11 210.90 747.17 157.60 178.47 740.96 1077.03 130.10 119.15 337.34 586.59 95.70 96.80 299.95 492.45 2903.24
+
+TOTAL 162.53 381.14 492.50 1036.17 553.07 508.97 1637.09 2699.13 334.10 492.80 901.35 1728.25 315.70 331.30 543.45 1190.45 6654.00
+
+
+
+ 25
+OBJECT HEAD-WISE DETATILS
+
+(Rupees in thousands)
+वा तिवक आंकड़े बजट अनुमान संशोिधत अनुमान बजट अनुमान
+
+Actuals Budget Estimates Revised Estimates िववरण Description Budget Estimates
+2017-2018 2018-2019 2018-2019 2019-2020
+
+7068126 7522500 8583600    वेतन 1 Salaries 8530000
+1830 2300 1800    मजदरूी 2 Wages 1800
+817 3100 3100    समयोप र भ ा 3 Overtime Allowance(OTA) 2500
+
+... 1000 1000    पुर कार 5 Rewards 1000
+46333 62500 58000    िच क सा उपचार 6 Medical Treatment 53000
+83916 107100 102100    दशेीय या ा य 11 Domestic Travel Expenses 107100
+21935 34300 31200    िवदशे या ा य 12 Foreign Travel Expenses 34000
+
+819152 873900 851900    कायालय य 13 Office Expenses 840800
+105173 73000 73000     कराया, महसूल और कर 14 Rents, Rates and Taxes 100700
+
+7477 7500 7500     काशन 16 Publications 6500
+19605 37000 49000    अ य शासिनक य 20 Other Administrative Expenses 49900
+
+202205 209000 208000    पू त और साम ी 21 Supplies and Materials 194000
+37444 493500 377600    िव ापन और चार 26 Advertising and Publicity 79100
+
+561228 580900 556900    लघु िनमाण काय 27 Minor Works 487300
+2320843 2140000 2111600     ावसाियक सेवाएं 28 Professional Services 2133800
+
+58742 75700 93600    अ य संिवदा मक सेवाएं 30 Other Contractual Services 101500
+18868137 27422500 30109500    सहायता अनुदान-सामा य 31 Grants-In-Aid General 30716555
+
+191091 5461800 713800    अंशदान 32 Contributions 3800
+372 2000 2000    छा ुि //वजीफा 34 Scholarships/Stipend 3000
+
+4444895 4357500 4038800    पूंजीगत प रसंपि य  के िनमाण के िलए अनुदान 35 Grants for Creation of Capital Assets 5347000
+1595000 2190000 2310000    सहायता अनुदान-वेतन 36 Grants-in-Aid Salaries 2663000
+
+   अ य भार  50 Other Charges
+366610 ... ...       भा रत ...   Charged ...
+
+1376909 5092900 10423400       वीकृत ...   Voted 11603645
+38197840 56750000 60707400    जॊड़ - राज व भाग ... Total - Revenue Section 63060000
+
+366610 ... ...             भा रत ...            Charged ...
+37831230 56750000 60707400             वीकृत ...             Voted 63060000
+
+   पूंजी भाग Capital Section
+1462364 2130000 2199200    मशीनरी और उप कर 52 Machinery and Equipment 2080000
+225299 220000 212500    मु य िनमाण काय 53 Major Works 300000
+509900 900000 690900    िनवेश 54 Investment 1100000
+
+2197563 3250000 3102600    जॊड़ - पूंजी भाग ... Total - Capital Section 3480000
+40395403 60000000 63810000    कुल जोड़ ... Grand Total 66540000
+
+366610 ... ... ... ... Charged Total ... 
+40028793 60000000 63810000 ... ... Voted Total 66540000
+
+Details of Recoveries adjusted in Accounts in 
+    य क  कमी म लेखा म समायोिजत बरामदगीः का िववरण reduction of expenditure
+   राज व भाग Revenue Section
+
+-396490 ... ...    घटाइये वसूिलयां 70 Deduct Recoveries ... 
+-396490 ... ...    जॊड़ - राज व भाग ... Total - Revenue Section ... 
